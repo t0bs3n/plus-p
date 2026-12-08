@@ -1,0 +1,2363 @@
+*30
+3,2,77,25,5
+
+                           P L U S _ P
+
+
+                     *** Spieleroberfläche ***
+
+
+    Lieber Spieler,
+
+    zunächst einige Hinweise zum Arbeiten innerhalb der Spielerober-
+    fläche.
+
+
+    Innerhalb  der  Spieleroberfläche befinden  Sie  sich  jetzt  im
+    Hauptmenue.
+
+    Hier können  Sie  mit  den  Cursortasten  nach links oder rechts
+    gehen und mit RETURN einen Menuepunkt anklicken.
+
+    Bei  einem  Direktaufruf aus dem Hauptmenue  wird  der  gewählte
+    Punkt  ausgeführt, sonst wird ein vertikales Untermenue sichtbar.
+
+*
+                                    ┌───────────────────────────┐
+                                    │ Datei sichern             │
+                                    │ Datei laden               │
+                                    │ Alternative zurückstellen │
+                                    │ Ergebnisbericht           │
+                                    │ Modellrechnung            │
+                                    └───────────────────────────┘
+    fe(F1)      Finanzen        Produktion          Baummenue       S
+          Absatz        Personal          Bibliothek         Mailing
+
+
+    Innerhalb dieses vertikalen Menues kann man mit  den Cursortasten
+    nach unten  und oben gehen und mit  RETURN einen  Menuepunkt  an-
+    wählen. Die   F1  - Taste bringt  gegebenenfalls  eine  Hilfe  zu
+    diesem Menuepunkt  auf  den Bildschirm.
+    Es  ist  auch möglich,  mit  den Cursortasten in die benachbarten
+    Untermenues  zu springen.
+    Die  letzte Position innerhalb  der  Untermenues wird jeweils ge-
+    speichert  und   bei  erneutem Anklicken des Untermenues als Vor-
+    einstellung genommen.
+
+*
+    Aus allen Menues kann man mit ESC in die nächstniedriger gelegene
+    Ebene gelangen.   Vom  Hauptmenue  aus  verläßt  man  mit ESC das
+    Programm.
+
+
+
+
+    Hilfen
+
+      Innerhalb  mehrseitiger  Hilfen kann man mit PgUp,  PgDn inner-
+      halb  der Hilfe blättern. Statt PgDn kann auch mit RETURN  nach
+      unten geblättert werden.
+      Aus  der  letzten Seite kann man die Hilfe auch mit RETURN ver-
+      lassen,  aus  den anderen Seiten nur mit ESC.
+
+*
+
+
+    4 Alternativen
+
+      Es kann mit vier verschiedenen alternativen Entscheidungsdaten-
+      sätzen gearbeitet werden.
+      Zu Beginn einer Periode sind alle  vier  Alternativen  mit  den
+      Entscheidungsdaten der letzten Periode und deren  Ergebnisdaten
+      vorbesetzt.
+
+      Zwischen den 4 Alternativen kann innerhalb der Hauptmenueleiste
+      mit  F10  gewechselt werden.
+
+
+
+
+*
+
+
+    Direktwahlpunkt Baummenue :
+
+      Statt der Arbeit innerhalb der Hauptmenueleiste und  der Unter-
+      menues,  besteht   auch   die   Möglichkeit,  innerhalb   eines
+      Menuebaumes die Auswahl zu treffen.
+      Man  kann mit Hilfe der Cursortasten das Sternchen im Baum ent-
+      lang  der Linien von Menuepunkt  zu Menuepunkt steuern und kann
+      an den  Enden  des Baumes mit RETURN die Menuepunkte anwählen.
+
+      Mit F5 wechselt das Baum-Fenster  zwischen  halber   und ganzer
+      Bildschirmgröße.
+      Mit ESC kann das Baummenue wieder verlassen werden.
+*35
+7,6,73,19,2
+                    *** Ergebnisbericht ***
+
+    Sie  können  den  Ergebnisbericht  Ihres  Unternehmens in
+    einem Scroll - Window anschauen  und  gegebenenfalls  den
+    ganzen Bericht oder Teile daraus ausdrucken.
+
+    Innerhalb des Scroll - Windows kann  mit  Uarr  und  Darr
+    zeilenweise  und  mit  PgUp  und  PgDn in Zehnerschritten
+    geblättert werden.
+    Ctrl-PgUp  /  ctrl-PgDn ---» springen zum Anfang bzw. zum
+                                 Ende des Ergebnisberichts.
+
+*
+    Mit  F8  kann  man  den  ganzen Bericht  oder Ausschnitte
+    daraus (von Zeile ..  bis Zeile ..  )  ausdrucken lassen.
+    WICHTIG !    Falls  etwas  gedruckt werden
+                 soll, muß  auf jeden Fall der
+                 Drucker angeschlossen und  ON
+                 LINE sein.
+
+    Mit ESC kann man das Scroll - Window verlassen.
+
+*37
+3,4,77,19,1
+
+                            *** Baummenue ***
+
+     Statt der Arbeit innerhalb der Hauptmenueleiste und  der Unter-
+     menues,  besteht   auch   die   Möglichkeit,  innerhalb   eines
+     Menuebaumes die Auswahl zu treffen.
+     Man  kann mit Hilfe der Cursortasten das Sternchen im Baum ent-
+     lang  der Linien von Menuepunkt  zu Menuepunkt steuern und kann
+     an den  Enden  des Baumes mit RETURN die Menuepunkte anwählen.
+
+     Mit F5 wechselt das Baum-Fenster  zwischen  halber   und ganzer
+     Bildschirmgröße.
+     Mit ESC kann das Baummenue wieder verlassen werden.
+
+*50
+15,10,65,23,1
+        *** Alternative wechseln ***
+
+   Sie können hiermit die Alternative wech-
+   seln, in der Sie  momentan Ihre Eingaben
+   tätigen wollen.  Falls Sie  diese  nicht
+   als die entscheidende Alternative benut-
+   zen wollen, ist es wichtig, vor dem Aus-
+   stieg aus dem Programm  die  Alternative
+   wieder zu wechseln.
+
+*57
+15,10,65,18,1
+      *** Alternative zurückstellen ***
+gibt's nicht mehr
+   Sie können hiermit  die  momentan  ange-
+   wählte Alternative  Ihrer Entscheidungs-
+   daten auf die zu  Beginn  dieser Periode
+   gesetzten Werte zurückstellen.
+
+*51
+15,10,65,18,1
+        *** Alternative kopieren ***
+
+   Kopiert die Daten von einer Alternativen
+   in eine andere.
+
+*52
+15,10,65,16,1
+             *** Datei sichern ***
+
+   Speichert  die  von   Ihnen  veränderten
+   Entscheidungsdaten ab.
+
+*53
+15,10,65,18,1
+             *** Datei laden ***
+
+   Laden  der  zuletzt  gespeicherten  Ent-
+   Entscheidungsdaten.   Überschreibt  die,
+   nach dem letzten Abspeichern getroffenen
+   Entscheidungen.
+
+*54
+15,10,65,22,1
+           *** Ergebnisbericht ***
+
+   Sie  können  den  Ergebnisbericht  Ihres
+   Unternehmens  in  einem  Scroll - Window
+   anschauen und gegebenenfalls den  ganzen
+   Bericht oder Teile daraus ausdrucken.
+   WICHTIG !  Falls  etwas  gedruckt werden
+              soll, muß  auf jeden Fall der
+              Drucker angeschlossen und  ON
+              LINE sein.
+
+*55
+15,10,65,23,1
+           *** Modellrechnung ***
+
+   Sie können mit dieser Modellrechnung die
+   Ihrem Unternehmen  zur Verfügung stehen-
+   den  und  die eventuell mit  dem  Markt-
+   forschungsbericht gekauften  Daten  dazu
+   verwenden,  die   wichtigsten  Ergebnis-
+   daten Ihres Unternehmens unter Zugrunde-
+   legung der Entscheidungsdaten  der  vier
+   Alternativen  in  die  Zukunft zu  proji-
+   zieren.
+
+*60
+15,5,65,22,1
+                 *** Status ***
+
+   Zeigt den Unternehmensstatus :
+
+      ■ frei     : Freigabe zum Spielen
+
+      ■ working  : Das Unternehmen arbeitet momentan.
+
+      ■ gesperrt : kein login möglich
+
+      ■ pleite   : Das Unternehmen hat Konkurs
+                   gemacht und spielt nicht
+                   mehr mit.
+
+*61
+15,10,65,22,1
+             *** alle sperren ***
+
+   Versucht, alle Unternehmen zu sperren.
+   Falls dies  nicht  möglich  ist, da noch
+   Unternehmen den Status  "working" haben,
+   fordern Sie diese bitte auf, ihre Arbeit
+   abzubrechen.
+
+*62
+15,10,65,20,1
+              *** freigeben ***
+
+   Die gesperrten  Unternehmen werden frei-
+   gegeben.
+   Dies  muß z.B. nach der Simulation (NEUE
+   PERIODE)  und  Änderung der Environment-
+   Daten geschehen.
+
+*63
+15,10,65,20,1
+               *** Rescue ***
+
+   Rettet ein Unternehmen,  das  z.B. durch
+   Ausschalten  des   Rechners  den  Status
+   "working" hat und doch  nicht  eingelogt
+   ist.
+          [ "working" ---» "frei" ]
+
+*64
+15,10,65,20,1
+           *** Arbeitszeiten ***
+
+   Zeigt an, wieviele Stunden die einzelnen
+   Unternehmen  in  der  laufenden  Periode
+   schon gearbeitet haben.
+   Es wird die Zeit bis zum  letzten logout
+   angegeben.
+
+*65
+15,10,65,20,1
+           *** Installieren ***
+
+   Installiert das file "working.dat" neu,
+   unabhängig vom momentanen Stand.
+   Soll eigentlich nur  in  "NEUES  SPIEL"
+   intern verwendet werden.
+   Setzt unabhängig von der vorherigen Be-
+   setzung alles auf "frei".
+   (* am Schluß rausnehmen *)
+
+*68
+15,10,65,17,1
+           *** Arbeitszeiten ***
+xxxxxxxxxxxxxxxx Muster xxxxxxxxxxxxxxxxxxxxxxx
+
+   Zeigt an, wieviele Stunden die einzelnen
+   Unternehmen  in  der  laufenden  Periode
+
+*71
+7,6,73,19,2
+                    *** Ergebnisbericht ***
+
+    Hier wird es ermöglicht, die Ergebnisberichte der  Unter-
+    nehmen in einem Scroll - Window zu betrachten. Die ganzen
+    Berichte oder Teile daraus können ausgedruckt werden.
+
+    Innerhalb des Scroll - Windows kann  mit  Uarr  und  Darr
+    zeilenweise  und  mit  PgUp  und  PgDn in Zehnerschritten
+    geblättert werden.
+    Ctrl-PgUp  /  ctrl-PgDn ---» springen zum Anfang bzw. zum
+                                 Ende des Ergebnisberichts.
+
+*
+    Mit  F8  kann  man  den  ganzen Bericht  oder Ausschnitte
+    daraus (von Zeile ..  bis Zeile ..  )  ausdrucken lassen.
+    WICHTIG! Der Drucker muß angeschlossen und  ON LINE sein.
+    Die Drucker - Steuerzeichen sind für einen  EPSON-Drucker
+    konzipiert.
+
+    Mit ESC kann man das Scroll - Window verlassen.
+
+*77
+7,6,73,18,1
+                    *** Passwortverwaltung ***
+
+    Es können bis 20-stellige Passwörter benutzt werden.
+
+    Folgende Zeichen sind zulässig :
+            - kleine und große Buchstaben
+            - Ziffern
+            - # * , . _ - :
+            - Leerzeichen
+
+*78
+7,6,73,14,1
+                       *** working ***
+
+    Sie können hier den Status der Unternehmen (frei,working,
+    gesperrt oder pleite) abfragen und  gegebenenfalls  ver-
+    ändern.
+
+*100
+16,6,65,22,1
+             *** Übersicht ***
+
+ Die Übersicht faßt die Anzahl und die Kosten
+ der bisher eingegebenen Mitarbeiter zusammen.
+ Dabei wird nach Qualifikation sowie nach Be-
+ schaffungsweg differenziert. Die erste Zahl
+ gibt die angeforderte Anzahl der Mitarbeiter
+ an, die zweite Zahl die Kosten, die eine
+ Beschaffung der gewünschten Anzahl verur-
+ sachen würde.
+ Die aggregierten Daten sind jeweils in der
+ letzten Zeile bzw. Spalte ersichtlich. Die
+ Gesamtzahl bzw. die Gesamtkosten sind hell
+ hervor gehoben.
+
+*101
+16,6,65,22,1
+        *** Gesamtpersonal ***
+
+ Hier ist eine Übersicht über die unter-
+ schiedlich anfallenden Kosten des Gesamt-
+ personals möglich.
+ Dabei werden folgende Kosten unterschieden:
+ - Lohnkosten
+ - Entlassungskosten
+ - Beschaffungskosten
+ - Fortbildungskosten
+ - Weiterbildungskosten
+ - Früh-/ Pensionierungskosten
+*102
+16,6,65,22,1
+         *** Produktionskosten ***
+
+ Hier ist eine Übersicht über die unter-
+ schiedlich anfallenden Kosten des Pro-
+ duktionsqualifikationsstufen.
+ Es ist eine Übersicht über die Kosten
+ pro Qualifikation und über die Kosten des
+ Produktionsbereiches möglich.
+ Dabei werden folgende Kosten unterschieden:
+ - Lohnkosten
+ - Entlassungskosten
+ - Beschaffungskosten
+ - Fortbildungskosten
+ - Weiterbildungskosten
+ - Früh-/ Pensionierungskosten
+*103
+16,6,65,22,1
+         *** Verwaltungskosten ***
+
+ Hier ist eine Übersicht über die unter-
+ schiedlich anfallenden Kosten der Ver-
+ waltungsqualifikationsstufen.
+ Es ist eine Übersicht über die Kosten
+ pro Qualifikation und über die Kosten des
+ Verwaltungsbereiches möglich.
+ Dabei werden folgende Kosten unterschieden:
+ - Lohnkosten
+ - Entlassungskosten
+ - Beschaffungskosten
+ - Fortbildungskosten
+ - Weiterbildungskosten
+ - Früh-/ Pensionierungskosten
+*104
+16,6,65,22,2
+             *** Autopilot ***
+
+ Der Autopilot bietet die Möglichkeit, neue
+ Mitarbeiter anzufordern.
+ Es muß hier lediglich die gewünschte Anzahl
+ pro Qualifikation angegeben werden.
+ Alle anderen Daten werden automatisch
+ bestimmt, dabei wird beim Gehalt bzw.
+ Stundenlohn und beim Alter ein Mittelwert der
+ schon beschäftigten Mitarbeiter genommen.
+
+ Der Leistungsgrad erfolgt aus einer
+ Zufallsberechnung.
+*
+ Befindet sich noch kein Mitarbeiter der
+ angeforderten Qualifikation im Unternehmen,
+ so erfolgt bei allen Werten eine Zufalls-
+ berechnung.
+
+ Alle Daten, auch die automatisch bestimmten,
+ werden im Hauptfenster angezeigt und können
+ gegebenenfalls noch verändert werden.
+ Tastenbelegung:
+ <ESC> Zurück zum Hauptfenster mit Berechnung
+ <Backspace> aktuelle Zahl löschen
+*105
+16,6,65,22,1
+           *** Beschaffungsweg ***
+
+ Aus den angegebenen Beschaffungswegen kann
+ derjenige herausgesucht werden, mit dem der
+ betreffende Mitarbeiter angefordert werden
+ soll.
+ Tastenbelegung:
+ <ESC>        zurück mit Übernahme
+*106
+16,6,65,22,2
+            *** Datenfenster ***
+
+ Im Datenfenster werden sämtliche Daten eines
+ angeforderten Mitarbeiters ausgegeben.
+ Hier besteht die Möglichkeit, die einzelnen
+ Daten zu verändern.
+ Die Qualifikation sowie der Beschaffungsweg
+ werden in einem zusätzlichen Fenster verän-
+ dert, das mit <RETURN> an der entsprechenden
+ Position erreicht werden kann.
+ Bei allen anderen Angaben können Verände-
+ rungen direkt im Datenfenster eingegeben
+ werden. Angezeigt auch die aktuellen Kosten,
+ die eine Beschaffung auf dem Arbeitsmarkt
+ verursachen würde.
+*
+ Tastenbelegung:
+ <ESC>
+ Zurück zum Hauptfenster, Daten übernehmen
+ Die bestellte Anzahl muß größer null sein.
+ <RETURN>
+ Neues Fenster öffnen (bei Qualifikation
+ oder Beschaffungsweg) oder ein Feld
+ weiter (sonst)
+ <Backspace>
+ Eingegebene Zahl löschen.
+
+*107
+16,6,65,22,1
+           *** Qualifikation ***
+
+ Die Qualifikation kann zur gewünschten Quali-
+ fikation verändert werden.
+ Produktion
+ a0:    Hilfsarbeiter, a1-a4: Facharbeiter,
+        steigende Qualifikation
+ Vertrieb
+ b0:    Lehrling,         b1:  Schreibkraft,
+ b2:    Sachbearbeiter,   b3:  Trainee
+ b4:    Abteilungsleiter, b5:  Geschäftsführer
+
+ Tastenbelegung:
+ <ESC>      zurück und übernehmen
+*108
+16,6,65,22,1
+     *** Hauptfenster Anfordern ***
+
+ Das Hauptfenster zeigt diejenigen Mitarbeiter
+ an, die bereits angefordert wurden.
+ Bis zur Periodenfortschreibung ist jedoch
+ eine Änderung der eingegebenen Daten und
+ damit der angeforderten Mitarbeiter möglich.
+ Um Änderungen zu übernehmen, muß die Abfrage
+ beim Verlassen des Hauptfensters -
+ <Speichern j/n> - bejaht werden.
+
+ Die möglichen Tasten sind in der Bediener-
+ leiste unterhalb des Hauptfensters auf-
+ gezählt.
+*
+ Tastenbelegung:
+ <ESC> Fenster verlassen und Daten speichern
+       möglich
+ <ENTER>
+ Datenfenster eines Mitarbeiters öffnen,
+ Änderung der Daten möglich
+ <Insert> Datenfenster öffnen,
+          Daten eines neuen bisher noch nicht
+          angeforderten Mitarbeiters eingeben.
+ <Del> löschen eines angeforderten Mit-
+       arbeiters
+ <F5>  alle angeforderten Mitarbeiter löschen
+ <F3>  Übersicht über angefordertes Personal
+ <F4>  Autopilot (Möglichkeit einer verkürzten
+       Eingabe)
+*110
+16,6,65,22,2
+         *** Bewerberfenster ***
+
+ In diesem Fenster, dem Bewerberfenster,
+ bietet sich die Möglichkeit, den angezeigten
+ Bewerber entweder einzustellen oder aber
+ abzulehnen. Bei einer Einstellung muß das
+ Fenster mit <RET> verlassen werden, es
+ erscheint nun im Hauptfenster ein Pfeil als
+ Zeichen der Bestätigung vor dem Namen.
+ Soll der Bewerber abgelehnt werden, muß das
+ Fenster mit <ESC> verlassen werden.
+ Jetzt erscheint kein Pfeil vor dem Namen.
+ Die entgültige Übernahme erfolgt durch
+ Speichern vom Hauptfenster aus.
+*
+  Im Datenfenster wird angezeigt,
+  - der Name des Bewerbers,
+  - ob er schon übernommen wurde oder nicht,
+  - seine Qualifikation,
+  - seine Gehaltsvorstellungen,
+  - sein Alter und
+  - sein Leistungsgrad.
+  Falls der Bewerber schon übernommen wurde,
+  kann er dennoch bis zur Periodenfort-
+  schreibung wieder abgelehnt werden.
+  Dazu muß das Fenster mit <ESC> verlassen
+  werden.
+*111
+16,6,65,22,3
+        *** Hauptfenster Auswählen ***
+
+ In diesem Hauptfenster werden die Personen,
+ die sich um einen Arbeitsplatz im
+ Unternehmen bewerben, angezeigt.
+ Es bietet sich nun die Möglichkeit, aus
+ diesen Bewerbern diejenigen auszusuchen,
+ die letztentlich eingestellt werden sollen.
+ Zur Einstellung bzw. Ablehnung muß der
+ entsprechende Bewerber mit <RETURN> aus-
+ gewählt werden.
+ Es werden dann im Datenfenster sämtliche
+ Qualifikationskriterien angezeigt, auch kann
+ von hier aus eine Anstellung bzw. Ablehnung
+ erfolgen.
+*
+ Sollen alle Bewerber eingestellt werden, so
+ können sie mit <F6> markiert und dann abge-
+ speichert werden, eine generelle Ablehnung
+ ist mit <F5> möglich.
+ Alle Bewerber, die mit einem Pfeil vor ihrem
+ Namen markiert sind, können in das Unter-
+ nehmen übernommen werden, wenn beim Verlassen
+ des Hauptfensters gespeichert wird.
+ Bei einem erneuten Aufruf der Personalauswahl
+ sind angestellten Mitarbeiter nun dadurch
+ erkenntlich, daß sie eine Personalnummer
+ (PNR) haben.
+ Bei nicht übernommenen Mitarbeitern ist die
+ Personalnummer null.
+*
+ Bis zum Beginn der Periodenfortschreibung
+ können sie jedoch wieder entlassen werden.
+ Dazu muß lediglich eine Ablehnung erfolgen.
+
+ Tastenbelegung:
+ <F5>
+ keinen Mitarbeiter nehmen, es erfolgt bei
+ allen Mitarbeitern ein Ablehnung.
+ <F6>
+ alle Mitarbeiter nehmen.
+ <ESC>
+ Fenster verlassen mit möglicher Speicherung
+ <RETURN>
+ vom angezeigten Mitarbeiter alle Daten
+ einsehen und diesen anstellen bzw. ablehnen
+*112
+16,6,65,22,1
+             *** Beschaffung ***
+
+ Mitarbeiter anfordern:
+ Um den Personalbestand dem Bedarf anzu-
+ passen, können auf dem Arbeitsmarkt Mit-
+ arbeiter nachgefragt (angefordert) werden.
+ In der nächsten Periode erhält das Unterneh-
+ men Bewerbungen auf die Stellenausschreibung
+
+ Mitarbeiter auswählen:
+ Aus den Bewerbungen, die aus den Personal-
+ anforderungen der Vorperiode resultieren,
+ können nun die Mitarbeiter ausgesucht wer-
+ den. Diese stehen dann in der nächsten
+ Periode zur Verfügung.
+*116
+16,6,65,22,4
+           *** Bestandsfenster ***
+
+ Das invers dargestellte Fenster im oberen
+ Teil des Bildschirmes stellt den einzelnen
+ Qualifikationsstufen die jeweilige Anzahl der
+ Mitarbeiter dieser Qualifikation gegenüber.
+
+ Das große Fenster ("Bestands-Fenster")
+ darunter zeigt die Mitarbeiter des Unterneh-
+ mens mit den zu ihnen gehörenden Daten
+ (sortiert nach Qualifikation bzw. innerhalb
+ der Qualifikationsstufen nach dem Leistungs-
+ grad) :
+*
+
+ < Personal-Nummer >      < Name  >
+ < Qualifikation dieser Periode   >
+ < Leistungsgrad   >      < Alter >
+ < Aussagen, über Mitarbeiterdaten >
+
+ Diese Aussagen sind mit  < J > = Ja
+ bzw.  < n > = Nein   bewertet, wobei
+ das Ja-Zeichen zur Verdeutlichung durch
+ weitere Zeichen abgehoben wird.
+*
+ Die Abkürzungen im Aussagenteil des Bestands-
+ fensters bedeuten:
+    Q  :  Vorschlag zur  QUALIFIZIERUNG
+    Fb :  Vorschlag zur  FORTBILDUNG
+    Kü :  Im Bereich der Personal-Freisetzung
+          wurde dieser Mitarbeiter bereits zur
+          KÜNDIGUNG   vorgeschlagen
+          (bzw. nicht vorgeschlagen).
+    KA :  Im Bereich der Personal-Freisetzung
+          wurde dieser Mitarbeiter bereits zur
+          KURZARBEIT  vorgeschlagen
+          (bzw. nicht vorgeschlagen).
+ Um sich im Bestandfenster die einzelnen
+ Mitarbeiter anzusehen, können Sie
+ mit folgenden Tasten  'Scrollen' :
+*
+ Der inverse Scroll-Balken bewegt sich mit
+ < CursorUp >, < CursorDn > um eine Stelle,
+ < PageUp >, < PageDn > um einen Fenster-
+  bereich,
+ < Home > zum ersten Mitarbeiter-Datensatz,
+ < End  > zum letzten Mitarbeiter-Datensatz.
+*117
+16,6,65,22,2
+             *** Entwicklung ***
+
+ Hier kann man Entwicklungsmaßnahme auswählen:
+
+ Qualifizieren : Hier kann die Qualifikation
+                 um eine Stufe angehoben wer-
+                 den. Der Mitarbeiter ist für
+                 eine Periode nicht einsetz-
+                 bar (Auswirkung in der
+                 nächsten Periode).
+ Fortbilden    : Hier kann der Leistungsgrad um
+                 bis zu 15 Prozent angehoben
+                 werden (Auswirkung in der
+                 nächsten Periode).
+*
+
+ Kultur-Index  : Übersicht über verschiedene
+                 Indizes
+
+ Mit den Tasten < CursorUp > und < CursorDn >
+ kann gescrollt werden,
+
+ <Return>:   Auswahl
+ <Escape>:   Zurück zum Vormenü
+*118
+16,6,65,22,1
+           *** Qualifizieren ***
+
+ QUALIFIZIEREN  bedeutet, daß ein Mitarbeiter
+ der Qualifikationsstufe x1 in der nächsten
+ Periode die Stufe x2 erhält, usw..
+ Wichtig für die Auswahl ist neben den Erfor-
+ dernissen, die durch die Personalbedarfs-
+ planung bestimmt wurden, der Leistungsgrad
+ des Vorgeschlagenen.
+ Unterschreitet dieser Leistungsgrad nämlich
+ die Grenze von  < 90 % >, so muß der Spieler
+ damit rechnen, daß der Mitarbeiter nicht un-
+ bedingt innerhalb einer Periode besteht !!!!
+ !!!   Vorsicht :  Ein Mitarbeiter kann nur
+ alle zwei Perioden qualifiziert werden   !!!
+*119
+16,6,65,22,2
+           *** Fortbilden ***
+
+ FORTBILDEN  bedeutet, daß ein Mitarbeiter
+ seinen Leistungsgrad steigern kann
+ (um maximal < 15 % >, natürlich nur gegen
+  entsprechendes Entgelt).
+ !!!   Vorsicht :  Ein Mitarbeiter kann nur
+ alle zwei Perioden fortgebildet werden.
+ Dieses Fenster zeigt den aktuellen Leistungs-
+ grad des Mitarbeiters in der Periode.
+ Mit  < CursorRechts >  kann man den Leis-
+ tungsgrad erhöhen (Erhöhung um jeweils ein
+ Prozent (maximal +15 %)), mit < CursorLinks >
+ verringern (aber nicht unter den Ursprungs-
+ wert der aktuellen Periode).
+*
+ Parallel dazu laufen die jeweils anfallenden
+ Kosten in der unteren Klammer.
+
+ Wird das Fenster mit < Return > verlassen, so
+ wird die Änderung gespeichert,
+ mit < Escape > kann die Fortbildung zurückge-
+ stellt werden, die Eingaben werden nicht
+ gespeichert.
+*120
+16,6,65,22,2
+           *** Kulturindex ***
+ +++++++++++++++++++++++++++++++++++++++++++++
+ Hier sehen Sie eine Gegenüberstellung der
+ Unternehmenskultur-Indizes.
+
+ Je höher der Index einer einzelnen Qulifika-
+ tionsstufe ist, desto höher ist auch der
+ Index der Produktion bzw. der Verwaltung und
+ somit auch derjenige der gesamten
+ Unternehmung.
+ Abhängig von diesem Gesamt-Kultur-Index wird
+ in der Folgeperiode auf den Leistungsgrad der
+ Belegschaft Einfluß genommen.
+*
+ Positiv auf den jeweiligen Index wirken vor
+ allem :
+       Qualifizierungs- und Fortbildungs-
+       maßnahmen in einer Periode   !!!!
+ Negativ auf den jeweiligen Index wirken vor
+ allem :
+       Kündigungen in einer Periode    !!!!
+*126
+16,6,65,22,1
+           *** Produktion ***
+
+ Mit CURSORBLOCK kann angwählt werden, ob der
+ Einsatz beim Produktions- oder Verwaltungs-
+ personal erfolgen soll.
+
+ Beim Produktionspersonal können wiederum die
+ neuen Mitarbeiter eingesetzt, oder die schon
+ eingesetzten Mitarbeiter umgesetzt werden.
+
+ RETURN = Anwählen;
+ ESCAPE = Ausstieg aus PersEinsatz;
+*127
+16,6,65,22,1
+           *** Verwaltung ***
+
+ Mit CURSORBLOCK kann angwählt werden, ob der
+ Einsatz beim Produktions- oder Verwaltungs-
+ personal erfolgen soll.
+
+ Beim Verwaltungspersonal können wiederum die
+ neuen Mitarbeiter eingesetzt, oder die schon
+ eingesetzten Mitarbeiter umgesetzt werden.
+
+ RETURN = Anwählen;
+ ESCAPE = Ausstieg aus PersEinsatz;
+*128
+16,6,65,22,1
+    *** Aktuelle Besetzung ***
+
+ Mit dem CURSORBLOCK kann anwählt
+ werden, ob neues Personal
+ eingesetzt oder bereits eingesetz-
+ tes Personal umverteilt werden soll.
+
+ Hier kann das aktuelle Personal von
+ eine Stelle auf eine andere umgesetzt
+ werden.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück zum Vormenue;
+*129
+16,6,65,22,1
+    *** Neue Mitarbeiter ***
+
+ Mit dem CURSORBLOCK kann anwählt
+ werden, ob neues Personal
+ eingesetzt oder bereits eingesetz-
+ tes Personal umverteilt werden soll.
+
+ Hier kann den neuen Mitarbeitern
+ eine Stelle zugewiesen bekommen.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück zum Vormenue;
+*130
+16,6,65,22,2
+     *** Umsetzen Produktion ***
+
+ Übersicht über bereits eingesetzte Mit-
+ arbeiter in der Produktion.
+
+ Mit CURSORBLOCK kann die Mitarbeitergruppe
+ anwählt werden, an der Veränderungen bzgl.
+ der Stelle oder der Überstunden vorgenom-
+ men werden sollen.
+
+ Mitarbeiter der Qualifikation [a0..a4]
+ können nur in der Produktion eingesetzt
+ werden.
+ Der Arbeitseinsatz kann an jedem der vier
+ Maschinentypen erfolgen.
+*
+
+ Überstunden sind in der Produktion auf jeden
+ einzelnen Mitarbeiter abzustimmen.
+
+ Zu beachten sind dabei die erhöhten Über-
+ stundenlohnsätze und die Leistungsgrad
+ änderungen.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück zum Vormenue;
+*131
+16,6,65,22,2
+       *** Umsetzen Verwaltung ***
+
+ Übersicht über bereits eingesetzte Mit-
+ arbeiter in der Verwaltung.
+
+ Mit CURSORBLOCK Mitarbeitergruppe anwählen,
+ an der Veränderungen bzgl. der Stelle vor-
+ genommen werden sollen.
+ Überstunden sind hier nicht möglich.
+
+ Mitarbeiter der Qualifikation [b0..b4] können
+ nur in der Verwaltung eingesetzt werden.
+
+ Der Arbeitseinsatz kann in jeder der vier
+ Abteilungen erfolgen.
+*
+
+ Mitarbeiter der Qualifikation b5 fungieren
+ automatisch als Geschäftsführer und sind
+ somit nicht einer einzigen Abteilung
+ zurechenbar.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück zum Vormenue;
+*132
+16,6,65,22,2
+       *** Neue Mitarbeiter ***
+
+ Übersicht über neue, noch keiner Stelle
+ zugeteilte Mitarbeiter.
+
+ Mit CURSORBLOCK Mitarbeitergruppe anwählen,
+ aus der die Mitarbeiter auf ihre Stellen
+ eingesetzt werden sollen.
+
+ Leistungen von nicht eingesetzten Mitar-
+ beitern können in der Simulationsrechnung
+ natürlich nicht berücksichtigt werden.
+
+ Lohnkosten fallen jedoch in voller
+ Höhe an.
+*
+
+ auto-einsatz  verteilt die neuen Mitarbeiter
+ automatisch auf diverse Stellen, jedoch nicht
+ nach ökonomischen Gesichtspunkten, daher nur
+ in Ausnahmesituationen zu empfehlen.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück zum Vormenue;
+*133
+10,10,50,18,1
+ Mit CURSORBLOCK Mitarbeiter anwählen,
+ dessen Arbeitsbedingungen (Stelle/
+ Überstunden) abgeändert werden sollen.
+
+ RETURN = Anwählen;
+ ESCAPE = Zurück ;
+*134
+16,6,65,22,1
+           *** Auswahl Stelle ***
+
+ Mit CURSORBLOCK neue Stelle für den Mit-
+ arbeiter anwählen.
+
+ RETURN = Bestätigen und Abspeichern;
+          weiter zu Überstunden;
+ ESCAPE = Zurück ohne Änderung;
+*135
+16,6,65,22,1
+           *** Auswahl Stelle ***
+
+ Mit CURSORBLOCK neue Stelle für den
+ Mitarbeiter anwählen.
+
+ RETURN = Bestätigen und Abspeichern;
+ ESCAPE = Zurück ohne Änderung;
+*136
+16,6,65,22,1
+        *** Überstundeneingabe ***
+
+ Eingabe von Überstunden. Zulässig sind ganz-
+ zahlige Werte von 0 bis 90.
+ Keine Eingabe bedeutet Beibehalten des
+ bisherigen Wertes.
+
+ RETURN = Bestätigen der Überstunden
+          und Abspeichern;
+ ESCAPE = Beibehalten des bisherigen
+          Wertes;
+*141
+16,6,65,22,2
+           *** Freisetzung ***
+
+ Es kann zwischen 4 ALTERNATIVEN der Frei-
+ setzung und 2 AUSGABEFUNKTIONEN gewählt
+ werden.
+
+ KURZARBEIT ermöglicht die Arbeitszeitver-
+ kürzung für eine gesamte Qualifikationsstufe
+ der Produktion.
+
+ ENTLASSUNG und FRÜHPENSIONIERUNG betreffen
+ den einzelnen Mitarbeiter, erreicht ein
+ Arbeiter das Pensionierungsalter, wird er
+ automatisch pensioniert.
+*
+
+ MINDEREINSATZ bewirkt eine Qualifikations-
+ verringerung um eine Stufe für eine Periode;
+ das zu zahlende Gehalt bleibt jedoch konstant.
+
+ FREISETZUNGSKOSTEN gibt die erzeugten
+ Opportunitätskosten und bilanziellen Kosten
+ der Freisetzung an.
+
+ KULTURINDEX zeigt die durch Maßnahmen der
+ Personalfreisetzung und Entwicklung verursach-
+ ten Kulturindizes auf verschiedenen Ebenen an.
+*142
+16,6,65,22,1
+         *** Auswahl der Gruppe ***
+
+ Es kann gezielt zur Durchführung der Maßnahme
+ zwischen den MITARBEITERN DER PRODUKTION ODER
+ MITARBEITERN DER VERWALTUNG gewählt werden.
+ Durch Auswahl des Auswahlpunktes
+ GESAMTBELEGSCHAFT kann jeder einzelne Mitar-
+ beiter in einer großen Übersicht angewählt
+ werden.
+ ESCAPE verläßt das Fenster.
+*143
+16,6,65,22,1
+         *** Qualifikationsauswahl ***
+
+ Durch Auswahl einer bestimmmten Produktions-
+ oder Verwaltungsqualifikationsstufe kann man
+ in einer Übersicht die einzelnen dieser Qua-
+ lifikation angehörenden Mitarbeiter anwählen;
+ Dabei wird eine durch Mindereinsatz kurz-
+ fristig veränderte Qualifikation nicht
+ beachtet.
+ ESCAPE verläßt das Fenster.
+*144
+16,6,65,22,1
+           *** Kurzarbeit ***
+
+ Es soll die Qualifikationsstufe der Produk-
+ tion ausgewählt werden, deren Kurzarbeits-
+ status geändert werden soll.
+
+ Ist der Status NEIN so ist nach Bestätigen
+ der Return-Taste die Eingabe des Betrags der
+ Stundenkürzung möglich.
+
+ Ist der Status JA so werden gleichzeitig die
+ zu kürzenden Stunden angezeigt.
+*
+ Ein  Bestätigen mit der Return-Taste setzt
+ den Status wieder auf NEIN.
+
+ Beibehalten wird der Status bei Verlassen
+ des Fensters mit Escape.
+
+ Ist der Status NEIN, diese Qualifikations-
+ stufe aber durch eine Maßnahme der letzten
+ Periode gesperrt, so erscheint bei
+ Bestätigung mit Return ein Kontrollfenster
+ und der Status bleibt unverändert.
+*145
+16,6,65,22,2
+            *** Scroll-Window ***
+
+ Es handelt sich hier um eine Auflistung von
+ Mitarbeitern, die durch ausgewählte Merkmale
+ charakterisiert sind.
+ Der inverse Balken zeigt den gerade
+ aktuellen Mitarbeiter an.
+ Bewegt wird der Balken mit den im unteren
+ Fenster angezeigten Funktionstasten.
+ Je nachdem, welche Maßnahme der Freisetzung
+ vorher ausgewählt wurde, wird als letztes
+ Merkmal die aktuelle Ausprägung dieses
+ Charakteristikum angezeigt.
+ Die Abkürzungen sind im unteren Fenster
+ erklärt.
+*
+
+ Ein Bestätigen mit RETURN erzeugt ein
+ "ZOOM_WINDOW" des ausgewählten Mitarbeiters,
+ in dem die Ausprägung der Freisetzungsmaßnahme
+ - bis auf einige sich widersprechende Konstella-
+ tionen - beliebig geändert werden kann.
+ In diesen Fällen erscheint ein Kontrollfenster
+ mit Ausgabe des Grundes.
+ ESCAPE verläßt das Fenster.
+*146
+16,6,65,22,1
+     *** Kurzarbeitstundeneingabe ***
+
+ Die Eingabe einer ganzzahligen Zahl wird
+ erwartet.
+ Liegt diese Zahl oberhalb der vom Spielleiter
+ eingegebenen Grenzen, so erscheint ein
+ Kontrollfenster und eine erneute Eingabe ist
+ möglich.
+ Ist die Zahl innerhalb der erlaubten Grenzen,
+ so erscheint ein Ergebnisfenster.
+*147
+16,6,65,22,1
+       *** Kurzarbeit Ausgabefenster ***
+
+ Die Auswirkungen der durch die Eingabe be-
+ wirkten Kurzarbeit werden angezeigt.
+ Ein Bestätigen mit RETURN setzt die Maßnahme
+ letztentlich um,
+ Ein Abbrechen mit ESCAPE setzt die Kurzarbeit
+ wieder auf den Wert Null.
+*148
+16,6,65,22,1
+           *** Zoom-Window ***
+
+ Hier sieht man die Eigenschaftsausprägungen
+ des ausgewählten Mitarbeiters.
+ Die invers unterlegte Ausprägung kann mit
+ Bestätigen der RETURN-Taste beliebig
+ gewechselt werden.
+ Widerspricht jedoch die Ausprägung vorher
+ angeordneten Maßnahmen, erscheint ein Kon-
+ trollfenster und die alte Ausprägung wird
+ wieder gesetzt.
+ Ein Fensterverlassen ist nur
+ mit der ESCAPE-Taste möglich und mit einem
+ gleichzeitigen Abspeichern der Variablen in
+ der aktuellen Ausprägung verbunden.
+*149
+16,6,65,22,1
+             *** Statistik ***
+
+ Das Statistikfenster gibt eine Übersicht über
+ die Anzahl der bis zum Aufruf angeordneten
+ Freisetzungsmaßnahmen.
+ Es beginnt mit einer Übersicht über die Aus-
+ prägungen der verschiedenen Produktions-
+ qualifikationsstufen.
+ Mit PgDn ist ein Wechsel zu den Verwaltungs-
+ ausprägungen verbunden, von dort erzeugt ein
+ PgUp einen Rücksprung zur Produktionsüber-
+ sicht.
+ Mit jeder anderen Taste kann man das Fenster
+ verlassen.
+*150
+16,6,65,22,1
+         *** Freisetzungskosten ***
+
+ Das Freisetzungskostenfenster gibt eine Über-
+ sicht über die durch die verschiedenen
+ Maßnahmen bewirkte Kosten.
+ Es beginnt mit einer Übersicht über die
+ diversen Kosten der verschiedenen
+ Produktionsqualifikationsstufen.
+ Mit PgDn ist ein Wechsel zu den Verwaltungs-
+ ausprägungen verbunden, von dort erzeugt ein
+ PgUp einen Rücksprung zur Produktionsübersicht.
+ Mit jeder anderen Taste verläßt man das
+ Fenster.
+*151
+16,6,65,22,1
+            *** Kulturindex ***
+
+ Das Kulturfenster zeigt nach verschiedenen
+ Gesichtspunkten differenzierte Kulturindizes
+ an.
+ Eine Ausprägung von 100 % ist neutral, Ab-
+ weichungen von 100 % wirken sich
+ - je nach Vorzeichen -  positiv oder
+ negativ auf den Leistungsgrad  aller Mit-
+ arbeiter aus.
+ Verlassen des Fensters mit beliebiger  Taste.
+*156
+16,6,65,22,1
+       *** Aggregierte Daten ***
+
+ Der gewünschten Menüpunkt kann mit den Cursor-
+ tasten angewählt werden.
+ Mit Return wird die Auswahl bestätigt.
+ Escape bewirkt einen Rücksprung ins
+ Hauptprogramm.
+
+ Aggregierte Daten :
+   Bestand an Mitarbeitern, nach
+   Qualifikationen aufgeschlüsselt.
+*157
+16,6,65,22,1
+          *** Einzeldaten ***
+
+ Der gewünschten Menüpunkt kann mit den Cursor-
+ tasten angewählt werden.
+ Mit Return wird die Auswahl bestätigt.
+ Escape bewirkt einen Rücksprung ins
+ Hauptprogramm.
+
+ Einzeldaten :
+   Anzeige der Datensätze der einzelnen
+   Mitarbeiter.
+*159
+16,6,65,22,1
+          *** Sortierung ***
+
+ Der gewünschte Menuepunkt wird mit den
+ Cursortasten angewählt.
+ Mit Return Auswahl bestätigen.
+ ESC : Rücksprung in das Vorgelagerte Menü.
+
+ Qualifikation :
+     Mitarbeiter werden nach Qualifikation
+     sortiert ausgegeben.
+ Gehalt :
+     Mitarbeiter werden nach Lohngruppen
+     geordnet ausgegeben.
+*160
+16,6,65,22,1
+   *** Sortierung nach Qualifikation ***
+
+ Der gewünschte Menuepunkt wird mit den
+ Cursortasten angewählt.
+ Mit Return Auswahl bestätigen.
+ ESC : Rücksprung in das Vorgelagerte Menü.
+
+ Alle Mitarbeiter, die zu der angewählten
+ Qualifikation gehören, werden in einem Fenster
+ angezeigt.
+*161
+16,6,65,22,1
+   *** Sortierung nach Lohngruppen ***
+
+ Der gewünschte Menüpunkt wird mit den
+ Cursortasten angewählt.
+ Mit Return Auswahl bestätigen.
+ ESC : Rücksprung in das Vorgelagerte
+       Menü.
+
+ Alle Mitarbeiter, die zu dieser Lohngruppe
+ gehören, werden angezeigt. Dabei gelten
+ die Grenzen inclusive, d.h. Mitarbeiter,
+ deren Gehalt gleich der Obergrenze des
+ Auswahlkriteriums sind, werden auch
+ ausgegeben.
+*162
+16,6,65,22,3
+
+        *** Personalübersicht ***
+
+
+ Der Mitarbeiter kann mit den Cursortasten,
+ Page Up, Page Down, Home und End ausgewählt
+ werden.
+
+ Mit Return wird der Lohn des ausgewählten
+ Mitarbeiters editiert.
+
+ ESC  --»  zurückzum vorgelagerten Menü
+*
+
+            Mehrere Sätze ändern
+
+  t,T    --»  Markieren und "Entmarkieren"
+              eines Mitarbeiters
+
+  Strg t --»  Markieren aller Mitarbeiter
+              des gewählten Auswahlkriteriums
+
+  Strg u --»  "Entmarkieren" aller Mitarbeiter
+
+  l,L    --»  Eingabe des Änderungsprozentsatzes
+              und Änderung der Löhne aller
+              markierter Mitarbeiter um diesen
+              Prozentsatz
+*
+
+ Erklärung der gewählten Abkürzungen:
+
+ LGr  : Leistungsgrad
+ Qual : Qualifikation
+ Da?  : Gibt an, ob der Arbeitnehmer einsetzbar
+        ist. Aus Gründen der Übersichtlichkeit
+        werden die nicht verfügbaren Arbeit-
+        nehmer mit * gekennzeichnet.
+        Der Grund, warum der Mitarbeiter nicht
+        verfügbar ist, wird bei der Editierung
+        angezeigt.
+*163
+16,6,65,22,1
+           *** Einzeldaten ***
+
+ Hier erfolgt eine Editierung der Einzeldaten
+ des ausgewählten Mitarbeiters.
+ Man erfährt hier die Begründung für die
+ Nichteinsetzbarkeit eines Mitarbeiters und
+ eine ausgewählte Einzeldaten.
+
+ Mit ESC springt man zurück zur
+ Datensatzauswahl.
+*164
+16,6,65,22,1
+           *** Lohnänderung ***
+
+ Hier ist eine Lohnänderung der ausgewählten
+ Person möglich.
+ Dieser Lohn wird nach unten hin bei den
+ Arbeitern durch den Tariflohn, bei den
+ Verwaltungsangestellten durch das
+ Mindestgehalt begrenzt. Dieser wird in der
+ unteren Spalte auch editiert.
+ Die Obergrenze liegt beim Gehalt der Ver-
+ waltung bei 999999 DM/Periode, in der
+ Produktion bei 200 DM/Std.
+ Bei einer falschen Eingabe wird der alte
+ Lohn wieder gesetzt.
+ Mit <ESC> zurück zur Datensatzauswahl.
+*165
+16,6,65,22,1
+       *** Aggregierte Daten ***
+
+ Mit Cursor rechts, Cursor links kann der
+ zweite Teil der Tabelle angewählt werden.
+
+ Mit ESC kehrt man zum vorhergehenden Menü
+ zurück.
+*166
+16,6,65,22,1
+     *** Fehler beim Dateizugriff ***
+
+ Ihre Personaldatei kann nicht geöffnet werden.
+
+ Wenn ein Teammitglied oder der Spielleiter
+ auf die Datei zugreift kann kein anderes
+ Terminal gleichzeitig zugreifen.
+ Falls dies nicht der Fall ist, bitte den
+ Spielleiter benachrichtigen.
+*167
+16,6,65,22,1
+     *** Bestandsanalyse ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Personalmanagementfelder.
+
+ In der Bestandsanalyse sind Lohnänderungen
+ möglich.
+ Außerdem wird der Istbestand aggregiert und
+ in Einzeldaten angezeigt.
+*168
+16,6,65,22,1
+     *** Bedarfsbestimmung ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Personalmanagementfelder.
+
+
+ In der Bedarfsbestimmung wird der Sollbestand
+ in Abhängigkeit vom einzugebenden Produktions-
+ ziel und die Abweichung angegeben.
+*169
+16,6,65,22,1
+          *** Beschaffung ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Managementfelder der Personalveränderung.
+
+ Beschaffung gibt die Möglichkeit, Mitarbeiter
+ vom Arbeitsmarkt anzufordern und Mitarbeiter,
+ die vom Arbeitsmarkt zugeteilt wurden, einzu-
+ stellen oder abzulehnen.
+*170
+16,6,65,22,1
+          *** Entwicklung ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Managementfelder der Personalveränderung.
+
+ Entwicklung gibt die Möglichkeit, den Leis-
+ tungsgrad des Mitarbeiters zu erhöhen oder
+ den Qualifikationsgrad zu erhöhen. Außerdem
+ findet eine Ausgabe des Kulturindexes statt.
+*171
+16,6,65,22,1
+          *** Freisetzung ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Managementfelder der Personalveränderung.
+
+ Freisetzung gibt die Möglichkeit, Kurzarbeit
+ für eine Qualifikationsstufe zu verordnen,
+ einzelne Mitarbeiter zu entlassen,
+ Leute für eine Periode eine Qualifikations-
+ stufe niedriger einzusetzen, und Arbeiter mit
+ dem entsprechenden Alter frühzupensionieren.
+ Außerdem werden Freisetzungskosten und Kultur-
+ index angezeigt.
+*172
+16,6,65,22,1
+          *** Einsatz ***
+
+ Auswahlmenü zum Anwählen der einzelnen
+ Personalmanagementfelder.
+
+ Der Einsatz ordnet neue Mitarbeiter
+ Arbeitsplätzen zu und erlaubt weiterhin ein
+ Umsetzen von schon eingesetzten Mitarbeitern.
+*173
+16,6,65,22,1
+         *** Kosten ***
+
+   umfasst
+     - Lohnänderung
+     - Kostenübersicht
+
+*173
+16,6,65,22,1
+          *** Kostenübersicht ***
+
+ Die Kostenübersicht gibt einen nach Qualifi-
+ kationen unterschiedenen Überblick über die
+ im Personalbereich anfallenden Kosten.
+*175
+16,6,65,22,1
+      *** Produktionsplanung ***
+
+ Zu bestimmen ist hier der Sollbestand an
+ Produktions- und Verwaltungspersonal.
+
+ Der Bestand an Produktionspersonal ist ab-
+ hängig von der Produktionsmenge, die
+ aber auch zu Testzwecken beliebig einge-
+ geben werden kann.
+*176
+16,6,65,22,1
+      *** Verwaltungsplanung ***
+
+ Zu bestimmen ist hier der Sollbestand an
+ Produktions- und Verwaltungspersonal.
+
+ Der Bestand an Verwaltungspersonals ist
+ abhängig vom Ist-Bestand der
+ Produktionsmitarbeiter.
+*177
+16,6,65,22,1
+   *** Produktionsmengeneingabe ***
+
+ Hier können die Produktionsmengen einge-
+ geben werden, zu der der optimale Bestand
+ an Mitarbeitern bestimmt werden soll.
+ Sie sind vorbesetzt mit der geplanten
+ Produktion aus dem Produktionsbereich.
+
+ Ist die Eingabe abgeschlossen, so kann man
+ mit ESC den Ergebnisbildschirm aufrufen.
+ Sollte eine Maschinenrestriktion greifen,
+ so wird dies kurz angezeigt, dann wird aber
+ bei Betätigen von ESC oder Return der Ergeb-
+ nisbildschirm aufgebaut.
+*178
+16,6,65,22,1
+      *** Produktionsplanung ***
+
+ Hier wird das benötigte Produktionspersonal
+ pro Qualifikationsstufe angezeigt, um die
+ oben ausgegebene Produktionsmenge zu verwirk-
+ lichen.
+ Bei den angezeigten Mitarbeitern
+ handelt es sich Durchschnittsarbeiter pro
+ Qualifikation.
+ Die Überdeckung bzw. Unterdeckung zeigt an,
+ um wieviel der Ist-Bestand vom Soll-Bestand
+ pro Qualifikation abweicht.
+*179
+16,6,65,22,2
+      *** Verwaltungsplanung ***
+
+ Hier wird das ideale Verwaltungspersonal in
+ Abhängigkeit vom Produktionspersonal
+ angegeben.
+ Negative Differenzen bedeuten eine Unter-
+ deckung, positive Differenzen einen Über-
+ schuß an Mitarbeitern.
+ Dabei ist zu beachten, daß nicht eingesetzte
+ neue Mitarbeiter bereits bei Idealbesetzung
+ pro Qualifikationsstufe mitzählen, da sie
+ jedoch noch keinem Abteilung zugeordnet
+ sind, nicht bei der Idealbesetzung pro Abtei-
+ lung miteinbezogen sind.
+*
+ Im Groben gilt:
+
+ -Die Mitarbeiter der Verwaltung sollten
+  etwa 1/4 des Gesamtpersonals ausmachen.
+ -Die Anzahl in den Qualifikationstufen
+  b0 bis b4 verhalte sich etwa:
+  1 : 1 : 3 : 2 : 1
+ -Die Anzahl der Mitarbeiter in den Abtei-
+  lungen Werbung bis Finanz verhalte sich
+  etwa:
+  2 : 1 : 2 : 2
+ -Die Anzahl  der Geschäftsführer ist ab-
+  hängig von der Unternehmensgröße
+*185
+16,6,65,22,1
+          *** Lohnänderung ***
+
+ Der gewünschten Menüpunkt kann mit den Cursor-
+ tasten angewählt werden.
+ Mit Return wird die Auswahl bestätigt.
+ Escape bewirkt einen Rücksprung ins
+ Hauptprogramm.
+
+ Lohnänderung :
+   Funktionsgleich mit Einzeldaten,
+   nur mit der Möglichkeit das Gehalt
+   des Mitarbeiters zu verändern.
+*186
+16,6,65,22,1
+          *** Kostenübersicht ***
+
+ Die Kostenübersicht gibt einen nach Qualifi-
+ kationen unterschiedenen Überblick über die
+ im Personalbereich anfallenden Kosten.
+*210
+16,6,65,22,1
+
+            *** ROHSTOFFE ***
+
+    In dem Unterpunkt 'Rohstoffe' können
+    Sie die gewünschten Bestellmengen und
+    Ihre Preisangebote eingeben.
+    Falls das Marktvolumen bei einem der
+    vier Rohstoffe kleiner ist als die
+    Gesamtbestellmenge aller Unternehmen,
+    wird die Liefermenge über die Preis-
+    setzung, die bestellte Menge, den
+    Preis- und den Mengenschwankungsindex
+    verteilt.
+    Die Rohstoffe werden mit einer Periode
+    Verzögerung geliefert.
+*211
+16,6,65,22,1
+
+         *** MASCHINELLE ANLAGEN ***
+
+     Der Menuepunkt 'Maschinelle Anlagen'
+     besteht aus den Teilbereichen:
+
+     - BESTELLUNG
+     - VERSCHROTTUNG
+
+     Bitte beachten Sie bei der Bestellung,
+     daß für jede neue Maschine eine Periode
+     zur Installation benötigt wird, bevor
+     sie in der Produktion eingesetzt werden
+     kann.
+*212
+16,6,65,22,1
+
+            *** BETRIEBSSTOFFE ***
+
+      Die bestellten Betriebsstoffe werden
+      sofort in vollem Umfang geliefert,
+      und können in der laufenden Periode
+      in der Produktion eingesetzt werden.
+
+      Der Betriebsstoffbedarf ist nur von
+      der Anzahl der eingesetzten Maschinen
+      abhängig.
+*213
+16,6,65,22,1
+
+           *** PRODUKTIONSMENGE ***
+
+     In diesem Menuepunkt können Sie die
+
+     - GEPLANTEN PRODUKTIONSMENGEN
+     - PRODUKTIONSREIHENFOLGE
+     - INSTANDHALTUNGSSATZ
+
+     eingeben.
+
+     Den Instandhaltungsatz sollten Sie
+     größer als den höchsten Auslastungs-
+     grad eines Maschinentyps setzten.
+
+
+*214
+16,6,65,22,1
+
+           *** HANDELSWARE ***
+
+   Zusätzlich zu Ihrer eigenen Produktion
+   können Sie auch Handelsware kaufen und
+   zusammen mit Ihren selbsterstellten
+   Produkten verkaufen.
+
+   Die Handelsware, die Sie jetzt bestellen,
+   ist sofort verfügbar und kann noch in
+   diesem Quartal verkauft werden.
+
+   Beim Verkauf wird nicht zwischen den
+   selbst produzierten und den zugekauften
+   Produkten unterschieden.
+*215
+16,6,65,22,1
+
+           *** PLANUNGSFUNKTION ***
+
+     Die Planungsfunktion liefert einen
+     Vergleich über den Bestand und den
+     Bedarf der einzelnen Produktions_
+     faktoren in Abhängigkeit von der
+     geplanten Produktionsmenge.
+
+     Bitte beachten Sie, daß die hier zur
+     Planung eingegebenen Produktionswerte
+     in den Menuepunkt 'PRODUKTIONSMENGEN'
+     übertragen werden.
+*216
+16,6,65,22,1
+
+       *** MASCHINEN - BESCHAFFUNG ***
+
+    Bei der Maschinenbestellung müssen Sie
+    darauf achten, daß pro Maschinentyp
+    maximal 20 Stück zulässig sind.
+
+    Falls Sie durch Ihre Bestellung eine
+    größere Gesamtzahl erreichen, erfolgt
+    eine Warnung.
+
+    Sie können dann entweder die Bestell-
+    menge oder Ihren derzeitigen Bestand
+    durch vorzeitige Verschrottung
+    verringern.
+*217
+16,6,65,22,1
+
+      *** MASCHINEN - VERSCHROTTUNG ***
+
+   In dem Menuepunkt 'Verschrottung' wird
+   Ihr aktueller Maschinenbestand in einem
+   SCROLL - WINDOW aufgelistet.
+
+   Sie können bei jeder Maschine entscheiden,
+   ob Sie eine vorzeitige Verschrottung
+   beabsichtigen.
+
+   Die Vorbesetzung können Sie mit der
+   'RETURN - Taste' verändern.
+*221
+16,6,65,22,2
+
+             *** ROHSTOFFE ***
+
+  In diesem Fenster können Sie Ihre Bestell-
+  mengen und Ihre Preisangebote für die
+  Rohstoffmärkte eingeben.
+
+  Ihre Preissetzung muß größer als der
+  Mindestpreis und kleiner als 1000 DM sein.
+
+  Die maximale Bestellmenge wird durch eine
+  feste Obergrenze von 100000 ME bzw. eine
+  flexible Grenze in Abhängigkeit von den
+  mitspielenden Unternehmen gebildet.
+*
+
+  Maximaler Anteil am Gesamtmarktvolumen:
+
+    -  1 -  5  Unternehmen  :  60 %
+    -  6 - 10     "         :  40 %
+    - 11 - 15     "         :  30 %
+    - 16 - 20     "         :  20 %
+
+
+  Beachten Sie bei Ihrer Planung, daß starke
+  Schwankungen der Preisangebote und der
+  Bestellmenge sich negativ auf Ihren Preis-
+  bzw. Mengenindex auswirken.
+*222
+16,6,65,22,2
+
+             *** ROHSTOFFE ***
+
+  In diesem Fenster können Sie Ihre Bestell-
+  mengen und Ihre Preisangebote für die
+  Rohstoffmärkte eingeben.
+
+  Ihre Preissetzung muß größer als der
+  Mindestpreis und kleiner als 1000 DM sein.
+
+  Die maximale Bestellmenge wird durch eine
+  feste Obergrenze von 200000 ME bzw. eine
+  flexible Grenze in Abhängigkeit von den
+  mitspielenden Unternehmen gebildet.
+*
+
+  Maximaler Anteil am Gesamtmarktvolumen:
+
+    -  1 -  5  Unternehmen  :  60 %
+    -  6 - 10     "         :  40 %
+    - 11 - 15     "         :  30 %
+    - 16 - 20     "         :  20 %
+
+
+  Beachten Sie bei Ihrer Planung, daß starke
+  Schwankungen der Preisangebote und der
+  Bestellmenge sich negativ auf Ihren Preis-
+  bzw. Mengenindex auswirken.
+*223
+16,6,65,22,2
+
+             *** ROHSTOFFE ***
+
+  In diesem Fenster können Sie Ihre Bestell-
+  mengen und Ihre Preisangebote für die
+  Rohstoffmärkte eingeben.
+
+  Ihre Preissetzung muß größer als der
+  Mindestpreis und kleiner als 1000 DM sein.
+
+  Die maximale Bestellmenge wird durch eine
+  feste Obergrenze von 400000 ME bzw. eine
+  flexible Grenze in Abhängigkeit von den
+  mitspielenden Unternehmen gebildet.
+*
+
+  Maximaler Anteil am Gesamtmarktvolumen:
+
+    -  1 -  5  Unternehmen  :  60 %
+    -  6 - 10     "         :  40 %
+    - 11 - 15     "         :  30 %
+    - 16 - 20     "         :  20 %
+
+
+  Beachten Sie bei Ihrer Planung, daß starke
+  Schwankungen der Preisangebote und der
+  Bestellmenge sich negativ auf Ihren Preis-
+  bzw. Mengenindex auswirken.
+*224
+16,6,65,22,1
+            *** BETRIEBSSTOFFE ***
+
+  Die Betriebsstoffe, die Sie in dieser Periode
+  bestellen, stehen Ihnen noch in der laufenden
+  Periode zur Verfügung.
+  Die Bestellmenge darf nicht größer als 10000
+  sein.
+  Bei Ihrer Planung sollten Sie die möglichen
+  Ersparnisse durch Mengenrabatt mit den zu-
+  sätzlichen Lagerkosten beachten.
+  Rabattstaffelung (in % des Grundpreises)
+  - Bestellmenge <   500   -->  100   %
+  - Bestellmenge >=  500   -->   98   %
+  - Bestellmenge >= 1000   -->   96.5 %
+  - Bestellmenge >= 1500   -->   95   %
+*225
+16,6,65,22,1
+
+            *** HANDELSWARE ***
+
+     Durch den Zukauf von Handelsware
+     können Sie Produktionsengpässe
+     ausgleichen und so Ihren Markt-
+     anteil bei dem bestellten Produkt
+     behaupten.
+
+     Die Bestellmenge ist pro Produkt
+     auf 50000 STK pro Quartal begrenzt.
+
+     Der Bezugspreis kann in jeder Periode
+     vom Spielleiter neu gesetzt werden.
+*226
+16,6,65,22,1
+
+         *** MASCHINELLE ANLAGEN ***
+
+   Beachten Sie bei Ihrer Maschinenbestellung,
+   daß jedes Unternehmen maximal 20 Maschinen
+   pro Typ besitzen kann.
+   Der Spielleiter kann in jeder Periode den
+   Neupreis, die maximale Kapazität, die
+   Nutzungsdauer und die Verschrottungskosten
+   verändern.
+   Da die Instandhaltungskosten mit zunehmender
+   Laufzeit steigen, kann es vorteilhaft sein,
+   eine alte Maschine vorzeitig durch eine neue
+   Maschine zu ersetzen.
+*227
+16,6,65,22,1
+
+           *** PRODUKTIONSMENGEN ***
+
+     Die geplante Produktionsmenge ist pro
+     Produkt auf 99999 STK begrenzt.
+
+     Sie legen die Produktionsreihenfolge
+     durch die Eingabe der Präferenzordnung
+     fest.
+
+     Der Instandhaltungssatz begrenzt den
+     maximalen Auslastungsgrad Ihrer Maschinen.
+     Er muß zwischen 50 - 100 % gewählt werden.
+*228
+16,6,65,22,1
+       *** MASCHINEN - VERSCHROTTUNG ***
+
+   In diesem SCROLL-WINDOW wird der aktuelle
+   Maschinenbestand Ihres Unternehmens aufge-
+   listet.
+
+   Innerhalb des Fensters können Sie mit den
+   Cursortasten die Bildschirmposition um eine
+   Stelle nach oben bzw. nach unten verändern.
+
+   Mit 'Page Up' und 'Page down' springen Sie
+   10 Positionen in die gewählte Richtung.
+
+   Die Vorbesetzung können Sie mit der 'RETURN-
+   Taste' verändern.
+*231
+16,6,65,22,1
+             *** ROHSTOFFE ***
+
+   In diesem Fenster können Sie die Mindest-
+   preise und die Marktvolumen für die vier
+   Rohstoffarten festlegen.
+
+   Der Mindestpreis kann zwischen 5.00 DM und
+   100.00 DM variiert werden.
+
+   Die Vorbesetzung für das Marktvolumen
+   errechnet sich bei der Periodenfortschreibung
+   selbstständig. Sie können es aber natürlich
+   noch nachträglich in dem Intervall von
+   10000 bis 10 Millionen verändern.
+*232
+16,6,65,22,1
+
+           *** BETRIEBSSTOFFE ***
+
+    Hier können Sie die Grundpreise für die
+    drei Betriebsstoffarten eingeben.
+
+    Die Preissetzung muß zwischen 1.00 und
+    100.00 DM liegen.
+
+    Falls Sie die Preise der Vorperiode nicht
+    verändern möchten, können Sie diesen Menue-
+    punkt übergehen. Die Vorbesetzung wird dann
+    zur aktuellen Preissetzung.
+*233
+16,6,65,22,1
+
+            *** HANDELSWARE ***
+
+      In diesem Menuepunkt können Sie die
+      Bezugspreise für die Handelsware
+      eingeben.
+
+      Der Eingabewert muß größer als 1.00
+      und kleiner 10000.00 DM sein.
+
+      Bitte beachten Sie vor Ihrer Preis-
+      setzung die Marktpreiseentwicklung
+      der drei Produkte.
+
+*234
+16,6,65,22,1
+         *** MASCHINELLE ANLAGEN ***
+
+    In diesem Eingabefenster können Sie die
+    Rahmendaten für die vier Maschinentypen
+    bestimmen.
+    Der Neupreis muß zwischen 500000 und
+    5 Millionen DM festgelegt werden.
+    Die Verschrottungskosten liegen im Bereich
+    von 10000 bis 200000 DM.
+    Die maximal realisierbare Kapazität kann
+    3000 - 9000 KE pro Maschine betragen.
+    Die Nutzungsdauer können Sie im Intervall
+    von 5 - 20 Perioden eingeben.
+    Bitte vermeiden Sie große Veränderungen
+    der Relationen.
+*240
+16,6,65,22,1
+          *** MASCHINELLE ANLAGEN ***
+
+   Jedem Unternehmen stehen zur Produktion
+   vier verschiedene Maschinentypen zur
+   Verfügung.
+
+   Sie können hier die Maschinenpreise,
+   die Verschrottungskosten, die maximalen
+   Kapazitätseinheiten und die Nutzungsdauer
+   für alle Maschinentypen festlegen.
+
+   Bei Ihrer Eingabe sollten Sie darauf
+   achten, daß keine zu großen Schwankungen
+   entstehen, und die Relationen nicht zu
+   stark verändert werden.
+*241
+16,6,65,22,1
+            *** ROHSTOFFE ***
+
+    In diesem Menuepunkt legen Sie die
+    Mindestpreise und die Marktvolumen
+    für die vier Rohstoffmärkte fest.
+
+    Mindestpreise: 5.00 - 100.00 DM
+    Marktvolumen : 10000 - 10000000
+
+    In der Periodenfortschreibung wird
+    anhand der Marktnachfrage und dem
+    Durchschnittspreis automatisch ein
+    neues Marktvolumen berechnet.
+    Dieser Wert wird zur Vorbesetzung
+    der Folgeperiode.
+*242
+16,6,65,22,1
+
+          *** BETRIEBSSTOFFE ***
+
+     In diesem Menuepunkt können Sie die
+     Marktpreise für die drei Betriebs-
+     stoffe festlegen.
+
+     Diese Preise werden zur Berechnungs-
+     grundlage für die Rabattstaffelung.
+
+     Eingabeintervall: 1.00 - 100.00 DM
+
+*243
+16,6,65,22,1
+
+          *** HANDELSWARE ***
+
+   Zusätzlich zur Eigenproduktion können
+   die Unternehmen Handelsware kaufen und
+   weitervermarkten.
+
+   In diesem Eingabefenster können Sie die
+   Bezugspreise für die Handelsware festlegen.
+
+   Bei Ihrer Preissetzung sollten Sie die
+   veränderten Marktpreise der drei Produkte
+   beachten.
+
+*250
+16,6,65,22,2
+
+        *** MODELLRECHNUNGSFAKTOREN ***
+
+
+   In diesem Fenster können Sie Schätzfaktoren
+   für Marktveränderungen eingeben.
+   Die Werte können zwischen 50 und 150 % fest-
+   gelegt werden. ( Unveränderte Marktsituation
+   entspricht 100 % )
+
+   Falls Sie in dieser Periode einen Markt-
+   forschungsbericht angefordert haben, wird
+   dieser als Datengrundlage berücksichtigt.
+*
+
+   Nach Betätigen der
+
+                F5 - T A S T E
+
+   können sie optional die von Ihnen selbst
+   prognostizierten Absatzzahlen eingeben.
+
+   Hier wirken nurmehr der Vertriebspersonal-
+   bestand und die Produktionsmengen restriktiv,
+   nicht mehr dagegen die Gegebenheiten auf
+   den Absatzmärkten.
+
+*901
+17,6,62,20,1
+
+  Mit " SENDEN " gelangen Sie zur
+  nächsten Auswahl, in der Sie Nachrichten
+  an Unternehmen und den Spielleiter
+  senden können.
+
+  Mit " EMPFANG " erreichen Sie
+  die Empfangsdatei, um eine bzw. mehrere
+  an Sie gesendete Nachrichten zu lesen.
+
+  RETURN = Anwählen.
+  ESC    = Verlassen des Programms.
+*902
+19,7,63,18,2
+  Hier ist Ihnen die Auswahl gegeben,
+  an die von Ihnen gewünschten Unter-
+  nehmen eine Nachricht zu senden.
+
+  " ALL " = Senden an alle Unternehmen
+            und an den Spielleiter.
+  " SPL " = Senden an den Spielleiter.
+
+  RETURN = Anwählen.
+  ESC    = Zurück zum Vormenue.
+*
+  " SEND " = Aufruf des Texteditors.
+
+  Mit dem Texteditor können Sie beliebige
+  Texte bearbeiten, wobei Ihnen die
+  wichtigsten Funktionen des Turbo Pascal
+  Editors zur Verfügung stehen.
+
+  ESC = Verlassen des Texteditors.
+*903
+24,17,60,25,1
+
+  Zulässige Eingaben : J/j, N/n.
+
+  J / j = Senden der Nachricht.
+  N / n = Zurück zum Anfangsmenue,
+          ohne zu senden.
+*904
+24,17,60,24,1
+
+  Mit den Cursor-Tasten können
+  Sie die Empfangsdatei lesen.
+
+  ESC = Aufruf der Löschfunktion.
+*905
+21,17,59,25,1
+
+  Zulässige Eingaben : J/j, N/n.
+
+  J / j = Löschen der Empfangsdatei.
+  N / n = Zurück zum Anfangsmenue,
+          ohne zu löschen.
+*950
+15,10,65,23,1
+
+
+        *** Bilanz/GuV/Kalkulation ***
+
+   Kurzfassungen  von Bilanz  und   Gewinn-
+   und Verlustrechnung und  Selbstkostenbe-
+   rechnung der letzten Periode.
+
+
+*951
+15,10,65,23,1
+          *** Zahlungsverhalten ***
+
+   Skontogewährung :
+   In  Abhängigkeit   von  dem  von   Ihnen
+   gewährten Skontosatz  treffen  Ihre Kun-
+   den ihre Entscheidung über Sofortzahlung
+   mit Skontoinanspruchnahme  oder  Zahlung
+   in der nächsten Periode.
+
+   Skontoinanspruchnahme :
+   Gleichermaßen können Sie den Prozentsatz
+   Ihrer eigenen Skontoinanspruchnahme  be-
+   stimmen.
+
+*952
+15,10,65,23,2
+           *** Kreditaufnahme ***
+
+   Sie können hier mittel- und langfristige
+   Kredite   aufnehmen,  um   Überziehungs-
+   kredite und die damit einhergehende hohe
+   Zinsbelastung zu vermeiden.
+
+   Die Überziehungskredite werden  zum Ende
+   der  Periode  automatisch  vom  Programm
+   aufgenommen,   falls  der  Kassenbestand
+   (Zahlungsmittelbestand) nicht ausreicht.
+*
+   Die langfristigen Kredite laufen über  5
+   Perioden und werden zum Ende der vierten
+   und   fünften  Periode  je  zur   Hälfte
+   getilgt.
+
+   Die mittelfristigen Kredite laufen  über
+   3  Perioden  und  werdem  zum  Ende  der
+   dritten Periode in einem Betrag getilgt.
+
+   Der  Ist/Plan - Tilgungsplan  zeigt  die
+   bestehenden und geplanten  Ein- und Aus-
+   zahlungen für 5 Perioden im Voraus an.
+
+*953
+15,10,65,23,1
+
+            *** Finanzanlagen ***
+
+   4 verschiedene Anlagealternativen
+
+   Als  Risikoanlage  sind  Wertpapiere  zu
+   empfehlen,   da  hier  auch  Kursgewinne
+   realisiert werden können.
+
+   F5-Taste ---» Planungsfunktion
+                 zeigt die Zahlungsreihen
+                 an
+
+
+
+
+
+
+*1000
+16,6,65,22,2
+
+            *** STATISTIK ***
+
+  Alle in der Statistik aufbereiteten Daten
+  sind vergangenheitsbezogen,
+  d.h. dargestellt sind die Werte der
+  vorangegangenen Perioden bzw. die daraus
+  resultierenden Ergebnisse.
+
+  Daher ist die Statistik erst ab der
+  zweiten Spielperiode verfügbar.
+*
+  -> UNTERNEHMENSDATEN
+     Hier kann die Entwicklung verschiedener
+     Bestands- und Stromgrößen über die ver-
+     gangenen Perioden verglichen werden.
+
+  -> PRODUKTDATEN
+     Unter diesem Punkt können rein produkt-
+     bezogene Daten abgerufen werden.
+
+  -> RELATIVZIFFERN
+     Die gebräuchlichsten Unternehmenskenn-
+     ziffern, welche Aufschluß über die
+     wirtschaftliche Situation in den ver-
+     gangenen Perioden geben.
+
+*1001
+16,6,65,22,2
+
+            *** STATISTIK ***
+
+  Alle in der Statistik aufbereiteten Daten
+  sind vergangenheitsbezogen,
+  d.h. dargestellt sind die Werte der
+  vorangegangenen Perioden bzw. die daraus
+  resultierenden Ergebnisse.
+
+  Daher ist die Statistik erst ab der
+  zweiten Spielperiode verfügbar.
+*
+  -> UNTERNEHMENSDATEN
+     Hier kann die Entwicklung verschiedener
+     Bestands- und Stromgrößen über die ver-
+     gangenen Perioden verglichen werden.
+
+  -> PRODUKTDATEN
+     Unter diesem Punkt können rein produkt-
+     bezogene Daten abgerufen werden.
+
+  -> RELATIVZIFFERN
+     Die gebräuchlichsten Unternehmenskenn-
+     ziffern, welche Aufschluß über die
+     wirtschaftliche Situation in den ver-
+     gangenen Perioden geben.
+
+*1002
+16,6,65,22,2
+
+            *** STATISTIK ***
+
+  Alle in der Statistik aufbereiteten Daten
+  sind vergangenheitsbezogen,
+  d.h. dargestellt sind die Werte der
+  vorangegangenen Perioden bzw. die daraus
+  resultierenden Ergebnisse.
+
+  Daher ist die Statistik erst ab der
+  zweiten Spielperiode verfügbar.
+*
+  -> UNTERNEHMENSDATEN
+     Hier kann die Entwicklung verschiedener
+     Bestands- und Stromgrößen über die ver-
+     gangenen Perioden verglichen werden.
+
+  -> PRODUKTDATEN
+     Unter diesem Punkt können rein produkt-
+     bezogene Daten abgerufen werden.
+
+  -> RELATIVZIFFERN
+     Die gebräuchlichsten Unternehmenskenn-
+     ziffern, welche Aufschluß über die
+     wirtschaftliche Situation in den ver-
+     gangenen Perioden geben.
+
+*1003
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1004
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1005
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1006
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1007
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1008
+16,6,65,22,1
+
+            *** STATISTIK ***
+
+  Dargestellt ist jeweils der Vergleich der
+  spielenden Unternehmen anhand von Daten
+  der vergangen Spielperiode.
+
+  Angezeigt wird also der aktuelle Spielstand.
+
+*1009
+16,6,65,22,1
+
+           *** ABSATZ ***
+
+  Wählen Sie mit Hilfe der Cursortasten
+  die zu ändernde Position an.
+
+*1010
+16,6,65,22,1
+
+           *** ABSATZ ***
+
+  Nehmen Sie nun die gewünschte Änderung
+  mit Hilfe der Cursortasten vor.
+
+*1011
+16,6,65,22,1
+
+           *** PREISPOLITIK ***
+
+  Hier können geplante Preise und Absatz-
+  mengen eingegeben werden.
+
+  Dazu werden Informationen über aktuelle
+  Bestände und geplante Produktionsmengen,
+  sowie Vergleichsdaten aus der Vorperiode
+  angegeben.
+
+*1012
+16,6,65,22,1
+
+            *** WERBUNG ***
+
+  Legen Sie hier für jedes Produkt Ihre
+  geplanten Werbeaufwendungen fest.
+
+  Zusätzlich sollten die Ausgaben prozentual
+  auf verschiedene Medien verteilt werden,
+  um eine effiziente Werbung zu gewährleisten.
+*1013
+16,6,65,22,1
+
+            *** VERTRIEB ***
+
+  Legen Sie hier für jedes Produkt Ihre
+  geplanten Vertriebsaufwendungen fest.
+
+  Zusätzlich sollten die Ausgaben prozentual
+  auf verschiedene Zwecke verteilt werden,
+  um eine effiziente Vertriebspolitik zu
+  gewährleisten.
+*1014
+16,6,65,22,1
+
+             *** FORSCHUNG ***
+
+  Legen Sie hier für jedes Produkt Ihre
+  geplanten Forschungsaufwendungen fest.
+
+  Zusätzlich sollten die Ausgaben prozentual
+  auf verschiedene Schwerpunkte verteilt
+  werden,um eine effiziente Forschung zu
+  gewährleisten.
+*1015
+16,6,65,22,1
+
+           *** MARKTFORSCHUNG ***
+
+  Wählen Sie einen Buchstaben aus oder
+  verlassen Sie die Marktforschung mit
+  <ESCAPE>.
+
+  Die Kosten für den Marktforschungsbericht
+  sind bereits erfaßt. Sie können nun ohne
+  weitere Kosten beliebig oft den Markt-
+  forschungsbericht inanspruchnehmen.
+*1016
+16,6,65,22,1
+
+           *** MARKTFORSCHUNG ***
+
+  Dieses Menue ermöglicht eine Drucker-
+  ausgabe einiger Aspekte des Marktfor-
+  schungsberichts.
+
+  Graphiken können dabei nicht übertragen
+  werden. Der Ausdruck gibt nichts weiter
+  als den Bildschirminhalt des jeweiligen
+  Menuepunktes wider. Daher wird ein Ausdruck
+  nur in Ausnahmesituationen empfohlen.
+*1017
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+  Wählen Sie bitte an dieser Stelle, für
+  welches Produkt die folgenden Berechnungen
+  durchgeführt werden sollen.
+
+  Mit <ESCAPE> verlassen Sie die Prognose
+  und kehren zurück zum Hauptmenue.
+*1018
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+  Wählen Sie bitte an dieser Stelle, für
+  welches Produkt die folgenden Berechnungen
+  durchgeführt werden sollen.
+
+  Mit <ESCAPE> verlassen Sie die Prognose
+  und kehren zurück zum Hauptmenue.
+*1019
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+  Wählen Sie bitte an dieser Stelle, für
+  welches Produkt die folgenden Berechnungen
+  durchgeführt werden sollen.
+
+  Mit <ESCAPE> verlassen Sie die Prognose
+  und kehren zurück zum Hauptmenue.
+*1020
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+
+  Die Prognose versucht, auf Basis der
+  Vergangenheitsdaten Ihres Unternehmens einen
+  Trend für die Zukunft anzugeben.
+*1021
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+
+  Die Prognose versucht, auf Basis der
+  Vergangenheitsdaten Ihres Unternehmens einen
+  Trend für die Zukunft anzugeben.
+*1022
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+
+  Die Abhängigkeitsanalyse ermittelt Korre-
+  lationen zwischen ausgewählten Entschei-
+  dungsdaten und einigen Kennzahlen zum
+  Unternehmenserfolg.
+*1023
+16,6,65,22,1
+
+           *** ABSATZPROGNOSE ***
+
+  Sie können hier jeweils einen Wert abändern,
+  um eine Prognose der daraus resultierenden
+  Zukunftsentwicklung erstellen zu lassen.
+
+  Nach der Eingabe erreichen Sie mit <RETURN>
+  eine graphische Auswertung.
+  Wenn Sie keinen Wert ändern möchten, drücken
+  Sie <ESCAPE>, um aus der Eingabefunktion
+  herauszukommen.
+  Danach kann die Grafik mit <RETURN> aufgeru-
+  fen oder das Fenster mit <ESCAPE> verlassen
+  werden.
+*
+

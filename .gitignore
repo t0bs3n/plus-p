@@ -1,0 +1,18 @@
+# build output (web/build.sh)
+dist/
+web/app.js
+web/app_solo.js
+web/plusp.html
+web/plusp_full.html
+web/assets.ts
+web/images.ts
+# test artefacts
+web/shots/
+server/test/shots/
+php/test/shots/
+# local
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+php/config.php

@@ -1,0 +1,2041 @@
+
+PROC P21_0020  (ret ('near', 0), ends ~0469)
+    StrStore(@'Produkt A', @G_9c92, 10)
+    wG_9c9d := 0x9a7f
+    wG_9c9f := 0x9999
+    wG_9ca1 := 0x1999
+    wG_9ca3 := 0xcd7e
+    wG_9ca5 := 0xcccc
+    wG_9ca7 := 0x4ccc
+    wG_9ca9 := 0xcd7d
+    wG_9cab := 0xcccc
+    wG_9cad := 0x4ccc
+    wG_9caf := 0
+    wG_9cb1 := 0
+    wG_9cb3 := 0
+    wG_9cb5 := 0x9a7f
+    wG_9cb7 := 0x9999
+    wG_9cb9 := 0x1999
+    wG_9cbb := 0xcd7e
+    wG_9cbd := 0xcccc
+    wG_9cbf := 0x4ccc
+    wG_9cc1 := 0xcd7d
+    wG_9cc3 := 0xcccc
+    wG_9cc5 := 0x4ccc
+    wG_9cc7 := 0
+    wG_9cc9 := 0
+    wG_9ccb := 0
+    wG_9ccd := 0x297c
+    wG_9ccf := 0x8f5c
+    wG_9cd1 := 0x75c2
+    StrStore(@'Produkt B', @G_9cd3, 10)
+    wG_9cde := 0x9a7f
+    wG_9ce0 := 0x9999
+    wG_9ce2 := 0x1999
+    wG_9ce4 := 0
+    wG_9ce6 := 0
+    wG_9ce8 := 0
+    wG_9cea := 0x9a7f
+    wG_9cec := 0x9999
+    wG_9cee := 0x1999
+    wG_9cf0 := 0xcd7e
+    wG_9cf2 := 0xcccc
+    wG_9cf4 := 0x4ccc
+    wG_9cf6 := 0xcd7d
+    wG_9cf8 := 0xcccc
+    wG_9cfa := 0x4ccc
+    wG_9cfc := 0
+    wG_9cfe := 0
+    wG_9d00 := 0
+    wG_9d02 := 0x9a7f
+    wG_9d04 := 0x9999
+    wG_9d06 := 0x1999
+    wG_9d08 := 0x9a7f
+    wG_9d0a := 0x9999
+    wG_9d0c := 0x1999
+    wG_9d0e := 0x717d
+    wG_9d10 := 0xa3d
+    wG_9d12 := 0x23d7
+    StrStore(@'Produkt C', @G_9d14, 10)
+    wG_9d1f := 0
+    wG_9d21 := 0
+    wG_9d23 := 0
+    wG_9d25 := 0xcd7e
+    wG_9d27 := 0xcccc
+    wG_9d29 := 0x4ccc
+    wG_9d2b := 0x9a7f
+    wG_9d2d := 0x9999
+    wG_9d2f := 0x1999
+    wG_9d31 := 0xcd7f
+    wG_9d33 := 0xcccc
+    wG_9d35 := 0x4ccc
+    wG_9d37 := 0
+    wG_9d39 := 0
+    wG_9d3b := 0
+    wG_9d3d := 128
+    wG_9d3f := 0
+    wG_9d41 := 0
+    wG_9d43 := 0xcd7e
+    wG_9d45 := 0xcccc
+    wG_9d47 := 0x4ccc
+    wG_9d49 := 0xcd7f
+    wG_9d4b := 0xcccc
+    wG_9d4d := 0x4ccc
+    wG_9d4f := 0xcd7e
+    wG_9d51 := 0xcccc
+    wG_9d53 := 0x4ccc
+    bG_9d55 := 30
+    bG_9d56 := 20
+    bG_9d57 := 10
+    wG_9d58 := 148
+    wG_9d5a := 0
+    wG_9d5c := 0x5bba
+    wG_9d5e := 0xc350
+    wG_9d60 := 0
+    wG_9d62 := 0x1964
+    wG_9d64 := 0
+    bG_9d66 := 6
+    bG_9d67 := 10
+    bG_9d68 := 40
+    bG_9d69 := 70
+    wG_9d6a := 147
+    wG_9d6c := 0
+    wG_9d6e := 0x7424
+    wG_9d70 := 0x9c40
+    wG_9d72 := 0
+    wG_9d74 := 0x1004
+    wG_9d76 := 0
+    bG_9d78 := 5
+    bG_9d79 := 40
+    bG_9d7a := 40
+    bG_9d7b := 20
+    wG_9d7c := 148
+    wG_9d7e := 0
+    wG_9d80 := 0x127c
+    wG_9d82 := 0xc350
+    wG_9d84 := 0
+    wG_9d86 := 0x1388
+    wG_9d88 := 0
+    bG_9d8a := 6
+    bG_9d8b := 90
+    bG_9d8c := 20
+    bG_9d8d := 50
+    wG_9d8e := 147
+    wG_9d90 := 0
+    wG_9d92 := 0x7424
+    wG_9d94 := 0x7530
+    wG_9d96 := 0
+    wG_9d98 := 0x1130
+    wG_9d9a := 0
+    bG_9d9c := 5
+    wG_9e1d := 132
+    wG_9e1f := 0
+    wG_9e21 := 0x4000
+    wG_9e23 := 132
+    wG_9e25 := 0
+    wG_9e27 := 0x7000
+    wG_9e29 := 0x3385
+    wG_9e2b := 0x3333
+    wG_9e2d := 0x1733
+    wG_9e2f := 0xcd7e
+    wG_9e31 := 0xcccc
+    wG_9e33 := 0x4ccc
+    wG_9e35 := 0xcd7e
+    wG_9e37 := 0xcccc
+    wG_9e39 := 0x4ccc
+    wG_9e3b := 0xcd7e
+    wG_9e3d := 0xcccc
+    wG_9e3f := 0x4ccc
+    wG_9e41 := 134
+    wG_9e43 := 0
+    wG_9e45 := 0x7000
+    wG_9e47 := 135
+    wG_9e49 := 0
+    wG_9e4b := 0x3400
+    wG_9e4d := 136
+    wG_9e4f := 0
+    wG_9e51 := 512
+    wG_9e53 := 131
+    wG_9e55 := 0
+    wG_9e57 := 0x7000
+    wG_9e59 := 12
+    wG_9e5b := 11
+    wG_9e5d := 6
+    wG_9e5f := 3
+    wG_9e61 := 1
+    wG_9e63 := 10
+    wG_9e65 := 10
+    wG_9e67 := 11
+    wG_9e69 := 10
+    wG_9e6b := 4
+    wG_9e6d := 7
+    wG_9e6f := 7
+    wG_9e71 := 12
+    wG_9e73 := 10
+    wG_9e75 := 10
+    wG_9e77 := 3
+    wG_9e79 := 6
+    wG_9e7b := 6
+    wG_9e7d := 10
+    wG_9e7f := 13
+    ; stack: bp
+    return  ; ax=StrStore() dx=dx bx=bx
+
+PROC P21_0469  (ret ('near', 0), ends ~11a0)
+    wG_5ad8 := 148
+    wG_5ada := 0
+    wG_5adc := 0x371b
+    wG_5ade := 147
+    wG_5ae0 := 0
+    wG_5ae2 := 0x5bba
+    bG_5ae4 := 5
+    bG_5ae5 := 2
+    wG_5ae6 := 0x1770
+    wG_5ae8 := 0
+    bG_5aea := 0
+    wG_5aeb := 148
+    wG_5aed := 0
+    wG_5aef := 0x371b
+    wG_5af1 := 147
+    wG_5af3 := 0
+    wG_5af5 := 0x5bba
+    bG_5af7 := 5
+    bG_5af8 := 2
+    wG_5af9 := 0x1964
+    wG_5afb := 0
+    bG_5afd := 0
+    wG_5afe := 148
+    wG_5b00 := 0
+    wG_5b02 := 0x371b
+    wG_5b04 := 148
+    wG_5b06 := 0
+    wG_5b08 := 0x127c
+    bG_5b0a := 5
+    bG_5b0b := 3
+    wG_5b0c := 0x1964
+    wG_5b0e := 0
+    bG_5b10 := 0
+    wG_5b11 := 148
+    wG_5b13 := 0
+    wG_5b15 := 0x371b
+    wG_5b17 := 148
+    wG_5b19 := 0
+    wG_5b1b := 0x127c
+    bG_5b1d := 5
+    bG_5b1e := 3
+    wG_5b1f := 0x1964
+    wG_5b21 := 0
+    bG_5b23 := 0
+    wG_5b24 := 148
+    wG_5b26 := 0
+    wG_5b28 := 0x5bba
+    wG_5b2a := 148
+    wG_5b2c := 0
+    wG_5b2e := 0x127c
+    bG_5b30 := 6
+    bG_5b31 := 3
+    wG_5b32 := 0x1964
+    wG_5b34 := 0
+    bG_5b36 := 0
+    wG_5b37 := 148
+    wG_5b39 := 0
+    wG_5b3b := 0x5bba
+    wG_5b3d := 148
+    wG_5b3f := 0
+    wG_5b41 := 0x371b
+    bG_5b43 := 6
+    bG_5b44 := 4
+    wG_5b45 := 0x1964
+    wG_5b47 := 0
+    bG_5b49 := 0
+    wG_5b4a := 148
+    wG_5b4c := 0
+    wG_5b4e := 0x5bba
+    wG_5b50 := 148
+    wG_5b52 := 0
+    wG_5b54 := 0x371b
+    bG_5b56 := 6
+    bG_5b57 := 4
+    wG_5b58 := 0x1964
+    wG_5b5a := 0
+    bG_5b5c := 0
+    wG_5b5d := 148
+    wG_5b5f := 0
+    wG_5b61 := 0x5bba
+    wG_5b63 := 148
+    wG_5b65 := 0
+    wG_5b67 := 0x371b
+    bG_5b69 := 6
+    bG_5b6a := 4
+    wG_5b6b := 0x1964
+    wG_5b6d := 0
+    bG_5b6f := 0
+    wG_5b70 := 148
+    wG_5b72 := 0
+    wG_5b74 := 0x5bba
+    wG_5b76 := 148
+    wG_5b78 := 0
+    wG_5b7a := 0x5bba
+    bG_5b7c := 6
+    bG_5b7d := 5
+    wG_5b7e := 0x1964
+    wG_5b80 := 0
+    bG_5b82 := 0
+    wG_5b83 := 148
+    wG_5b85 := 0
+    wG_5b87 := 0x5bba
+    wG_5b89 := 148
+    wG_5b8b := 0
+    wG_5b8d := 0x5bba
+    bG_5b8f := 6
+    bG_5b90 := 5
+    wG_5b91 := 0x1964
+    wG_5b93 := 0
+    bG_5b95 := 0
+    wG_5c54 := 147
+    wG_5c56 := 0
+    wG_5c58 := 0x4350
+    wG_5c5a := 146
+    wG_5c5c := 0
+    wG_5c5e := 0x1c40
+    bG_5c60 := 5
+    bG_5c61 := 1
+    wG_5c62 := 0xdac
+    wG_5c64 := 0
+    bG_5c66 := 0
+    wG_5c67 := 147
+    wG_5c69 := 0
+    wG_5c6b := 0x4350
+    wG_5c6d := 146
+    wG_5c6f := 0
+    wG_5c71 := 0x6a60
+    bG_5c73 := 5
+    bG_5c74 := 2
+    wG_5c75 := 0xdac
+    wG_5c77 := 0
+    bG_5c79 := 0
+    wG_5c7a := 147
+    wG_5c7c := 0
+    wG_5c7e := 0x4350
+    wG_5c80 := 146
+    wG_5c82 := 0
+    wG_5c84 := 0x6a60
+    bG_5c86 := 5
+    bG_5c87 := 2
+    wG_5c88 := 0xdac
+    wG_5c8a := 0
+    bG_5c8c := 0
+    wG_5c8d := 147
+    wG_5c8f := 0
+    wG_5c91 := 0x4350
+    wG_5c93 := 146
+    wG_5c95 := 0
+    wG_5c97 := 0x6a60
+    bG_5c99 := 5
+    bG_5c9a := 2
+    wG_5c9b := 0xe74
+    wG_5c9d := 0
+    bG_5c9f := 0
+    wG_5ca0 := 147
+    wG_5ca2 := 0
+    wG_5ca4 := 0x4350
+    wG_5ca6 := 147
+    wG_5ca8 := 0
+    wG_5caa := 0x1c40
+    bG_5cac := 5
+    bG_5cad := 3
+    wG_5cae := 0xe74
+    wG_5cb0 := 0
+    bG_5cb2 := 0
+    wG_5cb3 := 147
+    wG_5cb5 := 0
+    wG_5cb7 := 0x5bba
+    wG_5cb9 := 147
+    wG_5cbb := 0
+    wG_5cbd := 0x2fc8
+    bG_5cbf := 5
+    bG_5cc0 := 3
+    wG_5cc1 := 0x1004
+    wG_5cc3 := 0
+    bG_5cc5 := 0
+    wG_5cc6 := 147
+    wG_5cc8 := 0
+    wG_5cca := 0x5bba
+    wG_5ccc := 147
+    wG_5cce := 0
+    wG_5cd0 := 0x2fc8
+    bG_5cd2 := 5
+    bG_5cd3 := 3
+    wG_5cd4 := 0x1004
+    wG_5cd6 := 0
+    bG_5cd8 := 0
+    wG_5cd9 := 147
+    wG_5cdb := 0
+    wG_5cdd := 0x5bba
+    wG_5cdf := 147
+    wG_5ce1 := 0
+    wG_5ce3 := 0x2fc8
+    bG_5ce5 := 5
+    bG_5ce6 := 3
+    wG_5ce7 := 0x1004
+    wG_5ce9 := 0
+    bG_5ceb := 0
+    wG_5cec := 147
+    wG_5cee := 0
+    wG_5cf0 := 0x7424
+    wG_5cf2 := 147
+    wG_5cf4 := 0
+    wG_5cf6 := 0x7424
+    bG_5cf8 := 5
+    bG_5cf9 := 4
+    wG_5cfa := 0x1004
+    wG_5cfc := 0
+    bG_5cfe := 0
+    wG_5cff := 147
+    wG_5d01 := 0
+    wG_5d03 := 0x7424
+    wG_5d05 := 147
+    wG_5d07 := 0
+    wG_5d09 := 0x7424
+    bG_5d0b := 5
+    bG_5d0c := 4
+    wG_5d0d := 0x1004
+    wG_5d0f := 0
+    bG_5d11 := 0
+    wG_5d12 := 147
+    wG_5d14 := 0
+    wG_5d16 := 0x7424
+    wG_5d18 := 147
+    wG_5d1a := 0
+    wG_5d1c := 0x7424
+    bG_5d1e := 5
+    bG_5d1f := 4
+    wG_5d20 := 0x1004
+    wG_5d22 := 0
+    bG_5d24 := 0
+    wG_5dd0 := 147
+    wG_5dd2 := 0
+    wG_5dd4 := 0x7424
+    wG_5dd6 := 146
+    wG_5dd8 := 0
+    wG_5dda := 0x4350
+    bG_5ddc := 5
+    bG_5ddd := 1
+    wG_5dde := 0x1194
+    wG_5de0 := 0
+    bG_5de2 := 0
+    wG_5de3 := 147
+    wG_5de5 := 0
+    wG_5de7 := 0x7424
+    wG_5de9 := 147
+    wG_5deb := 0
+    wG_5ded := 0x127c
+    bG_5def := 5
+    bG_5df0 := 2
+    wG_5df1 := 0x1194
+    wG_5df3 := 0
+    bG_5df5 := 0
+    wG_5df6 := 147
+    wG_5df8 := 0
+    wG_5dfa := 0x7424
+    wG_5dfc := 147
+    wG_5dfe := 0
+    wG_5e00 := 0x127c
+    bG_5e02 := 5
+    bG_5e03 := 2
+    wG_5e04 := 0x1388
+    wG_5e06 := 0
+    bG_5e08 := 0
+    wG_5e09 := 148
+    wG_5e0b := 0
+    wG_5e0d := 0x127c
+    wG_5e0f := 147
+    wG_5e11 := 0
+    wG_5e13 := 0x4350
+    bG_5e15 := 6
+    bG_5e16 := 3
+    wG_5e17 := 0x1388
+    wG_5e19 := 0
+    bG_5e1b := 0
+    wG_5e1c := 148
+    wG_5e1e := 0
+    wG_5e20 := 0x127c
+    wG_5e22 := 147
+    wG_5e24 := 0
+    wG_5e26 := 0x4350
+    bG_5e28 := 6
+    bG_5e29 := 3
+    wG_5e2a := 0x1388
+    wG_5e2c := 0
+    bG_5e2e := 0
+    wG_5e2f := 148
+    wG_5e31 := 0
+    wG_5e33 := 0x127c
+    wG_5e35 := 147
+    wG_5e37 := 0
+    wG_5e39 := 0x4350
+    bG_5e3b := 6
+    bG_5e3c := 3
+    wG_5e3d := 0x1388
+    wG_5e3f := 0
+    bG_5e41 := 0
+    wG_5e42 := 148
+    wG_5e44 := 0
+    wG_5e46 := 0x127c
+    wG_5e48 := 147
+    wG_5e4a := 0
+    wG_5e4c := 0x7424
+    bG_5e4e := 6
+    bG_5e4f := 4
+    wG_5e50 := 0x1388
+    wG_5e52 := 0
+    bG_5e54 := 0
+    wG_5e55 := 148
+    wG_5e57 := 0
+    wG_5e59 := 0x127c
+    wG_5e5b := 147
+    wG_5e5d := 0
+    wG_5e5f := 0x7424
+    bG_5e61 := 6
+    bG_5e62 := 4
+    wG_5e63 := 0x1388
+    wG_5e65 := 0
+    bG_5e67 := 0
+    wG_5e68 := 148
+    wG_5e6a := 0
+    wG_5e6c := 0x127c
+    wG_5e6e := 147
+    wG_5e70 := 0
+    wG_5e72 := 0x7424
+    bG_5e74 := 6
+    bG_5e75 := 4
+    wG_5e76 := 0x1388
+    wG_5e78 := 0
+    bG_5e7a := 0
+    wG_5e7b := 148
+    wG_5e7d := 0
+    wG_5e7f := 0x127c
+    wG_5e81 := 148
+    wG_5e83 := 0
+    wG_5e85 := 0x127c
+    bG_5e87 := 6
+    bG_5e88 := 5
+    wG_5e89 := 0x1388
+    wG_5e8b := 0
+    bG_5e8d := 0
+    wG_5f4c := 147
+    wG_5f4e := 0
+    wG_5f50 := 0x5bba
+    wG_5f52 := 147
+    wG_5f54 := 0
+    wG_5f56 := 982
+    bG_5f58 := 5
+    bG_5f59 := 2
+    wG_5f5a := 0xfa0
+    wG_5f5c := 0
+    bG_5f5e := 0
+    wG_5f5f := 147
+    wG_5f61 := 0
+    wG_5f63 := 0x5bba
+    wG_5f65 := 147
+    wG_5f67 := 0
+    wG_5f69 := 982
+    bG_5f6b := 5
+    bG_5f6c := 2
+    wG_5f6d := 0xfa0
+    wG_5f6f := 0
+    bG_5f71 := 0
+    wG_5f72 := 147
+    wG_5f74 := 0
+    wG_5f76 := 0x5bba
+    wG_5f78 := 147
+    wG_5f7a := 0
+    wG_5f7c := 0x2fc8
+    bG_5f7e := 5
+    bG_5f7f := 3
+    wG_5f80 := 0x1130
+    wG_5f82 := 0
+    bG_5f84 := 0
+    wG_5f85 := 147
+    wG_5f87 := 0
+    wG_5f89 := 0x4350
+    wG_5f8b := 147
+    wG_5f8d := 0
+    wG_5f8f := 0x1c40
+    bG_5f91 := 5
+    bG_5f92 := 3
+    wG_5f93 := 0x1130
+    wG_5f95 := 0
+    bG_5f97 := 0
+    wG_5f98 := 147
+    wG_5f9a := 0
+    wG_5f9c := 0x4350
+    wG_5f9e := 147
+    wG_5fa0 := 0
+    wG_5fa2 := 0x1c40
+    bG_5fa4 := 5
+    bG_5fa5 := 3
+    wG_5fa6 := 0x1130
+    wG_5fa8 := 0
+    bG_5faa := 0
+    wG_5fab := 147
+    wG_5fad := 0
+    wG_5faf := 0x4350
+    wG_5fb1 := 147
+    wG_5fb3 := 0
+    wG_5fb5 := 0x4350
+    bG_5fb7 := 5
+    bG_5fb8 := 4
+    wG_5fb9 := 0x1130
+    wG_5fbb := 0
+    bG_5fbd := 0
+    wG_5fbe := 147
+    wG_5fc0 := 0
+    wG_5fc2 := 0x4350
+    wG_5fc4 := 147
+    wG_5fc6 := 0
+    wG_5fc8 := 0x4350
+    bG_5fca := 5
+    bG_5fcb := 4
+    wG_5fcc := 0x1130
+    wG_5fce := 0
+    bG_5fd0 := 0
+    wG_5fd1 := 147
+    wG_5fd3 := 0
+    wG_5fd5 := 0x4350
+    wG_5fd7 := 147
+    wG_5fd9 := 0
+    wG_5fdb := 0x4350
+    bG_5fdd := 5
+    bG_5fde := 4
+    wG_5fdf := 0x1130
+    wG_5fe1 := 0
+    bG_5fe3 := 0
+    wG_60c8 := 0x9a0
+    wG_60ca := 1
+    wG_60cc := 145
+    wG_60ce := 0
+    wG_60d0 := 0x1a4c
+    wG_60d2 := 144
+    wG_60d4 := 0
+    wG_60d6 := 0x6e48
+    wG_60d8 := 0x9a0
+    wG_60da := 1
+    wG_60dc := 132
+    wG_60de := 0
+    wG_60e0 := 0x2800
+    wG_60e2 := 0xea60
+    wG_60e4 := 0
+    wG_60e6 := 144
+    wG_60e8 := 0
+    wG_60ea := 0x6e48
+    wG_60ec := 144
+    wG_60ee := 0
+    wG_60f0 := 0x4738
+    wG_60f2 := 0xea60
+    wG_60f4 := 0
+    wG_60f6 := 132
+    wG_60f8 := 0
+    wG_60fa := 0x1000
+    wG_60fc := 0xc350
+    wG_60fe := 0
+    wG_6100 := 144
+    wG_6102 := 0
+    wG_6104 := 0x4b20
+    wG_6106 := 144
+    wG_6108 := 0
+    wG_610a := 0x2fc8
+    wG_610c := 0xc350
+    wG_610e := 0
+    wG_6110 := 132
+    wG_6112 := 0
+    wG_6114 := 0x4000
+    wG_6116 := 0x9088
+    wG_6118 := 0
+    wG_611a := 144
+    wG_611c := 0
+    wG_611e := 0x1858
+    wG_6120 := 144
+    wG_6122 := 0
+    wG_6124 := 232
+    wG_6126 := 0x9088
+    wG_6128 := 0
+    wG_612a := 133
+    wG_612c := 0
+    wG_612e := 0x400
+    wG_6130 := 0x6a4
+    wG_6132 := 0
+    wG_6134 := 0x708
+    wG_6136 := 0
+    wG_6138 := 0x5fa
+    wG_613a := 0
+    wG_613c := 0x5dc
+    wG_613e := 0
+    wG_6140 := 0x514
+    wG_6142 := 0
+    wG_6144 := 0x4b0
+    wG_6146 := 0
+    wG_6148 := 0x5dc
+    wG_614a := 0
+    wG_614c := 0x6a4
+    wG_614e := 0
+    wG_6150 := 0x5be
+    wG_6152 := 0
+    wG_6154 := 0x4c08
+    wG_6156 := 1
+    wG_6158 := 0x7100
+    wG_615a := 2
+    wG_615c := 0x5208
+    wG_615e := 0
+    wG_6160 := 0xd6d8
+    wG_6162 := 0
+    wG_6164 := 0x2af8
+    wG_6166 := 0
+    wG_6168 := 0x7530
+    wG_616a := 0
+    wG_61c0 := 0x7100
+    wG_61c2 := 2
+    wG_61c4 := 0xd6d8
+    wG_61c6 := 0
+    wG_61c8 := 0x7530
+    wG_61ca := 0
+    wG_616c := 0
+    wG_616e := 0
+    wG_6170 := 0
+    wG_6172 := 0
+    wG_6174 := 0
+    wG_6176 := 0
+    bG_6178 := 10
+    bG_6179 := 11
+    bG_617a := 10
+    bG_617b := 8
+    bG_6180 := 0
+    bG_6181 := 0
+    bG_6182 := 0
+    bG_6183 := 0
+    wG_6194 := 0xfbf4
+    wG_6196 := 0
+    wG_6198 := 0xa604
+    wG_619a := 0
+    wG_619c := 0xbf68
+    wG_619e := 0
+    wG_61a0 := 0x8660
+    wG_61a2 := 0
+    bG_61a4 := 10
+    bG_61a5 := 9
+    bG_61a6 := 10
+    bG_61a7 := 12
+    wG_6188 := 0x7100
+    wG_618a := 2
+    wG_618c := 0xd6d8
+    wG_618e := 0
+    wG_6190 := 0x7530
+    wG_6192 := 0
+    bG_6184 := 65
+    bG_6185 := 66
+    bG_6186 := 67
+    wG_6300 := 135
+    wG_6302 := 0
+    wG_6304 := 0x4800
+    wG_6306 := 135
+    wG_6308 := 0
+    wG_630a := 0x4800
+    wG_630c := 135
+    wG_630e := 0
+    wG_6310 := 0x4800
+    wG_6312 := 135
+    wG_6314 := 0
+    wG_6316 := 0x4800
+    wG_6318 := 135
+    wG_631a := 0
+    wG_631c := 0x4800
+    wG_631e := 135
+    wG_6320 := 0
+    wG_6322 := 0x4800
+    wG_6324 := 135
+    wG_6326 := 0
+    wG_6328 := 0x4800
+    wG_632a := 135
+    wG_632c := 0
+    wG_632e := 0x4800
+    wG_64fc := 135
+    wG_64fe := 0
+    wG_6500 := 0x4800
+    wG_6502 := 135
+    wG_6504 := 0
+    wG_6506 := 0x4800
+    wG_6508 := 135
+    wG_650a := 0
+    wG_650c := 0x4800
+    bG_6187 := 100
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P21_11a0  (ret ('near', 0), ends ~1aa8)
+    wG_5ad8 := 148
+    wG_5ada := 0
+    wG_5adc := 0x371b
+    wG_5ade := 147
+    wG_5ae0 := 0
+    wG_5ae2 := 0x5bba
+    bG_5ae4 := 5
+    bG_5ae5 := 2
+    wG_5ae6 := 0x1770
+    wG_5ae8 := 0
+    bG_5aea := 0
+    wG_5aeb := 148
+    wG_5aed := 0
+    wG_5aef := 0x371b
+    wG_5af1 := 147
+    wG_5af3 := 0
+    wG_5af5 := 0x5bba
+    bG_5af7 := 5
+    bG_5af8 := 2
+    wG_5af9 := 0x1964
+    wG_5afb := 0
+    bG_5afd := 0
+    wG_5afe := 148
+    wG_5b00 := 0
+    wG_5b02 := 0x371b
+    wG_5b04 := 148
+    wG_5b06 := 0
+    wG_5b08 := 0x127c
+    bG_5b0a := 5
+    bG_5b0b := 3
+    wG_5b0c := 0x1964
+    wG_5b0e := 0
+    bG_5b10 := 0
+    wG_5b11 := 148
+    wG_5b13 := 0
+    wG_5b15 := 0x5bba
+    wG_5b17 := 148
+    wG_5b19 := 0
+    wG_5b1b := 0x371b
+    bG_5b1d := 6
+    bG_5b1e := 4
+    wG_5b1f := 0x1964
+    wG_5b21 := 0
+    bG_5b23 := 0
+    wG_5b24 := 148
+    wG_5b26 := 0
+    wG_5b28 := 0x5bba
+    wG_5b2a := 148
+    wG_5b2c := 0
+    wG_5b2e := 0x371b
+    bG_5b30 := 6
+    bG_5b31 := 4
+    wG_5b32 := 0x1964
+    wG_5b34 := 0
+    bG_5b36 := 0
+    wG_5b37 := 148
+    wG_5b39 := 0
+    wG_5b3b := 0x5bba
+    wG_5b3d := 148
+    wG_5b3f := 0
+    wG_5b41 := 0x5bba
+    bG_5b43 := 6
+    bG_5b44 := 5
+    wG_5b45 := 0x1964
+    wG_5b47 := 0
+    bG_5b49 := 0
+    wG_5c54 := 147
+    wG_5c56 := 0
+    wG_5c58 := 0x4350
+    wG_5c5a := 146
+    wG_5c5c := 0
+    wG_5c5e := 0x6a60
+    bG_5c60 := 5
+    bG_5c61 := 2
+    wG_5c62 := 0xdac
+    wG_5c64 := 0
+    bG_5c66 := 0
+    wG_5c67 := 147
+    wG_5c69 := 0
+    wG_5c6b := 0x4350
+    wG_5c6d := 147
+    wG_5c6f := 0
+    wG_5c71 := 0x1c40
+    bG_5c73 := 5
+    bG_5c74 := 3
+    wG_5c75 := 0xe74
+    wG_5c77 := 0
+    bG_5c79 := 0
+    wG_5c7a := 147
+    wG_5c7c := 0
+    wG_5c7e := 0x5bba
+    wG_5c80 := 147
+    wG_5c82 := 0
+    wG_5c84 := 0x2fc8
+    bG_5c86 := 5
+    bG_5c87 := 3
+    wG_5c88 := 0x1004
+    wG_5c8a := 0
+    bG_5c8c := 0
+    wG_5c8d := 147
+    wG_5c8f := 0
+    wG_5c91 := 0x5bba
+    wG_5c93 := 147
+    wG_5c95 := 0
+    wG_5c97 := 0x5bba
+    bG_5c99 := 5
+    bG_5c9a := 4
+    wG_5c9b := 0x1004
+    wG_5c9d := 0
+    bG_5c9f := 0
+    wG_5ca0 := 147
+    wG_5ca2 := 0
+    wG_5ca4 := 0x7424
+    wG_5ca6 := 147
+    wG_5ca8 := 0
+    wG_5caa := 0x7424
+    bG_5cac := 5
+    bG_5cad := 4
+    wG_5cae := 0x1004
+    wG_5cb0 := 0
+    bG_5cb2 := 0
+    wG_5cb3 := 147
+    wG_5cb5 := 0
+    wG_5cb7 := 0x7424
+    wG_5cb9 := 147
+    wG_5cbb := 0
+    wG_5cbd := 0x7424
+    bG_5cbf := 5
+    bG_5cc0 := 4
+    wG_5cc1 := 0x1004
+    wG_5cc3 := 0
+    bG_5cc5 := 0
+    wG_5dd0 := 147
+    wG_5dd2 := 0
+    wG_5dd4 := 0x7424
+    wG_5dd6 := 147
+    wG_5dd8 := 0
+    wG_5dda := 0x127c
+    bG_5ddc := 5
+    bG_5ddd := 2
+    wG_5dde := 0x1194
+    wG_5de0 := 0
+    bG_5de2 := 0
+    wG_5de3 := 147
+    wG_5de5 := 0
+    wG_5de7 := 0x7424
+    wG_5de9 := 147
+    wG_5deb := 0
+    wG_5ded := 0x4350
+    bG_5def := 5
+    bG_5df0 := 3
+    wG_5df1 := 0x1388
+    wG_5df3 := 0
+    bG_5df5 := 0
+    wG_5df6 := 148
+    wG_5df8 := 0
+    wG_5dfa := 0x127c
+    wG_5dfc := 147
+    wG_5dfe := 0
+    wG_5e00 := 0x4350
+    bG_5e02 := 6
+    bG_5e03 := 3
+    wG_5e04 := 0x1388
+    wG_5e06 := 0
+    bG_5e08 := 0
+    wG_5e09 := 148
+    wG_5e0b := 0
+    wG_5e0d := 0x127c
+    wG_5e0f := 147
+    wG_5e11 := 0
+    wG_5e13 := 0x7424
+    bG_5e15 := 6
+    bG_5e16 := 4
+    wG_5e17 := 0x1388
+    wG_5e19 := 0
+    bG_5e1b := 0
+    wG_5e1c := 148
+    wG_5e1e := 0
+    wG_5e20 := 0x127c
+    wG_5e22 := 147
+    wG_5e24 := 0
+    wG_5e26 := 0x7424
+    bG_5e28 := 6
+    bG_5e29 := 4
+    wG_5e2a := 0x1388
+    wG_5e2c := 0
+    bG_5e2e := 0
+    wG_5e2f := 148
+    wG_5e31 := 0
+    wG_5e33 := 0x127c
+    wG_5e35 := 148
+    wG_5e37 := 0
+    wG_5e39 := 0x127c
+    bG_5e3b := 6
+    bG_5e3c := 5
+    wG_5e3d := 0x1388
+    wG_5e3f := 0
+    bG_5e41 := 0
+    wG_5f4c := 147
+    wG_5f4e := 0
+    wG_5f50 := 0x5bba
+    wG_5f52 := 147
+    wG_5f54 := 0
+    wG_5f56 := 0x2fc8
+    bG_5f58 := 5
+    bG_5f59 := 3
+    wG_5f5a := 0xfa0
+    wG_5f5c := 0
+    bG_5f5e := 0
+    wG_5f5f := 147
+    wG_5f61 := 0
+    wG_5f63 := 0x5bba
+    wG_5f65 := 147
+    wG_5f67 := 0
+    wG_5f69 := 0x2fc8
+    bG_5f6b := 5
+    bG_5f6c := 3
+    wG_5f6d := 0x1130
+    wG_5f6f := 0
+    bG_5f71 := 0
+    wG_5f72 := 147
+    wG_5f74 := 0
+    wG_5f76 := 0x4350
+    wG_5f78 := 147
+    wG_5f7a := 0
+    wG_5f7c := 0x4350
+    bG_5f7e := 5
+    bG_5f7f := 4
+    wG_5f80 := 0x1130
+    wG_5f82 := 0
+    bG_5f84 := 0
+    wG_5f85 := 147
+    wG_5f87 := 0
+    wG_5f89 := 0x4350
+    wG_5f8b := 147
+    wG_5f8d := 0
+    wG_5f8f := 0x4350
+    bG_5f91 := 5
+    bG_5f92 := 4
+    wG_5f93 := 0x1130
+    wG_5f95 := 0
+    bG_5f97 := 0
+    wG_60c8 := 0x9c40
+    wG_60ca := 0
+    wG_60cc := 144
+    wG_60ce := 0
+    wG_60d0 := 0x56d8
+    wG_60d2 := 144
+    wG_60d4 := 0
+    wG_60d6 := 0x1150
+    wG_60d8 := 0x9c40
+    wG_60da := 0
+    wG_60dc := 132
+    wG_60de := 0
+    wG_60e0 := 0x2800
+    wG_60e2 := 0x7530
+    wG_60e4 := 0
+    wG_60e6 := 143
+    wG_60e8 := 0
+    wG_60ea := 0x7a00
+    wG_60ec := 143
+    wG_60ee := 0
+    wG_60f0 := 0x4a58
+    wG_60f2 := 0x7530
+    wG_60f4 := 0
+    wG_60f6 := 132
+    wG_60f8 := 0
+    wG_60fa := 0x1000
+    wG_60fc := 0x7530
+    wG_60fe := 0
+    wG_6100 := 143
+    wG_6102 := 0
+    wG_6104 := 0x6290
+    wG_6106 := 143
+    wG_6108 := 0
+    wG_610a := 0x4a58
+    wG_610c := 0x7530
+    wG_610e := 0
+    wG_6110 := 132
+    wG_6112 := 0
+    wG_6114 := 0x4000
+    wG_6116 := 0x4e20
+    wG_6118 := 0
+    wG_611a := 143
+    wG_611c := 0
+    wG_611e := 0x2410
+    wG_6120 := 143
+    wG_6122 := 0
+    wG_6124 := 0x660
+    wG_6126 := 0x4e20
+    wG_6128 := 0
+    wG_612a := 133
+    wG_612c := 0
+    wG_612e := 0x400
+    wG_6130 := 1000
+    wG_6132 := 0
+    wG_6134 := 950
+    wG_6136 := 0
+    wG_6138 := 840
+    wG_613a := 0
+    wG_613c := 800
+    wG_613e := 0
+    wG_6140 := 780
+    wG_6142 := 0
+    wG_6144 := 680
+    wG_6146 := 0
+    wG_6148 := 800
+    wG_614a := 0
+    wG_614c := 920
+    wG_614e := 0
+    wG_6150 := 800
+    wG_6152 := 0
+    wG_6154 := 0xa7f8
+    wG_6156 := 0
+    wG_6158 := 0x6760
+    wG_615a := 1
+    wG_615c := 0x2904
+    wG_615e := 0
+    wG_6160 := 0x8ca0
+    wG_6162 := 0
+    wG_6164 := 0x1b58
+    wG_6166 := 0
+    wG_6168 := 0x2cec
+    wG_616a := 0
+    wG_61c0 := 0x6760
+    wG_61c2 := 1
+    wG_61c4 := 0x8ca0
+    wG_61c6 := 0
+    wG_61c8 := 0x2cec
+    wG_61ca := 0
+    wG_616c := 0
+    wG_616e := 0
+    wG_6170 := 0
+    wG_6172 := 0
+    wG_6174 := 0
+    wG_6176 := 0
+    bG_6178 := 6
+    bG_6179 := 6
+    bG_617a := 6
+    bG_617b := 4
+    bG_6180 := 0
+    bG_6181 := 0
+    bG_6182 := 0
+    bG_6183 := 0
+    wG_6194 := 0x9664
+    wG_6196 := 0
+    wG_6198 := 0x5c30
+    wG_619a := 0
+    wG_619c := 0x733c
+    wG_619e := 0
+    wG_61a0 := 0x4330
+    wG_61a2 := 0
+    bG_61a4 := 14
+    bG_61a5 := 14
+    bG_61a6 := 14
+    bG_61a7 := 16
+    wG_6188 := 0x6760
+    wG_618a := 1
+    wG_618c := 0x8ca0
+    wG_618e := 0
+    wG_6190 := 0x2cec
+    wG_6192 := 0
+    bG_6184 := 65
+    bG_6185 := 66
+    bG_6186 := 67
+    wG_6300 := 135
+    wG_6302 := 0
+    wG_6304 := 0x4800
+    wG_6306 := 135
+    wG_6308 := 0
+    wG_630a := 0x4800
+    wG_630c := 135
+    wG_630e := 0
+    wG_6310 := 0x4800
+    wG_6312 := 135
+    wG_6314 := 0
+    wG_6316 := 0x4800
+    wG_6318 := 135
+    wG_631a := 0
+    wG_631c := 0x4800
+    wG_631e := 135
+    wG_6320 := 0
+    wG_6322 := 0x4800
+    wG_6324 := 135
+    wG_6326 := 0
+    wG_6328 := 0x4800
+    wG_632a := 135
+    wG_632c := 0
+    wG_632e := 0x4800
+    wG_64fc := 135
+    wG_64fe := 0
+    wG_6500 := 0x4800
+    wG_6502 := 135
+    wG_6504 := 0
+    wG_6506 := 0x4800
+    wG_6508 := 135
+    wG_650a := 0
+    wG_650c := 0x4800
+    bG_6187 := 100
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P21_1aa8  (ret ('near', 0), ends ~20fb)
+    wG_5ad8 := 148
+    wG_5ada := 0
+    wG_5adc := 0x371b
+    wG_5ade := 147
+    wG_5ae0 := 0
+    wG_5ae2 := 0x5bba
+    bG_5ae4 := 5
+    bG_5ae5 := 2
+    wG_5ae6 := 0x1770
+    wG_5ae8 := 0
+    bG_5aea := 0
+    wG_5aeb := 148
+    wG_5aed := 0
+    wG_5aef := 0x371b
+    wG_5af1 := 148
+    wG_5af3 := 0
+    wG_5af5 := 0x127c
+    bG_5af7 := 5
+    bG_5af8 := 3
+    wG_5af9 := 0x1964
+    wG_5afb := 0
+    bG_5afd := 0
+    wG_5afe := 148
+    wG_5b00 := 0
+    wG_5b02 := 0x5bba
+    wG_5b04 := 148
+    wG_5b06 := 0
+    wG_5b08 := 0x371b
+    bG_5b0a := 6
+    bG_5b0b := 4
+    wG_5b0c := 0x1964
+    wG_5b0e := 0
+    bG_5b10 := 0
+    wG_5c54 := 147
+    wG_5c56 := 0
+    wG_5c58 := 0x4350
+    wG_5c5a := 146
+    wG_5c5c := 0
+    wG_5c5e := 0x6a60
+    bG_5c60 := 5
+    bG_5c61 := 2
+    wG_5c62 := 0xdac
+    wG_5c64 := 0
+    bG_5c66 := 0
+    wG_5c67 := 147
+    wG_5c69 := 0
+    wG_5c6b := 0x4350
+    wG_5c6d := 147
+    wG_5c6f := 0
+    wG_5c71 := 0x1c40
+    bG_5c73 := 5
+    bG_5c74 := 3
+    wG_5c75 := 0xe74
+    wG_5c77 := 0
+    bG_5c79 := 0
+    wG_5c7a := 147
+    wG_5c7c := 0
+    wG_5c7e := 0x7424
+    wG_5c80 := 147
+    wG_5c82 := 0
+    wG_5c84 := 0x7424
+    bG_5c86 := 5
+    bG_5c87 := 4
+    wG_5c88 := 0x1004
+    wG_5c8a := 0
+    bG_5c8c := 0
+    wG_5dd0 := 147
+    wG_5dd2 := 0
+    wG_5dd4 := 0x7424
+    wG_5dd6 := 147
+    wG_5dd8 := 0
+    wG_5dda := 0x4350
+    bG_5ddc := 5
+    bG_5ddd := 3
+    wG_5dde := 0x1194
+    wG_5de0 := 0
+    bG_5de2 := 0
+    wG_5de3 := 148
+    wG_5de5 := 0
+    wG_5de7 := 0x127c
+    wG_5de9 := 147
+    wG_5deb := 0
+    wG_5ded := 0x7424
+    bG_5def := 6
+    bG_5df0 := 4
+    wG_5df1 := 0x1388
+    wG_5df3 := 0
+    bG_5df5 := 0
+    wG_5df6 := 148
+    wG_5df8 := 0
+    wG_5dfa := 0x127c
+    wG_5dfc := 148
+    wG_5dfe := 0
+    wG_5e00 := 0x127c
+    bG_5e02 := 6
+    bG_5e03 := 5
+    wG_5e04 := 0x1388
+    wG_5e06 := 0
+    bG_5e08 := 0
+    wG_5f4c := 147
+    wG_5f4e := 0
+    wG_5f50 := 0x5bba
+    wG_5f52 := 147
+    wG_5f54 := 0
+    wG_5f56 := 0x2fc8
+    bG_5f58 := 5
+    bG_5f59 := 3
+    wG_5f5a := 0x1130
+    wG_5f5c := 0
+    bG_5f5e := 0
+    wG_5f5f := 147
+    wG_5f61 := 0
+    wG_5f63 := 0x4350
+    wG_5f65 := 147
+    wG_5f67 := 0
+    wG_5f69 := 0x4350
+    bG_5f6b := 5
+    bG_5f6c := 4
+    wG_5f6d := 0x1130
+    wG_5f6f := 0
+    bG_5f71 := 0
+    wG_60c8 := 0x3e80
+    wG_60ca := 0
+    wG_60cc := 143
+    wG_60ce := 0
+    wG_60d0 := 0x2410
+    wG_60d2 := 142
+    wG_60d4 := 0
+    wG_60d6 := 0x6f10
+    wG_60d8 := 0x3e80
+    wG_60da := 0
+    wG_60dc := 132
+    wG_60de := 0
+    wG_60e0 := 0x2800
+    wG_60e2 := 0x2ee0
+    wG_60e4 := 0
+    wG_60e6 := 142
+    wG_60e8 := 0
+    wG_60ea := 0x5ac0
+    wG_60ec := 142
+    wG_60ee := 0
+    wG_60f0 := 0x33b0
+    wG_60f2 := 0x2ee0
+    wG_60f4 := 0
+    wG_60f6 := 132
+    wG_60f8 := 0
+    wG_60fa := 0x1000
+    wG_60fc := 0x2af8
+    wG_60fe := 0
+    wG_6100 := 142
+    wG_6102 := 0
+    wG_6104 := 0x4670
+    wG_6106 := 142
+    wG_6108 := 0
+    wG_610a := 0x2a50
+    wG_610c := 0x2af8
+    wG_610e := 0
+    wG_6110 := 132
+    wG_6112 := 0
+    wG_6114 := 0x4000
+    wG_6116 := 0x1f40
+    wG_6118 := 0
+    wG_611a := 142
+    wG_611c := 0
+    wG_611e := 0x2410
+    wG_6120 := 141
+    wG_6122 := 0
+    wG_6124 := 0x6740
+    wG_6126 := 0x1f40
+    wG_6128 := 0
+    wG_612a := 133
+    wG_612c := 0
+    wG_612e := 0x400
+    wG_6130 := 500
+    wG_6132 := 0
+    wG_6134 := 700
+    wG_6136 := 0
+    wG_6138 := 420
+    wG_613a := 0
+    wG_613c := 300
+    wG_613e := 0
+    wG_6140 := 400
+    wG_6142 := 0
+    wG_6144 := 340
+    wG_6146 := 0
+    wG_6148 := 500
+    wG_614a := 0
+    wG_614c := 500
+    wG_614e := 0
+    wG_6150 := 400
+    wG_6152 := 0
+    wG_6154 := 0x4268
+    wG_6156 := 0
+    wG_6158 := 0xafc8
+    wG_615a := 0
+    wG_615c := 0x12d4
+    wG_615e := 0
+    wG_6160 := 0x4650
+    wG_6162 := 0
+    wG_6164 := 0x6f4
+    wG_6166 := 0
+    wG_6168 := 0x1388
+    wG_616a := 0
+    wG_61c0 := 0xafc8
+    wG_61c2 := 0
+    wG_61c4 := 0x4650
+    wG_61c6 := 0
+    wG_61c8 := 0x1388
+    wG_61ca := 0
+    wG_616c := 0
+    wG_616e := 0
+    wG_6170 := 0
+    wG_6172 := 0
+    wG_6174 := 0
+    wG_6176 := 0
+    bG_6178 := 3
+    bG_6179 := 3
+    bG_617a := 3
+    bG_617b := 2
+    bG_6180 := 0
+    bG_6181 := 0
+    bG_6182 := 0
+    bG_6183 := 0
+    wG_6194 := 0x4a38
+    wG_6196 := 0
+    wG_6198 := 0x2c24
+    wG_619a := 0
+    wG_619c := 0x38a4
+    wG_619e := 0
+    wG_61a0 := 0x2260
+    wG_61a2 := 0
+    bG_61a4 := 17
+    bG_61a5 := 17
+    bG_61a6 := 17
+    bG_61a7 := 18
+    wG_6188 := 0xafc8
+    wG_618a := 0
+    wG_618c := 0x4650
+    wG_618e := 0
+    wG_6190 := 0x1388
+    wG_6192 := 0
+    bG_6184 := 65
+    bG_6185 := 66
+    bG_6186 := 67
+    wG_6300 := 135
+    wG_6302 := 0
+    wG_6304 := 0x4800
+    wG_6306 := 135
+    wG_6308 := 0
+    wG_630a := 0x4800
+    wG_630c := 135
+    wG_630e := 0
+    wG_6310 := 0x4800
+    wG_6312 := 135
+    wG_6314 := 0
+    wG_6316 := 0x4800
+    wG_6318 := 135
+    wG_631a := 0
+    wG_631c := 0x4800
+    wG_631e := 135
+    wG_6320 := 0
+    wG_6322 := 0x4800
+    wG_6324 := 135
+    wG_6326 := 0
+    wG_6328 := 0x4800
+    wG_632a := 135
+    wG_632c := 0
+    wG_632e := 0x4800
+    wG_64fc := 135
+    wG_64fe := 0
+    wG_6500 := 0x4800
+    wG_6502 := 135
+    wG_6504 := 0
+    wG_6506 := 0x4800
+    wG_6508 := 135
+    wG_650a := 0
+    wG_650c := 0x4800
+    bG_6187 := 100
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P21_20fb  (ret 0, ends ~22fb)
+    Rloc_8 := bG_a551
+    if bG_9c91 <> 103 goto L_2136
+L_2127:
+    wloc_e := 131
+    wloc_c := 0
+    wloc_a := 0x1000
+L_2136:
+    if bG_9c91 <> 109 goto L_214c
+L_213d:
+    wloc_e := 130
+    wloc_c := 0
+    wloc_a := 0x2000
+L_214c:
+    if bG_9c91 <> 107 goto L_2162
+L_2153:
+    wloc_e := 129
+    wloc_c := 0
+    wloc_a := 0
+L_2162:
+    RG_9d9d := ((Rloc_8 * 20000) * Rloc_e)
+    wG_9da7 := 131
+    wG_9da9 := 0
+    wG_9dab := 0x6000
+    wG_9dad := 132
+    wG_9daf := 0
+    wG_9db1 := 0x2800
+    wG_9db3 := 0xcd7e
+    wG_9db5 := 0xcccc
+    wG_9db7 := 0x4ccc
+    RG_9dbd := ((Rloc_8 * 16000) * Rloc_e)
+    wG_9dc7 := 131
+    wG_9dc9 := 0
+    wG_9dcb := 0x4000
+    wG_9dcd := 132
+    wG_9dcf := 0
+    wG_9dd1 := 0x1000
+    wG_9dd3 := 0xcd7e
+    wG_9dd5 := 0xcccc
+    wG_9dd7 := 0x4ccc
+    RG_9ddd := ((Rloc_8 * 14000) * Rloc_e)
+    wG_9de7 := 132
+    wG_9de9 := 0
+    wG_9deb := 0
+    wG_9ded := 132
+    wG_9def := 0
+    wG_9df1 := 0x4000
+    wG_9df3 := 0xcd7e
+    wG_9df5 := 0xcccc
+    wG_9df7 := 0x4ccc
+    RG_9dfd := ((Rloc_8 * 10000) * Rloc_e)
+    wG_9e07 := 132
+    wG_9e09 := 0
+    wG_9e0b := 0x3000
+    wG_9e0d := 133
+    wG_9e0f := 0
+    wG_9e11 := 0x400
+    wG_9e13 := 0xcd7f
+    wG_9e15 := 0xcccc
+    wG_9e17 := 0x4ccc
+    ; stack: (bp + 1)
+    return  ; ax=((Rloc_8 * 10000) * Rloc_e).w0 dx=((Rloc_8 * 10000) * Rloc_e).w2 bx=((Rloc_8 * 10000) * Rloc_e).w1
+
+PROC P21_22fb  (ret ('near', 0), ends ~247e)
+    wG_9ff5 := 0xc380
+    wG_9ff7 := 0x28f5
+    wG_9ff9 := 0xf5c
+    wG_9ffb := 130
+    wG_9ffd := 0
+    wG_9fff := 0x4000
+    wG_a001 := 131
+    wG_a003 := 0
+    wG_a005 := 0x2000
+    wG_a007 := 0x857e
+    wG_a009 := 0x51eb
+    wG_a00b := 0x1eb8
+    wG_a00d := 126
+    wG_a00f := 0
+    wG_a011 := 0
+    wG_a013 := 127
+    wG_a015 := 0
+    wG_a017 := 0
+    bG_a019 := 3
+    bG_a01a := 5
+    bG_a01b := 1
+    wG_a01c := 0x297b
+    wG_a01e := 0x8f5c
+    wG_a020 := 0x75c2
+    wG_a022 := 0xcd7c
+    wG_a024 := 0xcccc
+    wG_a026 := 0x4ccc
+    wG_a028 := 0x1f7d
+    wG_a02a := 0xeb85
+    wG_a02c := 0x3851
+    wG_a02e := 0x1f7c
+    wG_a030 := 0xeb85
+    wG_a032 := 0x3851
+    wG_a034 := 129
+    wG_a036 := 0
+    wG_a038 := 0
+    wG_a03a := 130
+    wG_a03c := 0
+    wG_a03e := 0
+    wG_a040 := 131
+    wG_a042 := 0
+    wG_a044 := 0
+    wG_a046 := 129
+    wG_a048 := 0
+    wG_a04a := 0
+    wG_a04c := 0x6680
+    wG_a04e := 0x6666
+    wG_a050 := 0x6666
+    wG_a052 := 0xcd7e
+    wG_a054 := 0xcccc
+    wG_a056 := 0x4ccc
+    wG_a058 := 0x717c
+    wG_a05a := 0xa3d
+    wG_a05c := 0x23d7
+    wG_a05e := 0x7179
+    wG_a060 := 0xa3d
+    wG_a062 := 0x23d7
+    wG_a064 := 0x297b
+    wG_a066 := 0x8f5c
+    wG_a068 := 0x75c2
+    wG_a06a := 141
+    wG_a06c := 0
+    wG_a06e := 0x1c40
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P21_2496  (ret ('near', 0), ends ~29db)
+    wloc_2 := 1
+    goto L_24ae
+L_24ab:
+    wloc_2 := (wloc_2 + 1)
+L_24ae:
+    wG_65d1[wloc_2*6] := 0
+    wG_65d3[wloc_2*6] := 0
+    wG_65d5[wloc_2*6] := 0
+    wG_65e9[wloc_2*6] := 0
+    wG_65eb[wloc_2*6] := 0
+    wG_65ed[wloc_2*6] := 0
+    RG_660d[wloc_2*6] := (RG_60b2[wloc_2*26] * RG_9d8d[wloc_2*32])
+    if wloc_2 = 4 goto L_2572
+L_256f:
+    goto L_24ab
+L_2572:
+    wloc_2 := 1
+    goto L_257c
+L_2579:
+    wloc_2 := (wloc_2 + 1)
+L_257c:
+    wG_6675[wloc_2*4] := 0
+    wG_6677[wloc_2*4] := 0
+    wG_667f[wloc_2*6] := 0
+    wG_6681[wloc_2*6] := 0
+    wG_6683[wloc_2*6] := 0
+    RG_6625[wloc_2*6] := (LG_6128[wloc_2*12] * RG_9e17[wloc_2*6])
+    RG_6637[wloc_2*6] := (LG_614c[wloc_2*8] * RG_9e3b[wloc_2*6])
+    wG_6649[wloc_2*6] := 0
+    wG_664b[wloc_2*6] := 0
+    wG_664d[wloc_2*6] := 0
+    wG_66df[wloc_2*6] := 0
+    wG_66e1[wloc_2*6] := 0
+    wG_66e3[wloc_2*6] := 0
+    if wloc_2 = 3 goto L_26fc
+L_26f9:
+    goto L_2579
+L_26fc:
+    wG_66a9 := 0
+    wG_66ab := 0
+    wG_66ad := 0
+    wG_66af := 143
+    wG_66b1 := 0
+    wG_66b3 := 0x6a60
+    wG_66b5 := 0
+    wG_66b7 := 0
+    wG_66b9 := 0
+    wG_66bb := 0
+    wG_66bd := 0
+    wG_66bf := 0
+    wG_676f := 0
+    wG_6771 := 0
+    wG_6773 := 0
+    wG_66c1 := 0
+    wG_66c3 := 0
+    wG_66c5 := 0
+    wG_66c7 := 0
+    wG_66c9 := 0
+    wG_66cb := 0
+    wG_6789 := 0
+    wG_678b := 0
+    wG_678d := 0
+    wG_66cd := 0
+    wG_66cf := 0
+    wG_66d1 := 0
+    wG_66d3 := 0
+    wG_66d5 := 0
+    wG_66d7 := 0
+    wG_66df := 0
+    wG_66e1 := 0
+    wG_66e3 := 0
+    wG_66d9 := 0
+    wG_66db := 0
+    wG_66dd := 0
+    bG_6787 := 0
+    bG_6788 := 0
+    wloc_8 := wG_66af
+    wloc_6 := wG_66b1
+    wloc_4 := wG_66b3
+    wloc_2 := 1
+    goto L_27fc
+L_27f9:
+    wloc_2 := (wloc_2 + 1)
+L_27fc:
+    Rloc_8 := (RG_6637[wloc_2*6] + Rloc_8)
+    Rloc_8 := (RG_6625[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 3 goto L_27f9
+L_2874:
+    wloc_2 := 1
+    goto L_287e
+L_287b:
+    wloc_2 := (wloc_2 + 1)
+L_287e:
+    Rloc_8 := (RG_660d[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 4 goto L_287b
+L_28bd:
+    wloc_2 := 1
+    goto L_28c7
+L_28c4:
+    wloc_2 := (wloc_2 + 1)
+L_28c7:
+    Rloc_8 := (RG_5acb[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 10 goto L_28c4
+L_28ff:
+    wloc_2 := 1
+    goto L_2909
+L_2906:
+    wloc_2 := (wloc_2 + 1)
+L_2909:
+    Rloc_8 := (RG_5c47[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 11 goto L_2906
+L_2941:
+    wloc_2 := 1
+    goto L_294b
+L_2948:
+    wloc_2 := (wloc_2 + 1)
+L_294b:
+    Rloc_8 := (RG_5dc3[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 10 goto L_2948
+L_2983:
+    wloc_2 := 1
+    goto L_298d
+L_298a:
+    wloc_2 := (wloc_2 + 1)
+L_298d:
+    Rloc_8 := (RG_5f3f[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 8 goto L_298a
+L_29c5:
+    wG_66c1 := wloc_8
+    wG_66c3 := wloc_6
+    wG_66c5 := wloc_4
+    return  ; ax=wloc_8 dx=wloc_4 bx=wloc_6
+
+PROC P21_29f3  (ret ('near', 0), ends ~2f38)
+    wloc_2 := 1
+    goto L_2a0b
+L_2a08:
+    wloc_2 := (wloc_2 + 1)
+L_2a0b:
+    wG_65d1[wloc_2*6] := 0
+    wG_65d3[wloc_2*6] := 0
+    wG_65d5[wloc_2*6] := 0
+    wG_65e9[wloc_2*6] := 0
+    wG_65eb[wloc_2*6] := 0
+    wG_65ed[wloc_2*6] := 0
+    RG_660d[wloc_2*6] := (RG_60b2[wloc_2*26] * RG_9d8d[wloc_2*32])
+    if wloc_2 = 4 goto L_2acf
+L_2acc:
+    goto L_2a08
+L_2acf:
+    wloc_2 := 1
+    goto L_2ad9
+L_2ad6:
+    wloc_2 := (wloc_2 + 1)
+L_2ad9:
+    wG_6675[wloc_2*4] := 0
+    wG_6677[wloc_2*4] := 0
+    wG_667f[wloc_2*6] := 0
+    wG_6681[wloc_2*6] := 0
+    wG_6683[wloc_2*6] := 0
+    RG_6625[wloc_2*6] := (LG_6128[wloc_2*12] * RG_9e17[wloc_2*6])
+    RG_6637[wloc_2*6] := (LG_614c[wloc_2*8] * RG_9e3b[wloc_2*6])
+    wG_6649[wloc_2*6] := 0
+    wG_664b[wloc_2*6] := 0
+    wG_664d[wloc_2*6] := 0
+    wG_66df[wloc_2*6] := 0
+    wG_66e1[wloc_2*6] := 0
+    wG_66e3[wloc_2*6] := 0
+    if wloc_2 = 3 goto L_2c59
+L_2c56:
+    goto L_2ad6
+L_2c59:
+    wG_66a9 := 0
+    wG_66ab := 0
+    wG_66ad := 0
+    wG_66af := 143
+    wG_66b1 := 0
+    wG_66b3 := 0x1c40
+    wG_66b5 := 0
+    wG_66b7 := 0
+    wG_66b9 := 0
+    wG_66bb := 0
+    wG_66bd := 0
+    wG_66bf := 0
+    wG_676f := 0
+    wG_6771 := 0
+    wG_6773 := 0
+    wG_66c1 := 0
+    wG_66c3 := 0
+    wG_66c5 := 0
+    wG_66c7 := 0
+    wG_66c9 := 0
+    wG_66cb := 0
+    wG_6789 := 0
+    wG_678b := 0
+    wG_678d := 0
+    wG_66cd := 0
+    wG_66cf := 0
+    wG_66d1 := 0
+    wG_66d3 := 0
+    wG_66d5 := 0
+    wG_66d7 := 0
+    wG_66df := 0
+    wG_66e1 := 0
+    wG_66e3 := 0
+    wG_66d9 := 0
+    wG_66db := 0
+    wG_66dd := 0
+    bG_6787 := 0
+    bG_6788 := 0
+    wloc_8 := wG_66af
+    wloc_6 := wG_66b1
+    wloc_4 := wG_66b3
+    wloc_2 := 1
+    goto L_2d59
+L_2d56:
+    wloc_2 := (wloc_2 + 1)
+L_2d59:
+    Rloc_8 := (RG_6637[wloc_2*6] + Rloc_8)
+    Rloc_8 := (RG_6625[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 3 goto L_2d56
+L_2dd1:
+    wloc_2 := 1
+    goto L_2ddb
+L_2dd8:
+    wloc_2 := (wloc_2 + 1)
+L_2ddb:
+    Rloc_8 := (RG_660d[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 4 goto L_2dd8
+L_2e1a:
+    wloc_2 := 1
+    goto L_2e24
+L_2e21:
+    wloc_2 := (wloc_2 + 1)
+L_2e24:
+    Rloc_8 := (RG_5acb[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 6 goto L_2e21
+L_2e5c:
+    wloc_2 := 1
+    goto L_2e66
+L_2e63:
+    wloc_2 := (wloc_2 + 1)
+L_2e66:
+    Rloc_8 := (RG_5c47[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 6 goto L_2e63
+L_2e9e:
+    wloc_2 := 1
+    goto L_2ea8
+L_2ea5:
+    wloc_2 := (wloc_2 + 1)
+L_2ea8:
+    Rloc_8 := (RG_5dc3[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 6 goto L_2ea5
+L_2ee0:
+    wloc_2 := 1
+    goto L_2eea
+L_2ee7:
+    wloc_2 := (wloc_2 + 1)
+L_2eea:
+    Rloc_8 := (RG_5f3f[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 4 goto L_2ee7
+L_2f22:
+    wG_66c1 := wloc_8
+    wG_66c3 := wloc_6
+    wG_66c5 := wloc_4
+    return  ; ax=wloc_8 dx=wloc_4 bx=wloc_6
+
+PROC P21_2f50  (ret ('near', 0), ends ~3495)
+    wloc_2 := 1
+    goto L_2f68
+L_2f65:
+    wloc_2 := (wloc_2 + 1)
+L_2f68:
+    wG_65d1[wloc_2*6] := 0
+    wG_65d3[wloc_2*6] := 0
+    wG_65d5[wloc_2*6] := 0
+    wG_65e9[wloc_2*6] := 0
+    wG_65eb[wloc_2*6] := 0
+    wG_65ed[wloc_2*6] := 0
+    RG_660d[wloc_2*6] := (RG_60b2[wloc_2*26] * RG_9d8d[wloc_2*32])
+    if wloc_2 = 4 goto L_302c
+L_3029:
+    goto L_2f65
+L_302c:
+    wloc_2 := 1
+    goto L_3036
+L_3033:
+    wloc_2 := (wloc_2 + 1)
+L_3036:
+    wG_6675[wloc_2*4] := 0
+    wG_6677[wloc_2*4] := 0
+    wG_667f[wloc_2*6] := 0
+    wG_6681[wloc_2*6] := 0
+    wG_6683[wloc_2*6] := 0
+    RG_6625[wloc_2*6] := (LG_6128[wloc_2*12] * RG_9e17[wloc_2*6])
+    RG_6637[wloc_2*6] := (LG_614c[wloc_2*8] * RG_9e3b[wloc_2*6])
+    wG_6649[wloc_2*6] := 0
+    wG_664b[wloc_2*6] := 0
+    wG_664d[wloc_2*6] := 0
+    wG_66df[wloc_2*6] := 0
+    wG_66e1[wloc_2*6] := 0
+    wG_66e3[wloc_2*6] := 0
+    if wloc_2 = 3 goto L_31b6
+L_31b3:
+    goto L_3033
+L_31b6:
+    wG_66a9 := 0
+    wG_66ab := 0
+    wG_66ad := 0
+    wG_66af := 142
+    wG_66b1 := 0
+    wG_66b3 := 0x1c40
+    wG_66b5 := 0
+    wG_66b7 := 0
+    wG_66b9 := 0
+    wG_66bb := 0
+    wG_66bd := 0
+    wG_66bf := 0
+    wG_676f := 0
+    wG_6771 := 0
+    wG_6773 := 0
+    wG_66c1 := 0
+    wG_66c3 := 0
+    wG_66c5 := 0
+    wG_66c7 := 0
+    wG_66c9 := 0
+    wG_66cb := 0
+    wG_6789 := 0
+    wG_678b := 0
+    wG_678d := 0
+    wG_66cd := 0
+    wG_66cf := 0
+    wG_66d1 := 0
+    wG_66d3 := 0
+    wG_66d5 := 0
+    wG_66d7 := 0
+    wG_66df := 0
+    wG_66e1 := 0
+    wG_66e3 := 0
+    wG_66d9 := 0
+    wG_66db := 0
+    wG_66dd := 0
+    bG_6787 := 0
+    bG_6788 := 0
+    wloc_8 := wG_66af
+    wloc_6 := wG_66b1
+    wloc_4 := wG_66b3
+    wloc_2 := 1
+    goto L_32b6
+L_32b3:
+    wloc_2 := (wloc_2 + 1)
+L_32b6:
+    Rloc_8 := (RG_6637[wloc_2*6] + Rloc_8)
+    Rloc_8 := (RG_6625[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 3 goto L_32b3
+L_332e:
+    wloc_2 := 1
+    goto L_3338
+L_3335:
+    wloc_2 := (wloc_2 + 1)
+L_3338:
+    Rloc_8 := (RG_660d[wloc_2*6] + Rloc_8)
+    if wloc_2 <> 4 goto L_3335
+L_3377:
+    wloc_2 := 1
+    goto L_3381
+L_337e:
+    wloc_2 := (wloc_2 + 1)
+L_3381:
+    Rloc_8 := (RG_5acb[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 3 goto L_337e
+L_33b9:
+    wloc_2 := 1
+    goto L_33c3
+L_33c0:
+    wloc_2 := (wloc_2 + 1)
+L_33c3:
+    Rloc_8 := (RG_5c47[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 3 goto L_33c0
+L_33fb:
+    wloc_2 := 1
+    goto L_3405
+L_3402:
+    wloc_2 := (wloc_2 + 1)
+L_3405:
+    Rloc_8 := (RG_5dc3[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 3 goto L_3402
+L_343d:
+    wloc_2 := 1
+    goto L_3447
+L_3444:
+    wloc_2 := (wloc_2 + 1)
+L_3447:
+    Rloc_8 := (RG_5f3f[wloc_2*19] + Rloc_8)
+    if wloc_2 <> 2 goto L_3444
+L_347f:
+    wG_66c1 := wloc_8
+    wG_66c3 := wloc_6
+    wG_66c5 := wloc_4
+    return  ; ax=wloc_8 dx=wloc_4 bx=wloc_6
+
+PROC P21_349d  (ret ('near', 0), ends ~34f4)
+    bG_5ad6 := 1
+    bG_5ad7 := 0
+    wG_6775 := 0
+    wG_6777 := 0
+    wG_6779 := 0
+    wloc_2 := 1
+    goto L_34d1
+L_34ce:
+    wloc_2 := (wloc_2 + 1)
+L_34d1:
+    wG_61bc[wloc_2*4] := 0
+    wG_61be[wloc_2*4] := 0
+    if wloc_2 <> 3 goto L_34ce
+L_34f2:
+    return  ; ax=0 dx=sx(wloc_2) bx=bx
+
+PROC P21_34f4  (ret 0, ends ~3513)
+    near_0469()
+    near_2496()
+    P18_3551()
+    near_349d()
+    ; stack: (bp + 1)
+    return  ; ax=near_349d().w0 dx=near_349d().w1 bx=P18_3551().w1
+
+PROC P21_3513  (ret 0, ends ~3532)
+    near_11a0()
+    near_29f3()
+    P18_3348()
+    near_349d()
+    ; stack: (bp + 1)
+    return  ; ax=near_349d().w0 dx=near_349d().w1 bx=P18_3348().w1
+
+PROC P21_3532  (ret 0, ends ~3551)
+    near_1aa8()
+    near_2f50()
+    P18_313f()
+    near_349d()
+    ; stack: (bp + 1)
+    return  ; ax=near_349d().w0 dx=near_349d().w1 bx=P18_313f().w1
+
+PROC P21_3551  (ret 0, ends ~356d)
+    near_0020()
+    P18_3056()
+    near_22fb()
+    ; stack: (bp + 1)
+    return  ; ax=near_22fb().w0 dx=near_22fb().w1 bx=P18_3056().w1
+
+PROC P21_356d  (ret 0, ends ~3579)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx

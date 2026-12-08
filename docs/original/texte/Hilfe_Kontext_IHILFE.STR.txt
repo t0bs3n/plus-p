@@ -1,0 +1,272 @@
+*Alternative wechseln
+15,10,65,23,1
+        *** Alternative wechseln ***
+
+   Sie können hiermit die Alternative wech-
+   seln, in der Sie  momentan Ihre Eingaben
+   tätigen wollen.  Falls Sie  diese  nicht
+   als die entscheidende Alternative benut-
+   zen wollen, ist es wichtig, vor dem Aus-
+   stieg aus dem Programm  die  Alternative
+   wieder zu wechseln.
+
+*Alternative zurückstellen
+15,10,65,18,1
+      *** Alternative zurückstellen ***
+gibt's nicht mehr
+   Sie können hiermit  die  momentan  ange-
+   wählte Alternative  Ihrer Entscheidungs-
+   daten auf die zu  Beginn  dieser Periode
+   gesetzten Werte zurückstellen.
+
+*Alternative kopieren
+15,10,65,18,1
+        *** Alternative kopieren ***
+
+   Kopiert die Daten von einer Alternativen
+   in eine andere.
+
+*Arbeitszeiten
+15,10,65,20,1
+           *** Arbeitszeiten ***
+
+   Zeigt an, wieviele Stunden die einzelnen
+   Unternehmen  in  der  laufenden  Periode
+   schon gearbeitet haben.
+   Es wird die Zeit bis zum  letzten logout
+   angegeben.
+
+*Baummenue
+3,4,77,19,1
+
+                            *** Baummenue ***
+
+     Statt der Arbeit innerhalb der Hauptmenueleiste und  der Unter-
+     menues,  besteht   auch   die   Möglichkeit,  innerhalb   eines
+     Menuebaumes die Auswahl zu treffen.
+     Man  kann mit Hilfe der Cursortasten das Sternchen im Baum ent-
+     lang  der Linien von Menuepunkt  zu Menuepunkt steuern und kann
+     an den  Enden  des Baumes mit RETURN die Menuepunkte anwählen.
+
+     Mit F5 wechselt das Baum-Fenster  zwischen  halber   und ganzer
+     Bildschirmgröße.
+     Mit ESC kann das Baummenue wieder verlassen werden.
+
+*Datei laden
+15,10,65,18,1
+             *** Datei laden ***
+
+   Laden  der  zuletzt  gespeicherten  Ent-
+   Entscheidungsdaten.   Überschreibt  die,
+   nach dem letzten Abspeichern getroffenen
+   Entscheidungen.
+
+*Datei sichern
+15,10,65,16,1
+             *** Datei sichern ***
+
+   Speichert  die  von   Ihnen  veränderten
+   Entscheidungsdaten ab.
+
+*Ergebnisbericht
+7,6,73,19,2
+                    *** Ergebnisbericht ***
+
+    Sie  können  den  Ergebnisbericht  Ihres  Unternehmens in
+    einem Scroll - Window anschauen  und  gegebenenfalls  den
+    ganzen Bericht oder Teile daraus ausdrucken.
+
+    Innerhalb des Scroll - Windows kann  mit  Uarr  und  Darr
+    zeilenweise  und  mit  PgUp  und  PgDn in Zehnerschritten
+    geblättert werden.
+    Ctrl-PgUp  /  ctrl-PgDn ---» springen zum Anfang bzw. zum
+                                 Ende des Ergebnisberichts.
+
+*
+    Mit  F8  kann  man  den  ganzen Bericht  oder Ausschnitte
+    daraus (von Zeile ..  bis Zeile ..  )  ausdrucken lassen.
+    WICHTIG !    Falls  etwas  gedruckt werden
+                 soll, muß  auf jeden Fall der
+                 Drucker angeschlossen und  ON
+                 LINE sein.
+
+    Mit ESC kann man das Scroll - Window verlassen.
+
+*Ergebnisbericht drucken
+15,10,65,22,1
+           *** Ergebnisbericht ***
+
+   Sie  können  den  Ergebnisbericht  Ihres
+   Unternehmens  in  einem  Scroll - Window
+   anschauen und gegebenenfalls den  ganzen
+   Bericht oder Teile daraus ausdrucken.
+   WICHTIG !  Falls  etwas  gedruckt werden
+              soll, muß  auf jeden Fall der
+              Drucker angeschlossen und  ON
+              LINE sein.
+
+*Modellrechnung
+15,10,65,23,1
+           *** Modellrechnung ***
+
+   Sie können mit dieser Modellrechnung die
+   Ihrem Unternehmen  zur Verfügung stehen-
+   den  und  die eventuell mit  dem  Markt-
+   forschungsbericht gekauften  Daten  dazu
+   verwenden,  die   wichtigsten  Ergebnis-
+   daten Ihres Unternehmens unter Zugrunde-
+   legung der Entscheidungsdaten  der  vier
+   Alternativen  in  die  Zukunft zu  proji-
+   zieren.
+
+*Spieleroberfläche
+3,2,77,25,5
+
+                           P L U S _ P
+
+
+                     *** Spieleroberfläche ***
+
+
+    Lieber Spieler,
+
+    zunächst einige Hinweise zum Arbeiten innerhalb der Spielerober-
+    fläche.
+
+
+    Innerhalb  der  Spieleroberfläche befinden  Sie  sich  jetzt  im
+    Hauptmenue.
+
+    Hier können  Sie  mit  den  Cursortasten  nach links oder rechts
+    gehen und mit RETURN einen Menuepunkt anklicken.
+
+    Bei  einem  Direktaufruf aus dem Hauptmenue  wird  der  gewählte
+    Punkt  ausgeführt, sonst wird ein vertikales Untermenue sichtbar.
+
+*
+                                    ┌───────────────────────────┐
+                                    │ Datei sichern             │
+                                    │ Datei laden               │
+                                    │ Alternative zurückstellen │
+                                    │ Ergebnisbericht           │
+                                    │ Modellrechnung            │
+                                    └───────────────────────────┘
+    fe(F1)      Finanzen        Produktion          Baummenue       S
+          Absatz        Personal          Bibliothek         Mailing
+
+
+    Innerhalb dieses vertikalen Menues kann man mit  den Cursortasten
+    nach unten  und oben gehen und mit  RETURN einen  Menuepunkt  an-
+    wählen. Die   F1  - Taste bringt  gegebenenfalls  eine  Hilfe  zu
+    diesem Menuepunkt  auf  den Bildschirm.
+    Es  ist  auch möglich,  mit  den Cursortasten in die benachbarten
+    Untermenues  zu springen.
+    Die  letzte Position innerhalb  der  Untermenues wird jeweils ge-
+    speichert  und   bei  erneutem Anklicken des Untermenues als Vor-
+    einstellung genommen.
+
+*
+    Aus allen Menues kann man mit ESC in die nächstniedriger gelegene
+    Ebene gelangen.   Vom  Hauptmenue  aus  verläßt  man  mit ESC das
+    Programm.
+
+
+
+
+    Hilfen
+
+      Innerhalb  mehrseitiger  Hilfen kann man mit PgUp,  PgDn inner-
+      halb  der Hilfe blättern. Statt PgDn kann auch mit RETURN  nach
+      unten geblättert werden.
+      Aus  der  letzten Seite kann man die Hilfe auch mit RETURN ver-
+      lassen,  aus  den anderen Seiten nur mit ESC.
+
+*
+
+
+    4 Alternativen
+
+      Es kann mit vier verschiedenen alternativen Entscheidungsdaten-
+      sätzen gearbeitet werden.
+      Zu Beginn einer Periode sind alle  vier  Alternativen  mit  den
+      Entscheidungsdaten der letzten Periode und deren  Ergebnisdaten
+      vorbesetzt.
+
+      Zwischen den 4 Alternativen kann innerhalb der Hauptmenueleiste
+      mit  F10  gewechselt werden.
+
+
+
+
+*
+
+
+    Direktwahlpunkt Baummenue :
+
+      Statt der Arbeit innerhalb der Hauptmenueleiste und  der Unter-
+      menues,  besteht   auch   die   Möglichkeit,  innerhalb   eines
+      Menuebaumes die Auswahl zu treffen.
+      Man  kann mit Hilfe der Cursortasten das Sternchen im Baum ent-
+      lang  der Linien von Menuepunkt  zu Menuepunkt steuern und kann
+      an den  Enden  des Baumes mit RETURN die Menuepunkte anwählen.
+
+      Mit F5 wechselt das Baum-Fenster  zwischen  halber   und ganzer
+      Bildschirmgröße.
+      Mit ESC kann das Baummenue wieder verlassen werden.
+*Status
+15,5,65,22,1
+                 *** Status ***
+
+   Zeigt den Unternehmensstatus :
+
+      ■ frei     : Freigabe zum Spielen
+
+      ■ working  : Das Unternehmen arbeitet momentan.
+
+      ■ gesperrt : kein login möglich
+
+      ■ pleite   : Das Unternehmen hat Konkurs
+                   gemacht und spielt nicht
+                   mehr mit.
+
+* working - alle sperren
+15,10,65,22,1
+             *** alle sperren ***
+
+   Versucht, alle Unternehmen zu sperren.
+   Falls dies  nicht  möglich  ist, da noch
+   Unternehmen den Status  "working" haben,
+   fordern Sie diese bitte auf, ihre Arbeit
+   abzubrechen.
+
+*working - freigeben
+15,10,65,20,1
+              *** freigeben ***
+
+   Die gesperrten  Unternehmen werden frei-
+   gegeben.
+   Dies  muß z.B. nach der Simulation (NEUE
+   PERIODE)  und  Änderung der Environment-
+   Daten geschehen.
+
+*working - rescue
+15,10,65,20,1
+               *** Rescue ***
+
+   Rettet ein Unternehmen,  das  z.B. durch
+   Ausschalten  des   Rechners  den  Status
+   "working" hat und doch  nicht  eingelogt
+   ist.
+          [ "working" ---» "frei" ]
+
+*working - Installieren
+15,10,65,20,1
+           *** Installieren ***
+
+   Installiert das file "working.dat" neu,
+   unabhängig vom momentanen Stand.
+   Soll eigentlich nur  in  "NEUES  SPIEL"
+   intern verwendet werden.
+   Setzt unabhängig von der vorherigen Be-
+   setzung alles auf "frei".
+   (* am Schluß rausnehmen *)

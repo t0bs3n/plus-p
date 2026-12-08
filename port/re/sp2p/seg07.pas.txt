@@ -1,0 +1,1364 @@
+
+PROC P7_011b  (ret 2, ends ~1d44)
+    wloc_84 := 0
+    wloc_82 := 0
+    wloc_80 := 0
+    wloc_1a := 0
+    wloc_18 := 0
+    wloc_16 := 0
+    bloc_24f := bG_9cb5
+    if 1 >u bloc_24f goto L_0185
+L_015b:
+    bG_3c2e := 1
+    goto L_0164
+L_0160:
+    bG_3c2e := (bG_3c2e + 1)
+L_0164:
+    wloc_74[bG_3c2e*2] := 0
+    if bG_3c2e <> bloc_24f goto L_0160
+L_0185:
+    bloc_24f := bG_9cb5
+    if 1 <=u bloc_24f goto L_0197
+L_0194:
+    goto L_026e
+L_0197:
+    bG_3c2e := 1
+    goto L_01a0
+L_019c:
+    bG_3c2e := (bG_3c2e + 1)
+L_01a0:
+    Lloc_162[bG_3c2e*4] := Round((LG_3b26^[bG_3c2e*56 + barg_6*14 + 0x1a18] * (RG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] / 100)))
+    if bG_3c2e = bloc_24f goto L_026e
+L_026b:
+    goto L_019c
+L_026e:
+    bloc_24f := bG_9cb5
+    if 1 <=u bloc_24f goto L_0280
+L_027d:
+    goto L_044f
+L_0280:
+    bG_3c2e := 1
+    goto L_0289
+L_0285:
+    bG_3c2e := (bG_3c2e + 1)
+L_0289:
+    Rloc_114[bG_3c2e*6] := ((RG_3b26^[bG_3c2e*56 + barg_6*14 + 0x1a0e] * (RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] / 100)) * ((1 - ({((RG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w2 with hi=(hi((RG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w2) and 127)):(RG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w1:(RG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w0} / 2000)) - ({((RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w2 with hi=(hi((RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w2) and 127)):(RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w1:(RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] - 100).w0} / 2000)))
+    if bG_3c2e = bloc_24f goto L_044f
+L_044c:
+    goto L_0285
+L_044f:
+    bloc_24f := bG_9cb5
+    if 1 >u bloc_24f goto L_04cd
+L_045e:
+    bG_3c2e := 1
+    goto L_0467
+L_0463:
+    bG_3c2e := (bG_3c2e + 1)
+L_0467:
+    if Rloc_114[bG_3c2e*6] >= 0 goto L_04c4
+L_0499:
+    wloc_114[bG_3c2e*6] := 0
+    wloc_112[bG_3c2e*6] := 0
+    wloc_110[bG_3c2e*6] := 0
+L_04c4:
+    if bG_3c2e <> bloc_24f goto L_0463
+L_04cd:
+    wloc_162[wG_9cb3*4] := wG_4b53[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_160[wG_9cb3*4] := wG_4b55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_114[wG_9cb3*6] := wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_112[wG_9cb3*6] := wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_110[wG_9cb3*6] := wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    bloc_24f := bG_9cb5
+    if 1 >u bloc_24f goto L_05ed
+L_059f:
+    bG_3c2e := 1
+    goto L_05a8
+L_05a4:
+    bG_3c2e := (bG_3c2e + 1)
+L_05a8:
+    Rloc_84 := (Lloc_162[bG_3c2e*4] + Rloc_84)
+    if bG_3c2e <> bloc_24f goto L_05a4
+L_05ed:
+    Lloc_6 := Round(Rloc_84)
+    if RG_94e1[barg_6*32] < Lloc_6 goto L_0670
+L_063b:
+    wloc_1b2[wG_9cb3*4] := wloc_162[wG_9cb3*4]
+    wloc_1b0[wG_9cb3*4] := wloc_160[wG_9cb3*4]
+    goto L_127f
+L_0670:
+    wloc_3e := wG_94e1[barg_6*32]
+    wloc_3c := wG_94e3[barg_6*32]
+    wloc_3a := wG_94e5[barg_6*32]
+    if RG_8b22[barg_6*26] < RG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26] goto L_077c
+L_0707:
+    wloc_44 := wG_8b22[barg_6*26]
+    wloc_42 := wG_8b24[barg_6*26]
+    wloc_40 := wG_8b26[barg_6*26]
+    wloc_4a := wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_48 := wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_46 := wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    goto L_07ef
+L_077c:
+    wloc_44 := wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_42 := wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_40 := wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    wloc_4a := wG_8b22[barg_6*26]
+    wloc_48 := wG_8b24[barg_6*26]
+    wloc_46 := wG_8b26[barg_6*26]
+L_07ef:
+    if Rloc_4a = 0 goto L_0827
+L_0805:
+    Rloc_20 := (Rloc_44 / Rloc_4a)
+    goto L_0836
+L_0827:
+    wloc_20 := 129
+    wloc_1e := 0
+    wloc_1c := 0
+L_0836:
+    Lloc_a := Round((Rloc_20 * 100))
+    Rloc_78 := ((Lloc_a / 100) - 1)
+    if Rloc_78 <= 3 goto L_08ab
+L_089c:
+    wloc_78 := 130
+    wloc_76 := 0
+    wloc_74 := 0x4000
+L_08ab:
+    if wG_8b10[barg_6*26] > wG_4b55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26] goto L_090e
+L_0908:
+    if flags(jl) goto L_0985
+L_090a:
+    if wG_8b0e[barg_6*26] <u wG_4b53[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26] goto L_0985
+L_090e:
+    Rloc_44 := LG_8b0e[barg_6*26]
+    Rloc_4a := LG_4b53[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    goto L_09fa
+L_0985:
+    Rloc_44 := LG_4b53[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26]
+    Rloc_4a := LG_8b0e[barg_6*26]
+L_09fa:
+    if Rloc_4a <> 0 goto L_0a22
+L_0a10:
+    wloc_7e := 131
+    wloc_7c := 0
+    wloc_7a := 0x2000
+    goto L_0ab7
+L_0a22:
+    if Rloc_4a = 0 goto L_0a5a
+L_0a38:
+    Rloc_20 := (Rloc_44 / Rloc_4a)
+    goto L_0a69
+L_0a5a:
+    wloc_20 := 129
+    wloc_1e := 0
+    wloc_1c := 0
+L_0a69:
+    Lloc_a := Round((Rloc_20 * 100))
+    Rloc_7e := ((Lloc_a / 100) - 1)
+L_0ab7:
+    if Rloc_7e <= 5 goto L_0ade
+L_0acf:
+    wloc_7e := 131
+    wloc_7c := 0
+    wloc_7a := 0x2000
+L_0ade:
+    Rloc_114[wG_9cb3*6] := (Rloc_114[wG_9cb3*6] * ((1 - (Rloc_78 / 20)) - (Rloc_7e / 20)))
+    if Rloc_114[wG_9cb3*6] >= 0 goto L_0bd3
+L_0bab:
+    wloc_114[wG_9cb3*6] := 0
+    wloc_112[wG_9cb3*6] := 0
+    wloc_110[wG_9cb3*6] := 0
+L_0bd3:
+    if bG_4e17[wG_9fa6[wG_9cb3*2]*3263] <> 0 goto L_0bfe
+L_0bfb:
+    goto L_1059
+L_0bfe:
+    bloc_24f := bG_9cb5
+    if 1 >u bloc_24f goto L_0c69
+L_0c0d:
+    bG_3c2e := 1
+    goto L_0c16
+L_0c12:
+    bG_3c2e := (bG_3c2e + 1)
+L_0c16:
+    Lloc_202[bG_3c2e*4] := Round(Rloc_114[bG_3c2e*6])
+    if bG_3c2e <> bloc_24f goto L_0c12
+L_0c69:
+    wloc_10 := 0
+    wloc_32 := 145
+    wloc_30 := 0
+    wloc_2e := 0x4350
+    wloc_250 := bG_9cb5
+    if 1 <= wloc_250 goto L_0c92
+L_0c8f:
+    goto L_0d9c
+L_0c92:
+    wloc_e := 1
+    goto L_0c9a
+L_0c97:
+    wloc_e := (wloc_e + 1)
+L_0c9a:
+    wloc_2c := 0
+    wloc_2a := 0
+    wloc_28 := 0
+    bloc_251 := bG_9cb5
+    if 1 <=u bloc_251 goto L_0cbb
+L_0cb8:
+    goto L_0d4c
+L_0cbb:
+    bG_3c2e := 1
+    goto L_0cc4
+L_0cc0:
+    bG_3c2e := (bG_3c2e + 1)
+L_0cc4:
+    if wloc_74[bG_3c2e*2] <> 0 goto L_0d40
+L_0cdd:
+    if Lloc_202[bG_3c2e*4] < Rloc_2c goto L_0d40
+L_0d0e:
+    Rloc_2c := Lloc_202[bG_3c2e*4]
+    wloc_12 := bG_3c2e
+L_0d40:
+    if bG_3c2e = bloc_251 goto L_0d4c
+L_0d49:
+    goto L_0cc0
+L_0d4c:
+    if Rloc_2c >= Rloc_32 goto L_0d68
+L_0d65:
+    wloc_10 := (wloc_10 + 1)
+L_0d68:
+    wloc_74[wloc_12*2] := wloc_10
+    wloc_32 := wloc_2c
+    wloc_30 := wloc_2a
+    wloc_2e := wloc_28
+    if wloc_e = wloc_250 goto L_0d9c
+L_0d99:
+    goto L_0c97
+L_0d9c:
+    bloc_24f := bG_9cb5
+    if 1 >u bloc_24f goto L_0ddb
+L_0dab:
+    bG_3c2e := 1
+    goto L_0db4
+L_0db0:
+    bG_3c2e := (bG_3c2e + 1)
+L_0db4:
+    wloc_1b2[bG_3c2e*4] := 0
+    wloc_1b0[bG_3c2e*4] := 0
+    if bG_3c2e <> bloc_24f goto L_0db0
+L_0ddb:
+    wloc_250 := bG_9cb5
+    if 1 <= wloc_250 goto L_0df0
+L_0ded:
+    goto L_1056
+L_0df0:
+    wloc_e := 1
+    goto L_0df8
+L_0df5:
+    wloc_e := (wloc_e + 1)
+L_0df8:
+    wloc_26 := 0
+    wloc_24 := 0
+    wloc_22 := 0
+    if Rloc_3e > 0 goto L_0e20
+L_0e1d:
+    goto L_104a
+L_0e20:
+    wloc_252 := bG_9cb5
+    if 1 > wloc_252 goto L_0e90
+L_0e32:
+    wloc_c := 1
+    goto L_0e3a
+L_0e37:
+    wloc_c := (wloc_c + 1)
+L_0e3a:
+    if wloc_74[wloc_c*2] <> wloc_e goto L_0e87
+L_0e52:
+    Rloc_26 := (Lloc_162[wloc_c*4] + Rloc_26)
+L_0e87:
+    if wloc_c <> wloc_252 goto L_0e37
+L_0e90:
+    if Rloc_26 > Rloc_3e goto L_0eac
+L_0ea9:
+    goto L_0f9c
+L_0eac:
+    Rloc_38 := (Rloc_3e / Rloc_26)
+    wloc_252 := bG_9cb5
+    if 1 <= wloc_252 goto L_0ee1
+L_0ede:
+    goto L_0f99
+L_0ee1:
+    wloc_10 := 1
+    goto L_0ee9
+L_0ee6:
+    wloc_10 := (wloc_10 + 1)
+L_0ee9:
+    if wloc_74[wloc_10*2] = wloc_e goto L_0f04
+L_0f01:
+    goto L_0f8d
+L_0f04:
+    Lloc_1b2[wloc_10*4] := Round((Lloc_162[wloc_10*4] * Rloc_38))
+    Rloc_3e := (Rloc_3e - Lloc_1b2[wloc_10*4])
+L_0f8d:
+    if wloc_10 = wloc_252 goto L_0f99
+L_0f96:
+    goto L_0ee6
+L_0f99:
+    goto L_104a
+L_0f9c:
+    wloc_252 := bG_9cb5
+    if 1 <= wloc_252 goto L_0fb1
+L_0fae:
+    goto L_104a
+L_0fb1:
+    wloc_14 := 1
+    goto L_0fb9
+L_0fb6:
+    wloc_14 := (wloc_14 + 1)
+L_0fb9:
+    if wloc_74[wloc_14*2] <> wloc_e goto L_103e
+L_0fd1:
+    wloc_1b2[wloc_14*4] := wloc_162[wloc_14*4]
+    wloc_1b0[wloc_14*4] := wloc_160[wloc_14*4]
+    Rloc_3e := (Rloc_3e - Lloc_1b2[wloc_14*4])
+L_103e:
+    if wloc_14 = wloc_252 goto L_104a
+L_1047:
+    goto L_0fb6
+L_104a:
+    if wloc_e = wloc_250 goto L_1056
+L_1053:
+    goto L_0df5
+L_1056:
+    goto L_127f
+L_1059:
+    Rloc_96 := (RG_98d0[barg_6*32] * (RG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6] / 100))
+    if [(wloc_6 or wloc_4)] <> 0 goto L_1101
+L_10ed:
+    wloc_8a := 130
+    wloc_88 := 0
+    wloc_86 := 0x4000
+    goto L_1143
+L_1101:
+    Rloc_8a := (RG_94e1[barg_6*32] / Lloc_6)
+L_1143:
+    if Rloc_96 = 0 goto L_119d
+L_115c:
+    Rloc_90 := (Rloc_114[wG_9cb3*6] / Rloc_96)
+    goto L_11af
+L_119d:
+    wloc_90 := 132
+    wloc_8e := 0
+    wloc_8c := 0x2000
+L_11af:
+    Lloc_1b2[wG_9cb3*4] := Round(((Lloc_162[wG_9cb3*4] * Rloc_8a) * Rloc_90))
+    if wloc_1b0[wG_9cb3*4] > wloc_160[wG_9cb3*4] goto L_124d
+L_1247:
+    if flags(jl) goto L_127f
+L_1249:
+    if wloc_1b2[wG_9cb3*4] <=u wloc_162[wG_9cb3*4] goto L_127f
+L_124d:
+    wloc_1b2[wG_9cb3*4] := wloc_162[wG_9cb3*4]
+    wloc_1b0[wG_9cb3*4] := wloc_160[wG_9cb3*4]
+L_127f:
+    wG_4d55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4] := wloc_1b2[wG_9cb3*4]
+    wG_4d57[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4] := wloc_1b0[wG_9cb3*4]
+    StrLoad(@G_34fa)
+    StrConcat(@'.mod')
+    AssignText(@G_33fa, @loc_34e)
+    AppendText(@G_33fa)
+    if IOResult() = 0 goto L_1313
+L_1310:
+    goto L_1d3d
+L_1313:
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    WriteStr(@'KONTROLLAUSGABE ROHSTOFFMARKT ', 0)
+    WriteLong(0, barg_6, 1)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    WriteStr(@'Marktvolumen: ', 0)
+    WriteReal(wG_94e5[barg_6*32], wG_94e3[barg_6*32], wG_94e1[barg_6*32], 10, 0)
+    WriteEnd(@G_33fa)
+    WriteStr(@'    Gesamtbestellsumme: ', 0)
+    WriteLong(wloc_4, wloc_6, 10)
+    WriteLn(@G_33fa)
+    WriteStr(@'Preisfaktor: ', 0)
+    WriteReal(wG_4da3[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], wG_4da1[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], wG_4d9f[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], 4, 0)
+    WriteStr(@' %', 0)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   Mengenfaktor: ', 0)
+    WriteReal(wG_4dbb[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], wG_4db9[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], wG_4db7[wG_9fa6[wG_9cb3*2]*3263 + barg_6*6], 4, 0)
+    WriteStr(@' %', 0)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    if RG_94e1[barg_6*32] >= Lloc_6 goto L_1511
+L_150e:
+    goto L_165e
+L_1511:
+    WriteStr(@'BM: ', 0)
+    WriteLong(wloc_160[wG_9cb3*4], wloc_162[wG_9cb3*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   LM: ', 0)
+    WriteLong(wloc_1b0[wG_9cb3*4], wloc_1b2[wG_9cb3*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   lmu: ', 0)
+    WriteLong(wG_4d57[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], wG_4d55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   PA: ', 0)
+    WriteReal(wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], 6, 2)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+L_165e:
+    if RG_94e1[barg_6*32] < Lloc_6 goto L_1699
+L_1696:
+    goto L_1a6a
+L_1699:
+    if bG_4e17[wG_9fa6[wG_9cb3*2]*3263] = 1 goto L_16c4
+L_16c1:
+    goto L_1a6a
+L_16c4:
+    WriteStr(@'U_Nr:', 0)
+    WriteLong(sx(wG_9cb3), wG_9cb3, 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   PA:', 0)
+    WriteReal(wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], 6, 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   BM: ', 0)
+    WriteLong(wloc_160[wG_9cb3*4], wloc_162[wG_9cb3*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   LM: ', 0)
+    WriteLong(wG_4d57[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], wG_4d55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], 6)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    wloc_250 := bG_9cb5
+    if 1 <= wloc_250 goto L_1813
+L_1810:
+    goto L_1a01
+L_1813:
+    wloc_10 := 1
+    goto L_181b
+L_1818:
+    wloc_10 := (wloc_10 + 1)
+L_181b:
+    wloc_252[wloc_10*4] := (wloc_162[wloc_10*4] + wloc_1b2[wloc_10*4]*-1)
+    wloc_250[wloc_10*4] := (wloc_160[wloc_10*4] -b- wloc_1b0[wloc_10*4])
+    WriteChar(85, 0)
+    WriteLong(sx(wloc_10), wloc_10, 2)
+    WriteStr(@'   PA: ', 0)
+    WriteReal(wloc_110[wloc_10*6], wloc_112[wloc_10*6], wloc_114[wloc_10*6], 6, 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'    R_pr:  ', 0)
+    WriteLong(wloc_200[wloc_10*4], wloc_202[wloc_10*4], 3)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   BM: ', 0)
+    WriteLong(wloc_160[wloc_10*4], wloc_162[wloc_10*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   RF: ', 0)
+    WriteLong(sx(wloc_74[wloc_10*2]), wloc_74[wloc_10*2], 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   LM: ', 0)
+    WriteLong(wloc_1b0[wloc_10*4], wloc_1b2[wloc_10*4], 6)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   Dif: ', 0)
+    WriteLong(wloc_250[wloc_10*4], wloc_252[wloc_10*4], 6)
+    WriteLn(@G_33fa)
+    if wloc_10 = wloc_250 goto L_1a01
+L_19fe:
+    goto L_1818
+L_1a01:
+    WriteLn(@G_33fa)
+    WriteStr(@'PRS: ', 0)
+    WriteReal(wloc_74, wloc_76, wloc_78, 5, 2)
+    WriteStr(@'   BMS: ', 0)
+    WriteReal(wloc_7a, wloc_7c, wloc_7e, 5, 2)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+L_1a6a:
+    if RG_94e1[barg_6*32] < Lloc_6 goto L_1aa5
+L_1aa2:
+    goto L_1d2e
+L_1aa5:
+    if bG_4e17[wG_9fa6[wG_9cb3*2]*3263] = 0 goto L_1ad0
+L_1acd:
+    goto L_1d2e
+L_1ad0:
+    WriteStr(@'U: ', 0)
+    WriteLong(sx(wG_9cb3), wG_9cb3, 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   PA: ', 0)
+    WriteReal(wG_4b6b[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b69[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], wG_4b67[wG_9fa6[wG_9cb3*2]*3263 + barg_6*26], 7, 2)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   BM: ', 0)
+    WriteLong(wloc_160[wG_9cb3*4], wloc_162[wG_9cb3*4], 10)
+    WriteEnd(@G_33fa)
+    WriteStr(@'   LM: ', 0)
+    WriteLong(wG_4d57[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], wG_4d55[wG_9fa6[wG_9cb3*2]*3263 + barg_6*4], 10)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    WriteStr(@'MV: ', 0)
+    WriteReal(wG_94e5[barg_6*32], wG_94e3[barg_6*32], wG_94e1[barg_6*32], 10, 0)
+    WriteEnd(@G_33fa)
+    WriteStr(@'    BM: ', 0)
+    WriteLong(wloc_4, wloc_6, 10)
+    WriteStr(@'    ---> F1: ', 0)
+    WriteReal(wloc_86, wloc_88, wloc_8a, 7, 2)
+    WriteLn(@G_33fa)
+    WriteLn(@G_33fa)
+    WriteStr(@'PA: ', 0)
+    WriteReal(wloc_110[wG_9cb3*6], wloc_112[wG_9cb3*6], wloc_114[wG_9cb3*6], 10, 2)
+    WriteStr(@'   DP: ', 0)
+    WriteReal(wloc_92, wloc_94, wloc_96, 10, 2)
+    WriteStr(@'    ---> F2: ', 0)
+    WriteReal(wloc_8c, wloc_8e, wloc_90, 7, 2)
+    WriteLn(@G_33fa)
+L_1d2e:
+    CloseText(@G_33fa)
+L_1d3d:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P7_1d44  (ret 0, ends ~1d9c)
+L_1d54:
+    bloc_4 := 0
+    P11_3d45((wG_9cb6 - 1), wG_9cb3, @loc_4)
+    if bloc_4 <> 0 goto L_1d54
+L_1d7a:
+    bloc_3 := 1
+    goto L_1d83
+L_1d80:
+    bloc_3 := (bloc_3 + 1)
+L_1d83:
+    P7_011b(bloc_3)
+    if bloc_3 <> 4 goto L_1d80
+L_1d92:
+    P11_3e22()
+    return  ; ax=P11_3e22() dx=hiword(P11_3e22()) bx=P11_3e22().w1
+
+PROC P7_1d9c  (ret 0, ends ~1da8)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1da9  (ret 4, ends ~1dcd)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1dce  (ret 4, ends ~1df2)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1df3  (ret 4, ends ~1e17)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1e18  (ret 4, ends ~1e3c)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1e3d  (ret 4, ends ~1e61)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1e62  (ret 4, ends ~1e86)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1e87  (ret 4, ends ~1eab)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1eac  (ret 4, ends ~1ed0)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1ed1  (ret 4, ends ~1ef5)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1ef6  (ret 4, ends ~1f1a)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1f1b  (ret 4, ends ~1f3f)
+    callf ?? [di + 0x50]
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_1f3f  (ret ('near', 2), ends ~1f67)
+    if warg_4 <= 600 goto L_1f5b
+L_1f54:
+    wloc_2 := 2
+    goto L_1f60
+L_1f5b:
+    wloc_2 := 1
+L_1f60:
+    ; stack: bp
+    return  ; ax=wloc_2 dx=dx bx=bx
+
+PROC P7_1f67  (ret ('near', 2), ends ~1f9b)
+    if warg_4 <= 600 goto L_1f8e
+L_1f7c:
+    wloc_2 := (warg_4 - 0x258)
+    goto L_1f94
+L_1f8e:
+    wloc_2 := warg_4
+L_1f94:
+    ; stack: bp
+    return  ; ax=wloc_2 dx=dx bx=bx
+
+PROC P7_1fab  (ret 10, ends ~201e)
+    lodsb al, byte ptr [si]  ; cx=cx es:di=ss:loc_102 ds:si=arg_a^seg:arg_a^ al/ax=256
+    stosb byte ptr es:[di], al  ; cx=cx es:di=ss:loc_102 ds:si=arg_a^seg:arg_a^ al/ax=256
+    rep movsb byte ptr es:[di], byte ptr [si]  ; cx=0 es:di=ss:loc_102 ds:si=arg_a^seg:arg_a^ al/ax=cx
+    near_1f67(warg_e)
+    near_1f3f(warg_e)
+    StrStore(@loc_102, arg_6^[near_1f3f().w0*4 + 0x44]^seg, (arg_6^[near_1f3f().w0*4 + 0x44]^ + near_1f67().w0*81 - 0x51), 80)
+    ; stack: (bp + 1)
+    return  ; ax=StrStore() dx=sx(near_1f3f().w0) bx=ds
+
+PROC P7_202e  (ret 6, ends ~2085)
+    near_1f67(warg_a)
+    near_1f3f(warg_a)
+    StrStore(arg_6^[near_1f3f().w0*4 + 0x44]^seg, (arg_6^[near_1f3f().w0*4 + 0x44]^ + near_1f67().w0*81 - 0x51), arg_c^seg, arg_c^, 255)
+    ; stack: (bp + 1)
+    return  ; ax=StrStore() dx=sx(near_1f3f().w0) bx=bx
+
+PROC P7_2086  (ret 4, ends ~20a1)
+    P9_3f91(G_0000, 23)
+    ; stack: bp
+    return  ; ax=P9_3f91() dx=hiword(P9_3f91()) bx=P9_3f91().w1
+
+PROC P7_20a2  (ret 8, ends ~20c1)
+    P7_359b(G_0000, arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_359b() dx=hiword(P7_359b()) bx=P7_359b().w1
+
+PROC P7_20c1  (ret ('near', 6), ends ~20f1)
+    GDI.19(bp, wss:0006[warg_4]^[0x43], (warg_8 + wss:0006[warg_4]^[0x57]), warg_6)
+    return  ; ax=GDI_19() dx=dx bx=bx
+
+PROC P7_20f1  (ret ('near', 6), ends ~2121)
+    GDI.20(bp, wss:0006[warg_4]^[0x43], (warg_8 + wss:0006[warg_4]^[0x57]), warg_6)
+    return  ; ax=GDI_20() dx=dx bx=bx
+
+PROC P7_212b  (ret ('near', 14), ends ~2217)
+    lodsb al, byte ptr [si]  ; cx=cx es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=870
+    stosb byte ptr es:[di], al  ; cx=cx es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=870
+    rep movsb byte ptr es:[di], byte ptr [si]  ; cx=102 es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=cx
+    StrLoad(@loc_100)
+    StrConcat(@' ')
+    StrStore(@loc_366, @loc_266, 255)
+    if bss:0006[warg_4]^[0x56] = 0 goto L_219b
+L_2188:
+    P16_3e3e(@loc_166, @loc_266)
+    goto L_21bd
+L_219b:
+    P16_3e3e(@loc_133, @loc_266)
+    KEYBOARD.6(bp, ss, loc_133, ss, loc_166)
+L_21bd:
+    P16_3dc9(@loc_166)
+    GDI.33(wss:0006[warg_4]^[0x43], (wss:0006[warg_4]^[0x57] + warg_e), warg_a, ss, loc_166, P16_3dc9())
+    return  ; ax=GDI_33() dx=0 bx=P16_3dc9().w1
+
+PROC P7_2217  (ret ('near', 6), ends ~2236)
+    wss:ffef[warg_4] := warg_8
+    wss:ffed[warg_4] := warg_6
+    ; stack: bp
+    return  ; ax=warg_6 dx=dx bx=bx
+
+PROC P7_2236  (ret ('near', 6), ends ~22f0)
+    lodsb al, byte ptr [si]  ; cx=cx es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=516
+    stosb byte ptr es:[di], al  ; cx=cx es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=516
+    rep movsb byte ptr es:[di], byte ptr [si]  ; cx=4 es:di=ss:loc_100 ds:si=arg_6^seg:arg_6^ al/ax=cx
+    wloc_102 := 0
+    StrStore(@loc_100, @loc_204, 255)
+    near_212b((0 +c+ sx((wloc_102*6))), (wss:ffef[warg_4]*6 + wloc_102*6), 0, (wss:ffed[warg_4]*12), @loc_204, warg_4)
+    wss:ffef[warg_4] := (bloc_204 + wss:ffef[warg_4])
+    ; stack: bp
+    return  ; ax=(bloc_204 + wss:ffef[warg_4]) dx=near_212b().w1 bx=sx((wloc_102*6))
+
+PROC P7_22f0  (ret ('near', 12), ends ~23b4)
+    StrR(warg_e, warg_c, warg_a, barg_8, barg_6, @loc_b, 10)
+    wloc_d := 0
+L_2324:
+    if bloc_a <> 32 goto L_233d
+L_232a:
+    wloc_d := (wloc_d + 1)
+    Delete(@loc_b, 1, 1)
+    goto L_2324
+L_233d:
+    near_212b((0 +c+ sx((wloc_d*7))), (wss:ffef[warg_4]*6 + wloc_d*7), 0, (wss:ffed[warg_4]*12), @loc_b, warg_4)
+    wss:ffef[warg_4] := (barg_8 + wss:ffef[warg_4])
+    return  ; ax=(barg_8 + wss:ffef[warg_4]) dx=near_212b().w1 bx=sx((wloc_d*7))
+
+PROC P7_2494  (ret ('near', 6), ends ~29fe)
+    wloc_105 := wss:0006[warg_4]^[0x54]
+    if (wss:0006[warg_4]^[0x50] + wloc_105 - 1) <= wss:0006[warg_4]^[0x52] goto L_24f5
+L_24d8:
+    wloc_105 := (wss:0006[warg_4]^[0x52] + wss:0006[warg_4]^[0x50]*-1 + 1)
+L_24f5:
+    wloc_107 := wloc_105
+    if 1 > wloc_107 goto L_256d
+L_2506:
+    wloc_103 := 1
+    goto L_2510
+L_250c:
+    wloc_103 := (wloc_103 + 1)
+L_2510:
+    near_2217(1, wloc_103, warg_4)
+    P7_202e((wss:0006[warg_4]^[0x50] + wloc_103 - 1), ss:0006[warg_4]^seg, ss:0006[warg_4]^)
+    near_2236(@loc_207, warg_4)
+    if wloc_103 <> wloc_107 goto L_250c
+L_256d:
+    GDI.27(wss:0006[warg_4]^[0x43], 4, 355, 143, 403)
+    near_2217(2, 30, warg_4)
+    StrL(sx(wss:0006[warg_4]^[0x46]), wss:0006[warg_4]^[0x46], 0, @loc_101, 255)
+    StrLoad(@'Unternehmen ')
+    StrConcat(@loc_101)
+    near_2236(@loc_205, warg_4)
+    near_2217(2, 32, warg_4)
+    StrL(sx(wG_9cb6), wG_9cb6, 0, @loc_101, 255)
+    StrLoad(@'Spielperiode ')
+    StrConcat(@loc_101)
+    near_2236(@loc_205, warg_4)
+    GDI.27(wss:0006[warg_4]^[0x43], 180, 378, 253, 403)
+    near_2217(30, 32, warg_4)
+    near_2236(@'Zeile ', warg_4)
+    near_22f0(wss:0006[warg_4]^[0x50], 4, 0, warg_4)
+    goto L_29fa
+L_29fa:
+    return  ; ax=near_22f0().w0 dx=near_22f0().w1 bx=wss:0006[warg_4]^[0x50].w1
+
+PROC P7_2a06  (ret ('near', 4), ends ~2a3c)
+    wss:0006[warg_4]^[0x57] := 5
+    near_2494(1, warg_6, warg_4)
+    ; stack: bp
+    return  ; ax=near_2494().w0 dx=near_2494().w1 bx=bx
+
+PROC P7_2a3c  (ret 8, ends ~2b2b)
+    warg_6^[0x43] := warg_a
+    if barg_6^[0x56] = 0 goto L_2a99
+L_2a5d:
+    GDI.56((bp + 1), ds, G_0008, 0, 0, 0, 300, 0, 0, 0, 0xffff, 0, 0, 2, 49, ds, G_0bf2{='erminal#0Courier New#0#0b_erg_sprung#0#0ergwin#0#0bilanz#0#0in setup#0Arial#0#0zurⁿck#0vor#0PgUp#0P'})
+    wloc_4 := GDI_56()
+    GDI.45(warg_6^[0x43], wloc_4)
+    wloc_6 := GDI_45()
+    goto L_2ae2
+L_2a99:
+    GDI.56((bp + 1), ds, G_000e, 0, 0, 0, 400, 0, 0, 0, 0, 0, 0, 2, 49, ds, G_0bfb{='ourier New#0#0b_erg_sprung#0#0ergwin#0#0bilanz#0#0in setup#0Arial#0#0zurⁿck#0vo'})
+    wloc_4 := GDI_56()
+    GDI.45(warg_6^[0x43], wloc_4)
+    wloc_6 := GDI_45()
+    GDI.45(warg_6^[0x43], wloc_4)
+L_2ae2:
+    GDI.2(warg_6^[0x43], 1)
+    GDI.27(warg_6^[0x43], 3, 6, 620, 350)
+    near_2a06(warg_c, bp)
+    GDI.45(warg_6^[0x43], wloc_6)
+    GDI.69(wloc_4)
+    return  ; ax=GDI_69() dx=near_2a06().w1 bx=bx
+
+PROC P7_2b2c  (ret 8, ends ~2b3e)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_2b3e  (ret 4, ends ~2b89)
+    warg_6^[0x50] := (warg_6^[0x50] + warg_6^[0x54]*-1)
+    if warg_6^[0x50] > 0 goto L_2b70
+L_2b6a:
+    warg_6^[0x50] := 1
+L_2b70:
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=dx bx=bx
+
+PROC P7_2b89  (ret 4, ends ~2bdc)
+    if (warg_6^[0x50] + warg_6^[0x54]) >= warg_6^[0x52] goto L_2bd5
+L_2bb0:
+    warg_6^[0x50] := (warg_6^[0x50] + warg_6^[0x54])
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+L_2bd5:
+    return  ; ax=ax? dx=dx bx=bx
+
+PROC P7_2bdc  (ret 4, ends ~2c07)
+    warg_6^[0x50] := 1
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=dx bx=bx
+
+PROC P7_2c07  (ret 4, ends ~2c4c)
+    warg_6^[0x50] := (warg_6^[0x52] + (warg_6^[0x54] div 2)*-1)
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=(warg_6^[0x54] div 2) bx=bx
+
+PROC P7_2c4c  (ret 4, ends ~2c85)
+    warg_6^[0x50] := (warg_6^[0x50] - 1)
+    if warg_6^[0x50] >= 1 goto L_2c6c
+L_2c66:
+    warg_6^[0x50] := 1
+L_2c6c:
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=dx bx=bx
+
+PROC P7_2c85  (ret 4, ends ~2cc3)
+    warg_6^[0x50] := (warg_6^[0x50] + 1)
+    if warg_6^[0x50] <= warg_6^[0x52] goto L_2caa
+L_2ca2:
+    warg_6^[0x50] := warg_6^[0x52]
+L_2caa:
+    USER.125((bp + 1), ds, warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=dx bx=bx
+
+PROC P7_2cc4  (ret 4, ends ~2ce0)
+    P7_2c4c(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2c4c() dx=hiword(P7_2c4c()) bx=P7_2c4c().w1
+
+PROC P7_2ce1  (ret 4, ends ~2cfd)
+    P7_2c85(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2c85() dx=hiword(P7_2c85()) bx=P7_2c85().w1
+
+PROC P7_2cfe  (ret 4, ends ~2d1a)
+    P7_2b3e(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2b3e() dx=hiword(P7_2b3e()) bx=P7_2b3e().w1
+
+PROC P7_2d1b  (ret 4, ends ~2d37)
+    P7_2b89(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2b89() dx=hiword(P7_2b89()) bx=P7_2b89().w1
+
+PROC P7_2d38  (ret 8, ends ~2d54)
+    P7_2b3e(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2b3e() dx=hiword(P7_2b3e()) bx=P7_2b3e().w1
+
+PROC P7_2d55  (ret 8, ends ~2d71)
+    P7_2b89(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2b89() dx=hiword(P7_2b89()) bx=P7_2b89().w1
+
+PROC P7_2d72  (ret 8, ends ~2d8e)
+    P7_2bdc(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2bdc() dx=hiword(P7_2bdc()) bx=P7_2bdc().w1
+
+PROC P7_2d8f  (ret 8, ends ~2dab)
+    P7_2c07(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2c07() dx=hiword(P7_2c07()) bx=P7_2c07().w1
+
+PROC P7_2dac  (ret 8, ends ~2dc8)
+    P7_2c4c(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2c4c() dx=hiword(P7_2c4c()) bx=P7_2c4c().w1
+
+PROC P7_2dc9  (ret 8, ends ~2de5)
+    P7_2c85(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2c85() dx=hiword(P7_2c85()) bx=P7_2c85().w1
+
+PROC P7_2de5  (ret ('near', 6), ends ~2e7c)
+    lodsb al, byte ptr [si]  ; cx=cx es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=0x406
+    stosb byte ptr es:[di], al  ; cx=cx es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=0x406
+    rep movsb byte ptr es:[di], byte ptr [si]  ; cx=6 es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=cx
+    wloc_304 := 0
+    wloc_306 := 0
+L_2e17:
+    wloc_304 := (wloc_304 + 1)
+    P7_202e(wloc_304, ss:0006[warg_4]^seg, ss:0006[warg_4]^)
+    StrStore(@loc_406, @loc_202, 255)
+    Pos(@loc_102, @loc_202)
+    wloc_306 := Pos(@loc_102, @loc_202).w0
+    if wloc_304 >= wss:0006[warg_4]^[0x52] goto L_2e6e
+L_2e67:
+    if wloc_306 = 0 goto L_2e17
+L_2e6e:
+    wloc_2 := wloc_304
+    return  ; ax=wloc_2 dx=Pos(@loc_102, @loc_202).w1 bx=P7_202e().w1
+
+PROC P7_2f1b  (ret 4, ends ~3065)
+    P21_0002(arg_6^seg, arg_6^, @G_0c08, 0xaf2, 0, 0)
+    callf ?? [di + 0x38]
+    wloc_4 := P21_0002()
+    if wloc_4 <= 11 goto L_2f60
+L_2f5d:
+    goto L_305e
+L_2f60:
+    if wloc_4 <> 0 goto L_2f69
+L_2f66:
+    goto L_305e
+L_2f69:
+    if wloc_4 <> 1 goto L_2f80
+L_2f71:
+    near_2de5(@'2. Umweltdaten', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2f80:
+    if wloc_4 <> 2 goto L_2f94
+L_2f85:
+    near_2de5(@'P E R S O N A L L ', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2f94:
+    if wloc_4 <> 3 goto L_2fa8
+L_2f99:
+    near_2de5(@'PRODUKTIONSBEREICH', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2fa8:
+    if wloc_4 <> 4 goto L_2fbc
+L_2fad:
+    near_2de5(@'Maschinenbestand', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2fbc:
+    if wloc_4 <> 5 goto L_2fcf
+L_2fc1:
+    near_2de5(@'Rohstoffe', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2fcf:
+    if wloc_4 <> 6 goto L_2fe2
+L_2fd4:
+    near_2de5(@'ABSATZBEREICH', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2fe2:
+    if wloc_4 <> 7 goto L_2ff5
+L_2fe7:
+    near_2de5(@'Kennzahlen', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_2ff5:
+    if wloc_4 <> 8 goto L_3008
+L_2ffa:
+    near_2de5(@'Jahresabschluß', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_3008:
+    if wloc_4 <> 9 goto L_301b
+L_300d:
+    near_2de5(@'GEWINN- UND', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_301b:
+    if wloc_4 <> 10 goto L_302e
+L_3020:
+    near_2de5(@'L a g e r r ', bp)
+    wloc_8 := near_2de5().w0
+    goto L_303f
+L_302e:
+    if wloc_4 <> 11 goto L_303f
+L_3033:
+    near_2de5(@'K a s s e n ', bp)
+    wloc_8 := near_2de5().w0
+L_303f:
+    if wloc_8 = 0 goto L_305e
+L_3045:
+    warg_6^[0x50] := wloc_8
+    USER.125(warg_6^[4], 0, 0, 1)
+L_305e:
+    return  ; ax=ax? dx=dx? bx=P21_0002().w1
+
+PROC P7_3066  (ret 4, ends ~308d)
+    wloc_6 := 0xc16
+    wloc_4 := ds
+    ; stack: bp
+    return  ; ax=wloc_6 dx=wloc_4 bx=bx
+
+PROC P7_308e  (ret 8, ends ~30c4)
+    P20_2274(arg_a^seg, arg_a^, arg_6^seg, arg_6^)
+    USER.174(bp, ds, wG_3180, ds, G_0c1e)
+    warg_a^[0xc] := USER_174()
+    return  ; ax=USER_174() dx=hiword(P20_2274()) bx=P20_2274().w1
+
+PROC P7_30c5  (ret 10, ends ~30f0)
+    P7_2a3c(barg_6^[0x45], warg_e, arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P7_2a3c() dx=hiword(P7_2a3c()) bx=P7_2a3c().w1
+
+PROC P7_30f1  (ret 4, ends ~3162)
+    P20_270c(arg_6^seg, arg_6^)
+    USER.66(bp, ds, warg_6^[4])
+    wloc_4 := USER_66()
+    P19_34fd(wloc_4, 30, 10, @G_0c26, 30, 0, 800, 2, 32, @G_0c2f)
+    USER.68(warg_6^[4], wloc_4)
+    USER.125(warg_6^[4], 0, 0, 1)
+    return  ; ax=USER_125() dx=hiword(P19_34fd()) bx=P19_34fd().w1
+
+PROC P7_3177  (ret ('near', 2), ends ~32e8)
+    StrL(sx(wss:0006[warg_4]^[0x46]), wss:0006[warg_4]^[0x46], 0, @loc_300, 255)
+    StrLoad(@'arbdat\ber_')
+    StrConcat(@loc_300)
+    StrConcat(@'.txt')
+    StrStore(@loc_404, @loc_300, 255)
+    AssignText(@loc_100, @loc_300)
+    ResetText(@loc_100)
+    wloc_302 := 0
+L_31fe:
+    EofText(@loc_100)
+    if lo(EofText(@loc_100)) = 0 goto L_3215
+L_3212:
+    goto L_32c5
+L_3215:
+    if wloc_302 <= 0x4af goto L_3220
+L_321d:
+    goto L_32c5
+L_3220:
+    wloc_302 := (wloc_302 + 1)
+    ReadStr(@loc_200, 255)
+    ReadLn(@loc_100)
+L_3242:
+    Pos(@'Φ', @loc_200)
+    if Pos(@'Φ', @loc_200).w0 = 0 goto L_3276
+L_3256:
+    Pos(@'Φ', @loc_200)
+    Delete(@loc_200, Pos(@'Φ', @loc_200).w0, 1)
+    goto L_3242
+L_3276:
+    Pos(@'¥', @loc_200)
+    if Pos(@'¥', @loc_200).w0 = 0 goto L_32aa
+L_328a:
+    Pos(@'¥', @loc_200)
+    Delete(@loc_200, Pos(@'¥', @loc_200).w0, 1)
+    goto L_3276
+L_32aa:
+    P7_1fab(wloc_302, @loc_200, ss:0006[warg_4]^seg, ss:0006[warg_4]^)
+    goto L_31fe
+L_32c5:
+    wss:0006[warg_4]^[0x52] := wloc_302
+    CloseText(@loc_100)
+    return  ; ax=CloseText() dx=dx bx=bx
+
+PROC P7_32f0  (ret 16, ends ~3593)
+    if [0] <> 0 goto L_330d
+L_330a:
+    goto L_3587
+L_330d:
+    P20_2095(warg_14, warg_12, warg_10, warg_e, 0, arg_6^seg, arg_6^)
+    warg_6^[0x41] := 23
+    bG_4371[warg_6^[0x41]] := 1
+    barg_6^[0x45] := 1
+    warg_6^[0x57] := 0
+    warg_6^[0x59] := 1
+    warg_6^[0x46] := warg_c
+    warg_6^[0x50] := 1
+    warg_6^[0x54] := 27
+    warg_6^[0x52] := 0
+    barg_6^[0x56] := 0
+    GetMem(G_bdd8)
+    warg_6^[0x48] := GetMem()
+    warg_6^[0x4a] := sx(warg_6^[0x41])
+    GetMem(G_bdd8)
+    warg_6^[0x4c] := GetMem()
+    warg_6^[0x4e] := sx(warg_6^[0x41])
+    near_3177(bp)
+    MemAvail()
+    StrL(near_3177().w1, MemAvail(), 0, @loc_11c, 255)
+    StrLoad(@loc_11c)
+    StrConcat(@0x32e8)
+    StrStore(@loc_31c, @loc_11c, 255)
+    wloc_1a := 450
+    wloc_1c := 365
+    P21_05b5(arg_6^seg, arg_6^, 932, @G_0c36, wloc_1a, wloc_1c, 70, 20, 0, 0x2d98, 0, 0)
+    wloc_c := P21_05b5()
+    wloc_a := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 933, @G_0c3d, wloc_1a, (wloc_1c + 0x14), 70, 20, 0, 0x2d98, 0, 0)
+    wloc_c := P21_05b5()
+    wloc_a := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 101, @G_0c41, (wloc_1a - 0x3c), wloc_1c, 50, 20, 0, 0x2a40, 0, 0)
+    wloc_10 := P21_05b5()
+    wloc_e := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 102, @G_0c46, (wloc_1a - 0x3c), (wloc_1c + 0x14), 50, 20, 0, 0x2a40, 0, 0)
+    wloc_10 := P21_05b5()
+    wloc_e := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 103, @G_0c4b, (wloc_1a - 0x96), (wloc_1c + 0x14), 80, 20, 0, 0x2a40, 0, 0)
+    wloc_10 := P21_05b5()
+    wloc_e := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 934, @G_0c56, (wloc_1a + 0x69), (wloc_1c - 5), 0, 0, 1, 0x2d98, 0, 0)
+    wloc_c := P21_05b5()
+    wloc_a := hiword(P21_05b5())
+    P21_05b5(arg_6^seg, arg_6^, 8, @G_0c56, (wloc_1a + 0x23), (wloc_1c - 5), 0, 0, 1, 0x2d98, 0, 0)
+    wloc_c := P21_05b5()
+    wloc_a := hiword(P21_05b5())
+L_3587:
+    ; stack: (bp + 1)
+    return  ; ax=arg_6^ dx=arg_6^seg bx=bx?
+
+PROC P7_359b  (ret 6, ends ~3604)
+    bG_4371[warg_6^[0x41]] := 0
+    FreeMem(warg_6^[0x4a], warg_6^[0x48], 0xbdd8)
+    FreeMem(warg_6^[0x4e], warg_6^[0x4c], 0xbdd8)
+    P1_3eca(G_0000, arg_6^seg, arg_6^)
+    ; stack: (bp + 1)
+    return  ; ax=P1_3eca() dx=hiword(P1_3eca()) bx=P1_3eca().w1
+
+PROC P7_3604  (ret 0, ends ~3610)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_3611  (ret 4, ends ~3632)
+    P9_3f91(sx(warg_6^[0x26]), warg_6^[0x26])
+    ; stack: bp
+    return  ; ax=P9_3f91() dx=hiword(P9_3f91()) bx=P9_3f91().w1
+
+PROC P7_3633  (ret 4, ends ~365a)
+    wloc_6 := 0xf20
+    wloc_4 := ds
+    ; stack: bp
+    return  ; ax=wloc_6 dx=wloc_4 bx=bx
+
+PROC P7_365b  (ret 8, ends ~3691)
+    P21_0430(arg_a^seg, arg_a^, arg_6^seg, arg_6^)
+    USER.174(bp, ds, wG_3180, ds, G_0f28{='rodmeng#0#0A#0B#0C#0Fehler in der PrΣferenzordnung     (ABC, CAB, ...)#0Fehler#0pr_prodmengen_dlg#0╢#17#0#0#0#0#2#0#8Ç#1Ç#160#160#0#0#160#160#0#0L'})
+    warg_a^[0xc] := USER_174()
+    return  ; ax=USER_174() dx=hiword(P21_0430()) bx=P21_0430().w1
+
+PROC P7_3692  (ret 8, ends ~36d5)
+    if warg_a^[4] <> 5 goto L_36ce
+L_36ab:
+    if sx(warg_6^[0x26]) <> warg_a^[8] goto L_36ce
+L_36bc:
+    if warg_6^[0x26] <> warg_a^[6] goto L_36ce
+L_36c2:
+    USER.22(bp, ds, warg_6^[4])
+L_36ce:
+    return  ; ax=ax? dx=dx? bx=bx
+
+PROC P7_36e5  (ret 14, ends ~3871)
+    if [0] <> 0 goto L_3701
+L_36fe:
+    goto L_3865
+L_3701:
+    P21_03f3(warg_12, warg_10, warg_e, warg_c, 0, arg_6^seg, arg_6^)
+    warg_6^[0x26] := 18
+    bG_4371[warg_6^[0x26]] := 1
+    wloc_8 := 0
+    goto L_3741
+L_373e:
+    wloc_8 := (wloc_8 + 1)
+L_3741:
+    P14_3e16(arg_6^seg, arg_6^, (wloc_8 + 0x65), 6, 0, 0x2792, 0, 0)
+    wloc_18 := P14_3e16()
+    wloc_16 := hiword(P14_3e16())
+    if wloc_8 <> 2 goto L_373e
+L_377a:
+    wloc_8 := 0
+    goto L_3784
+L_3781:
+    wloc_8 := (wloc_8 + 1)
+L_3784:
+    P14_3e16(arg_6^seg, arg_6^, (wloc_8 + 0x68), 7, 0, 0x2792, 0, 0)
+    wloc_18 := P14_3e16()
+    wloc_16 := hiword(P14_3e16())
+    if wloc_8 <> 2 goto L_3781
+L_37bd:
+    wloc_8 := 0
+    goto L_37c7
+L_37c4:
+    wloc_8 := (wloc_8 + 1)
+L_37c7:
+    P14_399d(arg_6^seg, arg_6^, (wloc_8 + 0x6b), 6, 0, 0, 0, 0, 0x7423, 0xf000, 148, 0x2742, 0, 0)
+    wloc_c := P14_399d()
+    wloc_a := hiword(P14_399d())
+    if wloc_8 <> 2 goto L_37c4
+L_3815:
+    P21_0c7f(arg_6^seg, arg_6^, 110, 4, 0x2f2a, 0, 0)
+    wloc_10 := P21_0c7f()
+    wloc_e := hiword(P21_0c7f())
+    P14_399d(arg_6^seg, arg_6^, 111, 3, 0, 0x4800, 0, 134, 0x4800, 0, 135, 0x2742, 0, 0)
+    wloc_c := P14_399d()
+    wloc_a := hiword(P14_399d())
+L_3865:
+    return  ; ax=arg_6^ dx=arg_6^seg bx=bx?
+
+PROC P7_3872  (ret 4, ends ~3892)
+    P20_1d2a(arg_6^seg, arg_6^)
+    ; stack: bp
+    return  ; ax=P20_1d2a() dx=hiword(P20_1d2a()) bx=P20_1d2a().w1
+
+PROC P7_3893  (ret 4, ends ~3930)
+    bloc_3 := 1
+    P20_1e83(arg_6^seg, arg_6^)
+    bloc_3 := lo(P20_1e83())
+    P16_3e7f(arg_6^seg, (arg_6^ + 0x4c), @G_0f32{='#0B#0C#0Fehler in der PrΣferenzordnung     (ABC, CAB, ...)#0Fehler#0pr'})
+    if [(P16_3e7f() or hiword(P16_3e7f()))] = 0 goto L_390b
+L_38ca:
+    P16_3e7f(arg_6^seg, (arg_6^ + 0x4c), @G_0f34{='#0C#0Fehler in der PrΣferenzordnung     (ABC, CAB, ...)#0Fehler#0pr_pr'})
+    if [(P16_3e7f() or hiword(P16_3e7f()))] = 0 goto L_390b
+L_38e1:
+    P16_3e7f(arg_6^seg, (arg_6^ + 0x4c), @G_0f36{='#0Fehler in der PrΣferenzordnung     (ABC, CAB, ...)#0Fehler#0pr_prodm'})
+    if [(P16_3e7f() or hiword(P16_3e7f()))] = 0 goto L_390b
+L_38f8:
+    P16_3dc9(arg_6^seg, (arg_6^ + 0x4c))
+    if P16_3dc9() = 3 goto L_3926
+L_390b:
+    bloc_3 := 0
+    callf ?? [0x2c56]
+L_3926:
+    return  ; ax=bloc_3 dx=dx? bx=bx?
+
+PROC P7_3939  (ret 6, ends ~3984)
+    P1_3e50(G_0000, arg_6^seg, arg_6^)
+    P7_3b75(arg_6^seg, arg_6^)
+    bG_4371[warg_6^[0x26]] := 0
+    ; stack: bp
+    return  ; ax=warg_6^[0x26] dx=sx(warg_6^[0x26]) bx=P7_3b75().w1
+
+PROC P7_39a4  (ret 4, ends ~3b4d)
+    wloc_4 := 1
+    goto L_39be
+L_39bb:
+    wloc_4 := (wloc_4 + 1)
+L_39be:
+    warg_6^[wloc_4*4 + 0x24] := wG_8c1c[wloc_4*4]
+    warg_6^[wloc_4*4 + 0x26] := wG_8c1e[wloc_4*4]
+    if wloc_4 <> 3 goto L_39bb
+L_39f9:
+    wloc_4 := 1
+    goto L_3a03
+L_3a00:
+    wloc_4 := (wloc_4 + 1)
+L_3a03:
+    warg_6^[wloc_4*4 + 0x30] := wG_8bac[wloc_4*8]
+    warg_6^[wloc_4*4 + 0x32] := wG_8bae[wloc_4*8]
+    if wloc_4 <> 3 goto L_3a00
+L_3a3e:
+    wloc_4 := 1
+    goto L_3a48
+L_3a45:
+    wloc_4 := (wloc_4 + 1)
+L_3a48:
+    warg_6^[wloc_4*4 + 0x3c] := wG_4bf5[wG_9fa6[wG_9cb3*2]*3263 + wloc_4*8]
+    warg_6^[wloc_4*4 + 0x3e] := wG_4bf7[wG_9fa6[wG_9cb3*2]*3263 + wloc_4*8]
+    if wloc_4 <> 3 goto L_3a45
+L_3aa6:
+    wloc_4 := 1
+    goto L_3ab0
+L_3aad:
+    wloc_4 := (wloc_4 + 1)
+L_3ab0:
+    barg_6^[wloc_4 + 0x4b] := bG_4c28[wG_9fa6[wG_9cb3*2]*3263 + wloc_4]
+    if wloc_4 <> 3 goto L_3aad
+L_3b0a:
+    barg_6^[0x4f] := 0
+    warg_6^[0x50] := bG_4c2c[wG_9fa6[wG_9cb3*2]*3263]
+    warg_6^[0x52] := 0
+    return  ; ax=bG_4c2c[wG_9fa6[wG_9cb3*2]*3263] dx=0 bx=bx?
+
+PROC P7_3b75  (ret 4, ends ~3c94)
+    wloc_4 := 1
+    goto L_3b8f
+L_3b8c:
+    wloc_4 := (wloc_4 + 1)
+L_3b8f:
+    wG_4bf5[wG_9fa6[wG_9cb3*2]*3263 + wloc_4*8] := warg_6^[wloc_4*4 + 0x3c]
+    wG_4bf7[wG_9fa6[wG_9cb3*2]*3263 + wloc_4*8] := warg_6^[wloc_4*4 + 0x3e]
+    if wloc_4 <> 3 goto L_3b8c
+L_3bef:
+    wloc_4 := 1
+    goto L_3bf9
+L_3bf6:
+    wloc_4 := (wloc_4 + 1)
+L_3bf9:
+    bG_4c28[wG_9fa6[wG_9cb3*2]*3263 + wloc_4] := barg_6^[wloc_4 + 0x4b]
+    if wloc_4 <> 3 goto L_3bf6
+L_3c53:
+    bG_4c2c[wG_9fa6[wG_9cb3*2]*3263] := lo(lo(warg_6^[0x50]))
+    return  ; ax=wG_9fa6[wG_9cb3*2] dx=sx(wG_9fa6[wG_9cb3*2]) bx=barg_6^[wloc_4 + 0x4b]
+
+PROC P7_3c95  (ret 8, ends ~3ceb)
+    callf ?? [di + 0x44]
+    if bG_9cce = 0 goto L_3cbe
+L_3cb9:
+    P9_3f05()
+L_3cbe:
+    P21_035e(arg_a^seg, arg_a^, arg_6^seg, arg_6^)
+    if bG_437b = 0 goto L_3ce4
+L_3cd4:
+    USER.111(0xffff, 333, 2, 0, 0)
+L_3ce4:
+    return  ; ax=ax? dx=hiword(P21_035e()) bx=P21_035e().w1
+
+PROC P7_3ceb  (ret 6, ends ~3d62)
+    P7_36e5(wG_2c3e^[0xa], wG_2c3e^[8], @G_0f72, 0xecc, 0, 0)
+    wloc_a := P7_36e5()
+    wloc_8 := hiword(P7_36e5())
+    wloc_a^[0xe] := &loc_a^[0x28]
+    wloc_a^[0x10] := loc_a^seg
+    P7_39a4(loc_a^seg, loc_a^)
+    callf ?? [di + 0x34]
+    return  ; ax=wloc_6 dx=wloc_4 bx=P7_39a4().w1
+
+PROC P7_3d62  (ret 0, ends ~3d6e)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_3d70  (ret ('near', 4), ends ~3de2)
+    StrL(sx(warg_6), warg_6, 0, @loc_100, 255)
+    StrL(sx(warg_4), warg_4, 0, @loc_200, 255)
+    StrLoad(@loc_100)
+    StrConcat(@'_')
+    StrConcat(@loc_200)
+    StrStore(@loc_300, arg_8^seg, arg_8^, 255)
+    ; stack: bp
+    return  ; ax=StrStore() dx=sx(warg_4) bx=bx
+
+PROC P7_3def  (ret 6, ends ~3e84)
+    StrLoad(@G_9ccf)
+    StrConcat(@'fin\ums')
+    near_3d70(warg_8, warg_6)
+    StrConcat(@loc_282)
+    StrConcat(@'.idt')
+    Assign(@loc_82, @loc_182)
+    Rewrite(@loc_82, 2)
+    WriteRec(@arg_a)
+    Close(@loc_82)
+    ; stack: (bp + 1), ds, ss
+    return  ; ax=Close() dx=near_3d70().w1 bx=bx
+
+PROC P7_3e91  (ret 8, ends ~3f41)
+    StrLoad(@G_9ccf)
+    StrConcat(@'fin\ums')
+    near_3d70(warg_8, warg_6)
+    StrConcat(@loc_282)
+    StrConcat(@'.idt')
+    Assign(@loc_82, @loc_182)
+    Reset(@loc_82, 2)
+    if IOResult() = 0 goto L_3f12
+L_3efb:
+    P7_3def(G_0000, warg_8, warg_6)
+    warg_a^[0] := 0
+    goto L_3f3a
+L_3f12:
+    ReadRec(arg_a^seg, arg_a^)
+    Close(@loc_82)
+L_3f3a:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P7_3f41  (ret 0, ends ~3f4d)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx
+
+PROC P7_3f4d  (ret 0, ends ~3f5a)
+    RunError(211)
+    ; stack: (bp + 1), ds
+
+PROC P7_3f5f  (ret 6, ends ~3f79)
+    if [0] = 0 goto L_3f6d
+L_3f6d:
+    ; stack: (bp + 1)
+    return  ; ax=arg_6^ dx=arg_6^seg bx=bx
+
+PROC P7_3f79  (ret 4, ends ~3f93)
+    callf ?? [di + 8]
+    return  ; ax=1 dx=dx bx=bx
+
+PROC P7_3f93  (ret 6, ends ~3fa6)
+    ; stack: (bp + 1)
+    return  ; ax=ax dx=dx bx=bx
+
+PROC P7_3fa6  (ret 8, ends ~3fda)
+    if [(bp + 1)] jcxz 0 goto L_3fd3
+L_3fb4:
+L_3fb8:
+    callf ?? [bp + 0xa]
+    ;asm loop 0x3fb8
+L_3fd3:
+    return  ; ax=ax? dx=dx bx=bx

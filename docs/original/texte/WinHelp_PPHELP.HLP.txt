@@ -1,0 +1,262 @@
+Helv;$6ôp;
+Normal;
++ BROWSE0001:0001
+$ Index
+# 111U5C0
+\bmc bm0.bmp\
+ Hilfe-Index
+ Dies ist die Hilfe-DateiB_JMZ1 für das Programm PLUS-P. Wählen Sie eines der folgenden Themen aus:
+ Wozu dient dieses Programm?333W512
+ Den Boersen-Betrieb starten9BDVF4
+ Das Programm beenden_0SUX9
+ Literaturhinweise1OGK0DN
+ ABSATZ
+ AbsatzübersichtGHLC96
+ Kommunikationspolitik_0YW6A
+ Distributionspolitik32HICB9
+ Produktpolitik118YALY
+ Preispolitik118Y6G5
+ MarktforschungZD.HFS
+ PERSK Marktforschung
+ONAL
+ Personalbereich3158KC1
+ Personaleinsatz32T_575
+ Produktion118WCLQ
+ Rohstoffe1V6X_KN
+ Maschinen-BeschaffungZD.H_F
+ Maschinen-VerschrottungZD.H_Z
+ Betriebsstoffe5.0_VC
+ Produktionsmengen54EK_M9
+ HandelswareREF_HW
+ FehlermeldungenFehler
+=====
+# B_JMZ1
+Hilfe-Datei
+ Eine Hilfe-Datei ist eine Datei, die in einem speziellen Format Informationen enthält, die mit der Windows-Online-Hilfe angezeigt werden können.
+=====
++ BROWSE0001:0002
+$ Wozu das Programm dient
+# 333W512
+Wozu dient dieses Programm?
+ Im Programm Beispiel-Börse wird die Programmierung von DDE26MQPRC sowie die Verwendung von Windows-TimernVGJVLD demonstriert.
+ Das Programm simuliert stündlich eingehende Börsenkurse über einen Timer. Damit Sie nicht allzu lange warten müssen, wurde eine Stunde auf fünf Sekunden verkürzt.
+ Jeder eingelesene (simulierte) Wert wird per DDE26MQPRC in ein Arbeitsblatt aus Excel geschickt. Dort wird aus den einzelnen Werten ein Diagramm gezeichnet, das wiederum per DDE26MQPRC vom Programm Beispiel-Börse aus Excel gelesen und im Fenster von Beispiel-Börse angezeigt wird.
+ Siehe auch:
+   Den Boersen-Betrieb starten9BDVF4
+=====
++ BROWSE0001:0003
+$ Börsen-Betrieb starten
+# 9BDVF4
+ Den Börsen-Betrieb starten
+ Um mit dem simulierten Börsenbetrieb loszulegen, gehen Sie folgendermaßen vor:
+ 1.Starten Sie die Server-Anwendung, Excle.
+ 2.Öffnen Sie das vorbereitete Arbeitsblatt FILE0001.WK3. Diese Datei befindet sich zusammen mit dem Rest des Programms auf der Diskette zu diesem Buch.
+ 3.Wechseln Sie zurück zum Programm Beispiel-Börse und wählen Sie aus dem Pull-Down-Menü Datei die Option Start.
+ Nun sollte ein leeres Diagramm auf Ihrem Bildschirm erscheinen, das alle fünf Sekunden um einen Wert ergänzt wird. Das ganze sieht folgendermaßen aus:
+ \bml bm1.bmp\
+=====
++ BROWSE0001:0004
+$ Programm beenden
+# _0SUX9
+Das Programm beenden
+ Nachdem 16 Stunden Betrieb simuliert worden sind, wird der TimerVGJVLD abgeschaltet. Sie brauchen nun nur noch den Menüpunkt Ende aus dem Pull-Down-Menü Datei auszuwählen, um die Boersen-Simulation zu beenden.
+ Die DDE26MQPRC-Verbindung zu Excel wird automatisch abgeschaltet.
+ Vergessen Sie nicht, Excel zu beenden. 
+=====
+$ Alternative wechseln
+# 1N34EA7
+Alternative wechseln:
+=====
+$ Alternative kopieren
+# 129X0R_
+Alternative kopieren:
+=====
+$ Autospeichern
+# 2AUE_Z2
+Autospeichern:
+=====
+$ Absatzübersicht
+# GHLC96
+K Absatzübersicht;Alternative kopieren;Alternative wechseln;Anfangen
+Absatzpolitik Übersicht:
+=====
+$ Kommunikationspolitik
+# _0YW6A
+Kommunikationspolitik:
+=====
+$ Distributionspolitik
+# 32HICB9
+Distributionspolitik:
+=====
+$ Produktpolitik
+# 118YALY
+Produktpolitik:
+=====
+$ Preispolitik
+# 118Y6G5
+Preispolitik:
+=====
+$ Marktforschung
+# ZD.HFS
+Marktforschung:
+=====
+$ Bilanz
+# 18XKXYB
+K Autospeichern
+Bilanz:
+=====
+$ GuV
+# 18XL30L
+Gewinn- und Verlustrechnung (GuV):
+=====
+$ Selbstkosten
+# REF_SK
+Selbstkosten:
+=====
+$ Zahlungsverhalten
+# ZDJ2EV
+Zahlungsverhalten:
+=====
+$ Kreditaufnahme
+# _0YYY8
+Kreditaufnahme:
+=====
+$ Finanzanlagen
+# 18XKX3B
+Finanzanlagen:
+=====
+$ Personalbereich
+# 3158KC1
+Personal
+ Der Bereich Personal wird hier analog zum Buch Personalmanagement in die 8 PMG-Felder eingeteilt.
+ Personalbeschaffung
+ Personaleinsatz32T_575
+ Personal..
+ Personal...
+=====
+$ Personaleinsatz
+# 32T_575
+Personaleinsatz:
+ Im Bereich Personaleinsatz wird das vorhandene und neu eingestellte Personal der verschiedenen Qualifikationsstufen an die Maschinenarbeitsplätze in der Produktion bzw. die Abteilungen in der Verwaltung verteilt.
+=====
+$ Personaleinsatz Verwaltung
+# 14X1GLN
+Personaleinsatz Verwaltung:
+=====
+$ Personalbeschaffung
+# REF_PB
+Personalbeschaffung:
+=====
+$ Personalbeschaffung Anforderung
+# 32TAWZ5
+Personalbeschaffung - Anforderung:
+=====
+$ Personalbeschaffung Auswahl
+# 1GT1TK
+Personalbeschaffung - Auswahl:
+=====
+$ Kurzarbeit
+# 52PWZ3_
+Kurzarbeit:
+=====
+$ Produktion
+# 118WCLQ
+Produktion:
+=====
+$ Rohstoffe
+# 1V6X_KN
+Rohstoffe:
+=====
+$ ma_b
+# ZD.H_F
+Maschinen-Beschaffung:
+=====
+$ Maschinen-Verschrottung
+# ZD.H_Z
+Maschinen-Verschrottung:
+=====
+$ pr_me
+# 54EK_M9
+Produktionsmengen:
+=====
+$ Hndelsware
+# REF_HW
+Handelsware:
+=====
+$ Betriebsstoffe
+# 5.0_VC
+Betriebsstoffe:
+=====
+$ Modellrechnung
+# 115V5OR
+Modellrechnung:
+=====
+$ Modellrechnung Vorgaben
+# L3.54V
+Modellrechnung Vorgaben:
+=====
+$ Mail senden
+# 2MA00D5
+Mail senden:
+=====
+$ Mail empfangen
+# 2MA00CR
+Mail empfangen:
+=====
+$ Personaleinsatz
+# 1CB2D.
+Bedarf im Verwaltungsbereich:
+ Der Bedarf an Verwaltungspersonal ergibt sichaus dem zusammenwirken der Aktivitäten in den Absatzbereichen und aus dem Gesamtpersonalbestand.
+ Aus den absoluten Aufwänden für 
+ Kommunikationspolitik
+ Distributionspolitik und
+ Produktpolitik
+ werden die Bedarfszahlen nach folgendem Modus bestimmt.
+ Pro 20000 DM Aufwand ein Mitarbeiter.
+ Die Verteilung der Mitarbeiter auf die Qualifikationsstufen sollte in alllen Bereichen folgenden Verhältnissen genügen:
+ b0:b1:b2:b3:b4 = 1:1:3:2:1
+ Der Mitarbeiterbedarf für die Verwaltungsabteilung ergibt sich aus der gesamten Mitarbeiterzahl des Unternehmens durch 20 +1.
+=====
+$ Literaturhinweise
+# 1OGK0DN
+Literaturhinweise:
+ Scholz, Christian, Personalmanagement 5. Auflage, Vahlen/München 
+ Scholz, Christian/Hofbauer, Wolfgang, Organisationskultur: Die vier Erfolgsprinzipien, Gabler /Wiesbaden 1990
+ .........
+ .........
+ \bmc bm2.wmf\
+ Prof. Dr. Chr. Scholz
+ Inhaber des Lehrstuhls für Organistion, Personal- und Informationsmanagement an der Universität des Saarlandes
+=====
+$ DDE (Definition)
+# 26MQPRC
+DDE
+ Akürzung für engl. Dynamic Data Exchange = Dynamischer Datenaustausch.
+ DDE ist eine Methode, mit der zwei gleichzeitig im Speicher befindliche Programme Daten miteinander austauschen können, ohne Dateien zu verwenden.
+=====
+$ Timer (Definition)
+# VGJVLD
+Timer
+ Ein Timer ist eine Art Wecker. Sie können eine bestimmte Zeit einstellen. Wenn diese Zeit verstrichen ist, löst der Timer ein Ereignis aus, indem er einem vorher definierten Fenster eine Botschaft sendet oder eine festgelegte Callback-FunktionB2ZDZ_ aufruft.
+=====
+$ Callback-Funktion (Definition)
+# B2ZDZ_
+K Beenden;Beginnen;Betriebsstoffe
+Callback-Funktion
+ Eine Callback-Funktion (dt. Rückruf-Funktion) ist eine Funktion, die von der Anwendung exportiert wird und vom Windows-Kern bzw. aus DLLs heraus aufgerufen werden kann. Der Name ist so zu verstehen, daß Windows Ihre Anwendung "zurückruft".
+=====
+$ Fehlermeldungen
+# Fehler
+Fehlermeldungen
+ Hier finden Sie eine übersicht alle Fehlermeldungen, die während des Programmlaufs auftreten können.
+ DDE-Server nicht gefunden6XI.H0
+=====
+$ Fehlermeldung: DDE-Server nicht gefunden
+# 6XI.H0
+K Bilanz;Bücher;Callback-Funktion;DDE;DDE;DDE;Distributionspolitik;Fehlermeldungen;Fehlermeldungen;Finanzanlagen;GuV;Handelsware;Kommunikationspolitik;Kreditaufnahme;Kurzarbeit;Literaturhinweise;ma_v;Mail;Mail
+Fehlermeldung: DDE-Server nicht gefunden
+ Damit das Programm Beispiel-Börse die Verbindung zu 1-2-3 aufnehmen kann, muß 1-2-3 für Windows zuvor gestartet werden. Holen Sie diesen Schritt nach und versuchen Sie es dann noch einmal.
+ Siehe auch:
+   Programm starten9BDVF4
+   Hilfe-Index111U5C0
+=====

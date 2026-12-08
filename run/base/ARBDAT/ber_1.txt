@@ -1,0 +1,904 @@
+
+   ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+   º Ergebnisbericht Spielperiode  1 º
+   ÇÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¶
+   º         èUnternehmen  1è          º
+   ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+
+
+
+ PERSONALBEREICH 
+ 
+  
+ 1. Entscheidungsdaten des Unternehmens 
+ 
+ èLohn-/Gehaltskosten pro Qualifikationsstufe (inkl. Kurzarb./šStd.)è: 
+ 
+  Q. ³ Anz. ³ Lohn-/Gehaltskosten ³ L.grad ³ Vergleich zum Arbeitsmarkt 
+ ÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  a0 ³   17 ³    124800.00 [DM]   ³  96.29 ³ gleiches/besseres Lohnniv.
+  a1 ³   16 ³    198984.00 [DM]   ³ 102.06 ³ gleiches/besseres Lohnniv.
+  a2 ³   17 ³    230928.00 [DM]   ³  96.41 ³ gleiches/besseres Lohnniv.
+  a3 ³   15 ³    255240.00 [DM]   ³  95.87 ³ gleiches/besseres Lohnniv.
+  a4 ³   12 ³    263851.20 [DM]   ³  92.75 ³ gleiches/besseres Lohnniv.
+  b0 ³    3 ³     14400.00 [DM]   ³ 100.00 ³        geringeres Lohnniv.
+  b1 ³    3 ³     20200.00 [DM]   ³ 103.33 ³        geringeres Lohnniv.
+  b2 ³    8 ³     68100.00 [DM]   ³ 100.37 ³        geringeres Lohnniv.
+  b3 ³    5 ³     67700.00 [DM]   ³  98.40 ³        geringeres Lohnniv.
+  b4 ³    3 ³     50600.00 [DM]   ³ 116.33 ³        geringeres Lohnniv.
+  b5 ³    1 ³     30000.00 [DM]   ³ 118.00 ³ gleiches/besseres Lohnniv.
+  
+"Gleiches/besseres Lohnniveau" im Vergleich zum Arbeitsmarkt bewirkt,
+daá sich die Arbeitssuchenden dieser Qualifikationsstufe eher bei diesem
+als bei einem Unternehmen mit "geringerem Lohnniveau" bewerben.
+  
+    èLohnkosten insgesamtè            :       1324803.20
+            davon šberstundenkosten :             0.00
+ 
+ 
+ Leistungsgrad von Absatz und Verwaltung (der letzten Per.):
+ 
+       Soll - Bestand       Ist - Bestand
+       b0 b1 b2 b3 b4 b5    b0 b1 b2 b3 b4 b5
+Mark.   1  1  3  2  1        1  1  3  1  1
+ 
+FuE     1  1  3  2  1        0  0  3  0  0
+ 
+Vertr.  1  1  2  1  1        0  1  1  2  1
+ 
+Verw.   1  1  2  2  1        2  1  1  2  1  1
+ 
+ 1.  Marketing                              -->  LG:    90.00
+ 2.  FuE                                    -->  LG:    20.00
+ 3.  Vertrieb                               -->  LG:    90.00
+ 4.  Verwaltung                             -->  LG:   110.00
+ 5.  Mittlerer Leistungsgrad aller Verw.mit.-->  LG:   103.13
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ Leistungsgrad Abs./Verw. insgesamt         -->  LG:    82.63
+ 
+ Zum Vergleich: 
+  
+ Tats. Mitarbeiteranzahl in der Verwaltung :       23
+                 --> 100% Verwaltungsmitarbeiter:     19.60
+  
+ Tats. Mitarbeiteranzahl in der Produktion :       77
+                 --> 100% Produktionsmitarbeiter:     74.60
+ 
+Die Anzahl und die verschiedenen Leistungsgrade der Mitarbeiter
+werden in eine hypothetische Anzahl von Mitarbeitern mit
+Leistungsgrad 100 % umgerechnet.
+ 
+ 
+ Es wurden frhpensioniert:             
+ 
+  Q. ³ PNR. ³ Name                 
+ ÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ 
+ èQualifizierung,Inhouse Training, Pensionierungè ... 
+ 
+ Qualifizierungskosten  :         0.00
+ Inhouse Training       :         0.00
+ Kndigungskosten       :         0.00
+ Pensionierungskosten   :         0.00
+ 
+ Qualifizierung         bestanden     :            0
+                  nicht bestanden     :            0
+ Inhouse Training                     :            0
+ Es haben zu dieser Periode gekndigt :            0
+ Es wurden pensioniert                :            0
+ Es wurden frhpensioniert            :            0
+ In der letzten Periode waren krank   :            3
+ Kurzarbeit war angemeldet fr        :            0
+ 
+ èFluktuationè: 
+ 
+ 
+  Q. ³ PNR. ³ Name                ³ kndigt fr Periode 
+ ÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  a0 ³    6 ³ Konrat J.           ³         3
+  a1 ³   24 ³ Yeboa E.            ³         3
+  a1 ³   29 ³ Marx G.             ³         3
+ 
+  "kndigt fr Periode 5" bedeutet, daá der Mitarbeiter zwar noch in
+  Periode 4, jedoch nicht mehr in Periode 5 zur Verfgung steht.
+  Zum Beginn der 5. Periode verl„át der Mitarbeiter das Unternehmen!
+ 
+ 
+ èKrankheitè in der n„chsten Periode: (d.h.: in der aktuellen Periode 2)
+ 
+  Q. ³ PNR. ³ Name                 
+ ÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  a0 ³   11 ³ Mollotov N.     
+  a2 ³   44 ³ Studt Y.        
+  a2 ³   43 ³ Rousseau H.     
+  
+ èBeschaffungè: 
+  
+ Beschaffungskosten  :         0.00
+ 
+ Es wurden fr diese Periode keine Mitarbeiter angefordert !!!
+ 
+  
+  
+ èGesamte Personalkosten des Unternehmensè:        1324803.20
+ 
+ 
+ 2. Umweltdaten 
+ 
+                     èWeiterbildungskostenè 
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ von a0 nach a1: [DM]      4600.00   ³   Ausfallzeit [Per.:]    1
+ von a1 nach a2: [DM]      5600.00   ³   Ausfallzeit [Per.:]    1
+ von a2 nach a3: [DM]      6230.00   ³   Ausfallzeit [Per.:]    1
+ von a3 nach a4: [DM]     13540.00   ³   Ausfallzeit [Per.:]    1
+ von b0 nach b1: [DM]      4012.00   ³   Ausfallzeit [Per.:]    1
+ von b1 nach b2: [DM]      4800.00   ³   Ausfallzeit [Per.:]    1
+ von b2 nach b3: [DM]      8000.00   ³   Ausfallzeit [Per.:]    1
+ von b3 nach b4: [DM]     10500.00   ³   Ausfallzeit [Per.:]    1
+ von b4 nach b5: [DM]     17000.00   ³   Ausfallzeit [Per.:]    1
+    
+    
+ Q. ³ Inhouse Tr. K. º Personalberatungsk. ³ Anzeigenwerbgsk. ³ BFA-Kosten 
+ÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ×ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄ
+ a0 ³        350.00  º         12000.00    ³         4500.00  ³    1000.00
+ a1 ³        350.00  º         14000.00    ³         5000.00  ³    1250.00
+ a2 ³        400.00  º         15500.00    ³         5500.00  ³    1600.00
+ a3 ³        400.00  º         18000.00    ³         6000.00  ³    1900.00
+ a4 ³        500.00  º         25000.00    ³         7000.00  ³    2000.00
+ b0 ³        350.00  º         12000.00    ³         4500.00  ³    1100.00
+ b1 ³        350.00  º         13000.00    ³         4700.00  ³    1200.00
+ b2 ³        400.00  º         13750.00    ³         5000.00  ³    1300.00
+ b3 ³        400.00  º         15000.00    ³         6000.00  ³    2000.00
+ b4 ³        500.00  º         16000.00    ³         7000.00  ³    2000.00
+ b5 ³        500.00  º         30000.00    ³        10000.00  ³    2000.00
+    
+    
+ Q. ³ èTarifarbeitsstundenè ³    èTarifl”hneè   ³   èKndigungsfristè   
+ÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ a0 ³          480        ³        15.25    ³         1
+ a1 ³          480        ³        18.20    ³         1
+ a2 ³          480        ³        19.00    ³         1
+ a3 ³          480        ³        23.00    ³         1
+ a4 ³          480        ³        28.00    ³         1
+    
+ Q. ³  èMindestgehaltè   ³  èKndigungsfristè   
+ÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ   
+ b0 ³       4800.00    ³       1
+ b1 ³       6600.00    ³       1
+ b2 ³       8400.00    ³       1
+ b3 ³      13500.00    ³       1
+ b4 ³      16800.00    ³       1
+ b5 ³      25500.00    ³       2
+ 
+  Eine Kndigungsfrist von 1 Periode bedeutet, daá der Mitarbeiter
+  in der Periode, in welcher er kndigt bzw. gekndigt oder frh-
+  pensioniert wird, noch (produktiv) zur Verfgung steht, in der
+  darauffolgenden Periode jedoch nicht mehr.
+    
+    
+ Pensionierungsalter    : 65
+ Frhpensionierungsalter: 58
+ 
+ Entwicklung des Arbeitskr„ftepotentials (Produktion)    : schlecht
+ Entwicklung des Arbeitskr„ftepotentials (Vertrieb)      : schlecht
+ 
+ 
+ 
+ 
+ èVergleichs-Informationen der Vorperiodeè: 
+ 
+ Mitarbeiteranzahl Unternehmen  1:    100
+ Mitarbeiteranzahl Unternehmen  2:    100
+ 
+ Arbeitslosenquoteè               : 37.69 %
+  
+ 
+ 
+ PRODUKTIONSBEREICH 
+ 
+ è1. Produktionsdatenè 
+ 
+            ³ Anfangsbestand ³  Zug„nge an  ³   geplante   ³ realisierte  
+            ³     [STK]      ³ Handelsware  ³  Produktion  ³  Produktion  
+ ÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+  Produkt A ³       40015    ³         0    ³     45000    ³     45000
+  Produkt B ³       12364    ³         0    ³     18000    ³     10370
+  Produkt C ³        3337    ³         0    ³      5000    ³         0
+ 
+ 
+ Produktionsreihenfolge:  Prod.  A   B   C
+ 
+ 
+ è2. Maschinenbestandè (zu Beginn der aktuellen Periode)
+ 
+        ³Ma.Nr.³ Kaufpreis ³Restbuchwert³Restlaufzeit³Kapazit„t³ Gesamtkap.
+        ³      ³  [Mio DM] ³  [Mio DM]  ³ [PERIODEN] ³  [KE]   ³    [KE]   
+ ÄÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ
+  Typ 1 ³   1  ³    0.75   ³    0.150   ³   0  ( 5)  ³   6000  ³   19000
+        ³   2  ³    0.75   ³    0.300   ³   1  ( 5)  ³   6500  ³
+        ³   3  ³    0.90   ³    0.450   ³   2  ( 6)  ³   6500  ³
+ ÄÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ
+  Typ 2 ³   1  ³    0.40   ³    0.080   ³   0  ( 5)  ³   3500  ³   11300
+        ³   2  ³    0.40   ³    0.160   ³   1  ( 5)  ³   3700  ³
+        ³   3  ³    0.50   ³    0.300   ³   2  ( 5)  ³   4100  ³
+ ÄÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ
+  Typ 3 ³   1  ³    0.50   ³    0.200   ³   1  ( 5)  ³   4500  ³   14500
+        ³   2  ³    0.60   ³    0.300   ³   2  ( 6)  ³   5000  ³
+        ³   3  ³    0.60   ³    0.400   ³   3  ( 6)  ³   5000  ³
+ ÄÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄ
+  Typ 4 ³   1  ³    0.45   ³    0.180   ³   1  ( 5)  ³   4400  ³    8800
+        ³   2  ³    0.40   ³    0.240   ³   2  ( 5)  ³   4400  ³
+ 
+ 
+ Instandhaltungssatz   :  100 % 
+ 
+ Auslastungsgrad       :  Ma.-Typ  1:  87.43 %       2:  79.65 % 
+                                   3:  52.49 %       4:  23.57 % 
+ 
+ 
+ è3. Rohstoffeè 
+ 
+ è3.1. Rohstoffmarktè 
+ 
+         ³ Marktvol.³Min.preise³  Preis-  ³í - Preise³ Bestell- ³ Liefer-  
+         ³[Mio. STK]³ [DM/STK] ³ angebote ³ [DM/STK] ³  menge   ³  menge   
+ ÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄ
+  RO:    ³          ³          ³          ³          ³          ³          
+   Typ 1 ³   0.040  ³   7.00   ³  10.50   ³  10.50   ³   16000  ³   16000
+   Typ 2 ³   0.032  ³   6.00   ³   9.00   ³   9.00   ³   12000  ³   12000
+   Typ 3 ³   0.028  ³   8.00   ³  12.00   ³  12.00   ³   11000  ³   11000
+   Typ 4 ³   0.020  ³  11.00   ³  16.50   ³  16.50   ³    8000  ³    8000
+ 
+ 
+ è3.2. Rohstoffdatenè
+ 
+          ³Anfangsbest.³ Zug„nge in ³Ro-Verbrauch³ Endbestand ³Einsatzm”gl.
+          ³   [STK]    ³ dieser Per.³   [STK]    ³   [STK]    ³n„chste Per.
+ ÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄ
+  RO:     ³            ³            ³            ³            ³            
+   Typ 1  ³    21700   ³    16000   ³    14537   ³    23163   ³    39163
+   Typ 2  ³    14500   ³    12000   ³     9000   ³    17500   ³    29500
+   Typ 3  ³    12800   ³    11000   ³     7611   ³    16189   ³    27189
+   Typ 4  ³    11100   ³     8000   ³     3111   ³    15989   ³    23989
+ 
+ 
+ è4. Betriebsstoffeè
+ 
+          ³Anfangsbest.³ Zug„nge in ³Bs-Verbrauch³ Endbestand 
+          ³   [STK]    ³ dieser Per.³   [STK]    ³   [STK]    
+ ÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄ
+  BS:     ³            ³            ³            ³            
+   Typ 1  ³     780    ³     500    ³     420    ³     860
+   Typ 2  ³     360    ³     300    ³     340    ³     320
+   Typ 3  ³     600    ³     500    ³     400    ³     700
+ 
+ 
+  
+  
+  
+ ABSATZBEREICH  
+  
+  
+  
+                           ³   Produkt A   ³   Produkt B   ³   Produkt C
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ Konjunkturindex           ³         100   ³         110   ³         130
+ Externe Effekte           ³          30   ³          20   ³          10
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ Produktpreis              ³      60.00 DM ³      90.00 DM ³     130.00 DM
+                           ³               ³               ³
+ Geplante Absatzmenge      ³    40000 Stck.³    15000 Stck.³     4000 Stck.
+ Verfgbare Menge          ³    85015 Stck.³    22734 Stck.³     3337 Stck.
+ Realisierte Absatzmenge   ³    22115 Stck.³    10508 Stck.³     3183 Stck.
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÁÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ Kennzahlen zur Wirksamkeit der Unternehmenspolitik :
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÂÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+ Werbeausgaben             ³   70000.00 DM ³   40000.00 DM ³   25000.00 DM
+ Werbungswirkungsgrad      ³       3.50    ³       3.95    ³       2.61
+                           ³               ³               ³
+ Vertriebsausgaben         ³   40000.00 DM ³   30000.00 DM ³   20000.00 DM
+ Vertriebswirkungsgrad     ³       2.35    ³       2.60    ³       2.04
+                           ³               ³               ³
+ Absatzkosten (Werb.,Vertr)³       4.97    ³       6.66    ³      14.14
+    pro verkauftes Stck   ³    DM/Stck    ³    DM/Stck    ³    DM/Stck
+                           ³               ³               ³
+                           ³               ³               ³
+ Forschungs- und           ³               ³               ³
+ Entwicklungsausgaben      ³   70000.00 DM ³   40000.00 DM ³   25000.00 DM
+ Forschungs- und           ³               ³               ³
+ Entwicklungswirkungsgrad  ³       2.88    ³       3.85    ³       2.87
+
+
+ Der Wirkungsgrad gibt das Verh„ltnis zwischen dem durch die jeweilige
+ unternehmenspolitische Maánahme zus„tzlich erzielten Umsatz und
+ dem entsprechenden Gesamtaufwand an.                                 
+  
+ Der Image - Index des Unternehmens betr„gt  17
+  
+
+  
+
+
+   ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»
+   º Jahresabschluá Spielperiode 01 º
+   ÇÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ¶
+   º         Unternehmen 01         º
+   ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼
+
+
+
+
+
+ER™FFNUNGSBILANZ zum Anfang der 02 . Periode (in DM)
+
+
+
+Aktiva                                                     1.1.02     1.1.01
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               Maschinenbestand Typ 1       900000.00             1350000.00
+               Maschinenbestand Typ 2       540000.00              800000.00
+               Maschinenbestand Typ 3       900000.00             1200000.00
+               Maschinenbestand Typ 4       420000.00              590000.00
+Sachanlagen                                           2760000.00  3940000.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               langfristige FA                   0.00                   0.00
+               mittelfristige FA                 0.00                   0.00
+Finanzanlagen                                               0.00        0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+        ANLAGEVERM™GEN                                2760000.00  3940000.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               Rohstoffe Typ 1              243211.50              227850.00
+               Rohstoffe Typ 2              157500.00              130500.00
+               Rohstoffe Typ 3              194268.00              153600.00
+               Rohstoffe Typ 4              263818.50              183150.00
+
+               Betriebsstoffe Typ 1          10186.97                9282.00
+               Betriebsstoffe Typ 2           4800.00                5400.00
+               Betriebsstoffe Typ 3          13037.56               11226.60
+
+               Fertigerzeugnisse Typ A     2564009.07             1646681.13
+               Fertigerzeugnisse Typ B      915936.38              765035.71
+               Fertigerzeugnisse Typ C       13742.43              297782.46
+
+               Handelsware Typ 1                 0.00                   0.00
+               Handelsware Typ 2                 0.00                   0.00
+               Handelsware Typ 3                 0.00                   0.00
+Vorratsverm”gen                                       4380510.42  3430507.89
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+Forderungen    Ford. aus Lief. u. Leist.              2138382.36  2155353.08
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               Guthaben (ges. Kndigung)         0.00                   0.00
+               Wertpapiere (einperiodig)         0.00                   0.00
+               Kassenbestand                     0.00                   0.00
+Flssige Mittel                                             0.00        0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+        UMLAUFVERM™GEN                                6518892.78  5585860.97
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+                                                      9278892.78  9525860.97
+ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ
+
+
+
+
+
+Passiva                                                    1.1.02     1.1.01
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               Gezeichnetes Kapital        7511200.00             7511200.00
+               Gewinnrcklagen               90382.33                   0.00
+               Gewinn                            0.00               90382.33
+               Verlustvortrag                37893.88                   0.00
+Eigenkapital                                          7563688.45  7511200.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+               langfristige Kredite              0.00                   0.00
+               mittelfristige Kredite            0.00                   0.00
+               šberbrckungskred.(einper.) 1021126.73             1262296.99
+
+               Verbindl.aus Lief.u.Leist.   694077.60              661981.65
+Verbindlichkeiten                                     1715204.33  1924278.64
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+                                                      9278892.78  9525860.97
+ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ
+
+
+
+
+
+GEWINN- UND VERLUSTRECHNUNG
+DER 1. SPIELPERIODE (in DM)
+
+ - Gesamtkostenverfahren -
+
+
+
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+1. Umsatzerl”se           Erl”s aus Produkt A        1326900.00
+                          Erl”s aus Produkt B         945720.00
+                          Erl”s aus Produkt C         413790.00
+               Summe                                              2686410.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+2. Lagerbestands„nderung  Fertigerzeugnis A           917327.95
+   an Fertigerzeugnissen  Fertigerzeugnis B           150900.68
+                          Fertigerzeugnis C          -284040.03
+               Summe                                               784188.60
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+3. sonst. betr. Ertr„ge   Skontoertrag                                  0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+4. Materialaufwand        Rohstoff 1                  152638.50
+                          Rohstoff 2                   81000.00
+                          Rohstoff 3                   91332.00
+                          Rohstoff 4                   51331.50
+
+                          Betriebsstoff 1               4975.03
+                          Betriebsstoff 2               5100.00
+                          Betriebsstoff 3               7450.04
+
+                          Handelsware 1                    0.00
+                          Handelsware 2                    0.00
+                          Handelsware 3                    0.00
+               Summe                                               393827.07
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+5. Personalaufwand        Beschaffungskosten               0.00
+                          Entwicklungskosten               0.00
+                          Freisetzungskosten               0.00
+                          Verwaltungskosten           251000.00
+
+                          Fert.kosten                1073803.20
+               Summe                                              1324803.20
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+6. Abschreibungen         auf Maschinen                           1180000.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+7. sonst. betr. Aufwand   Verschrottungskosten             0.00
+                          Lagerkosten                 134436.60
+                          Instandhaltungskosten        23100.00
+                          Marktforschungskosten            0.00
+
+                          Aufw. f. Komm.pol. Erz. A    70000.00
+                          Aufw. f. Prod.pol. Erz. A    70000.00
+                          Aufw. f. Distr.pol. Erz.A    40000.00
+
+                          Aufw. f. Komm.pol. Erz. B    40000.00
+                          Aufw. f. Prod.pol. Erz. B    40000.00
+                          Aufw. f. Distr.pol. Erz.B    30000.00
+
+                          Aufw. f. Komm.pol. Erz. C    25000.00
+                          Aufw. f. Prod.pol. Erz. C    25000.00
+                          Aufw. f. Distr.pol. Erz.C    20000.00
+
+                          Skontoaufwand                    0.00
+               Summe                                               517536.60
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+8. Zinsertr„ge                                                          0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+9. Zinsaufwendungen                                                 78893.56
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+10. Ergebnis der gew”hnlichen Gesch„ftst„tigkeit                   -24461.83
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+11. Auáerord. Aufwand     Forderungsausfall                         13432.05
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+    Jahresberschuá                                                -37893.88
+ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ
+    Verlustvortrag                                                      0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+    zu versteuerndes Einkommen                                     -37893.88
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+    Steuern                                                             0.00
+ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+    Bilanzgewinn                                                   -37893.88
+ÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ
+
+
+
+
+
+            ***  S e l b s t k o s t e n  in der letzten Periode ***
+
+                       Produkt A          Produkt B          Produkt C
+
+  Mat.EK          :       6.15               9.60               0.00         
+  Mat GK     0.36 :       2.20               3.43               0.00         
+                       -------    8.35    -------   13.03    -------    0.00
+
+  Fert.EK         :      14.89              35.96               0.00         
+  Fert GK  1.15   :      17.18              41.48               0.00         
+                       -------   32.07    -------   77.44    -------    0.00
+                               -------            -------            -------
+  Herstellkosten  :              40.42              90.47               0.00
+
+  Vertrieb              12.12              15.93              33.64
+  Verwaltung  0.02:             1.01             2.25             0.00
+                               -------            -------            -------
+  Selbstkosten   :              53.54             108.64              33.64
+                               =======            =======            =======
+
+
+                      Produkt A      Produkt B       Produkt C
+                    -------------------------------------------
+  Produktion  (Stck)       45000       10370           0
+
+
+
+
+                      ***  L a g e r r a u m   ***
+
+                  mı/ME       ME       Lagerbedarf        Summe
+  ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ
+
+   Produkt A      : 0.06 *      62900         3774
+   Produkt B      : 0.08 *      12226          978
+   Produkt C      : 0.20 *        154           31            4783
+   Betriebstoffe  : 0.20 *       1880          376
+
+   Rohstoff 1     : 0.20 *      23163
+   Rohstoff 2     : 0.20 *      17500
+   Rohstoff 3     : 0.20 *      16189
+   Rohstoff 4     : 0.40 *      15989           11370
+
+            Lagerbedarf :                    22925
+            Lagergr”áe  :                     5000
+
+    Da die Gr”áe der eigenen Lager fr die Best„nde nicht ausreichte,
+    muáten        17925 mıLagerraum angemietet werden.
+
+    Mietlagerkosten : 7.50 pro qm
+
+    ---¯ Lagerkosten    134436.60
+
+
+                          ***  Rohstofflager  ***
+
+
+  Rohstoff 1
+  alter Bestand      21700 Stck                           227850.00
+  Liefermenge   +    16000 Stck                      +    168000.00
+  Verbrauch     -    14537 Stck                      -    152638.50
+  ----------------------------            --------------------------
+  Bestand       =    23163 Stck                           243211.50
+
+  Das alte Preisangebot =  10.50 DM/Stck
+  ist der fr die Zug„nge bezahlte Preis.
+
+
+  Bestellung         =    16000 Stck
+  neues Preisangebot =  10.50 DM/Stck
+
+
+  Rohstoff 2
+  alter Bestand      14500 Stck                           130500.00
+  Liefermenge   +    12000 Stck                      +    108000.00
+  Verbrauch     -     9000 Stck                      -     81000.00
+  ----------------------------            --------------------------
+  Bestand       =    17500 Stck                           157500.00
+
+  Das alte Preisangebot =   9.00 DM/Stck
+  ist der fr die Zug„nge bezahlte Preis.
+
+
+  Bestellung         =    12000 Stck
+  neues Preisangebot =   9.00 DM/Stck
+
+
+  Rohstoff 3
+  alter Bestand      12800 Stck                           153600.00
+  Liefermenge   +    11000 Stck                      +    132000.00
+  Verbrauch     -     7611 Stck                      -     91332.00
+  ----------------------------            --------------------------
+  Bestand       =    16189 Stck                           194268.00
+
+  Das alte Preisangebot =  12.00 DM/Stck
+  ist der fr die Zug„nge bezahlte Preis.
+
+
+  Bestellung         =    11000 Stck
+  neues Preisangebot =  12.00 DM/Stck
+
+
+  Rohstoff 4
+  alter Bestand      11100 Stck                           183150.00
+  Liefermenge   +     8000 Stck                      +    132000.00
+  Verbrauch     -     3111 Stck                      -     51331.50
+  ----------------------------            --------------------------
+  Bestand       =    15989 Stck                           263818.50
+
+  Das alte Preisangebot =  16.50 DM/Stck
+  ist der fr die Zug„nge bezahlte Preis.
+
+
+  Bestellung         =     8000 Stck
+  neues Preisangebot =  16.50 DM/Stck
+
+
+  Wertm„áiger Zugang an Rohstoffen =    540000.00
+
+
+                        ***  Betriebsstofflager  ***
+
+
+Betriebsstoff 1
+
+  alter Bestand         780                                  9282.00
+  Bestellmenge   +      500                           +      6000.00
+  Verbrauch      -      420                           -      4975.03
+  --------------------------         ----------------------------
+  Bestand        =      860                           =     10186.97
+
+  Preis  = 12.00 DM/Stck
+  Preismittel = 11.85
+
+Betriebsstoff 2
+
+  alter Bestand         360                                  5400.00
+  Bestellmenge   +      300                           +      4500.00
+  Verbrauch      -      340                           -      5100.00
+  --------------------------         ----------------------------
+  Bestand        =      320                           =      4800.00
+
+  Preis  = 15.00 DM/Stck
+  Preismittel = 15.00
+
+Betriebsstoff 3
+
+  alter Bestand         600                                 11226.60
+  Bestellmenge   +      500                           +      9450.00
+  Verbrauch      -      400                           -      7450.04
+  --------------------------         ----------------------------
+  Bestand        =      700                           =     13037.56
+
+  Preis  = 18.90 DM/Stck
+  Preismittel = 18.63
+
+
+  Wertm„áiger Zugang an Betriebsstoffen =     19641.00
+
+
+                        ***  Fertigprodukt - Lager  ***
+
+  Produkt A
+
+  alter Bestand               40015 Stck         =    1646681.13
+  Produktion             +    45000 Stck         =    1818807.45
+  Hw.-Bestellmenge       +        0 Stck                    0.00
+  Abg„nge                -    22115 Stck         =     901479.50
+  --------------------------------------------------------------
+  Bestand            =    62900 Stck             =    2564009.07
+
+  geplante Produktion  = 45000 Stck
+  Durchschnittspreis        =      40.76 DM/Stck
+
+  Herstellkosten            =      40.42 DM/Stck
+  Preis fr die Handelsware =      80.00 DM/Stck
+  realisierter Preis        =      60.00 DM/Stck
+  Gewnschte Absatzmenge =    40000
+  Umsatz                 =    22115
+  ---¯ Menge * Verkaufspreis  = 1326900.00
+
+  Produkt B
+
+  alter Bestand               12364 Stck         =     765035.71
+  Produktion             +    10370 Stck         =     938129.49
+  Hw.-Bestellmenge       +        0 Stck                    0.00
+  Abg„nge                -    10508 Stck         =     787228.82
+  --------------------------------------------------------------
+  Bestand            =    12226 Stck             =     915936.38
+
+  geplante Produktion  = 18000 Stck
+  Durchschnittspreis        =      74.92 DM/Stck
+
+  Herstellkosten            =      90.47 DM/Stck
+  Preis fr die Handelsware =      90.00 DM/Stck
+  realisierter Preis        =      90.00 DM/Stck
+  Gewnschte Absatzmenge =    15000
+  Umsatz                 =    10508
+  ---¯ Menge * Verkaufspreis  =  945720.00
+
+  Produkt C
+
+  alter Bestand                3337 Stck         =     297782.46
+  Produktion             +        0 Stck         =          0.00
+  Hw.-Bestellmenge       +        0 Stck                    0.00
+  Abg„nge                -     3183 Stck         =     284040.03
+  --------------------------------------------------------------
+  Bestand            =      154 Stck             =      13742.43
+
+  geplante Produktion  = 5000 Stck
+  Durchschnittspreis        =      89.24 DM/Stck
+
+  Herstellkosten            =       0.00 DM/Stck
+  Preis fr die Handelsware =     130.00 DM/Stck
+  realisierter Preis        =     130.00 DM/Stck
+  Gewnschte Absatzmenge =     4000
+  Umsatz                 =     3183
+  ---¯ Menge * Verkaufspreis  =  413790.00
+
+
+
+
+
+
+                                   ***   K a s s e n b e r i c h t  ***
+
+                   alter Kassenbestand   :         0.00
+                 + Sonderzahlung         :         0.00
+                 + aufgen. mittelfr.Kred.:         0.00
+                 + aufgen. langfr. Kred. :         0.00
+                 - Tilgung mittelfr. "   :         0.00
+                 - Tilgung langfr.   "   :         0.00
+                 - Zinszahlung           :     78893.56
+                 - alt šberbr.           :   1262296.99
+                 - langfr. Anlagen       :         0.00
+                 - mfr.    Anlagen       :         0.00
+                 - Anlagen ges.K.        :         0.00
+                 - Wepa - Zukauf         :         0.00
+                 + Zinsertrag            :         0.00
+                 + Wertpapiere verkauft  :         0.00
+                 + Anlagerck ges.K.     :         0.00
+                 +     "      mittelfr.  :         0.00
+                 +     "      langfr.    :         0.00
+                 - alte Verb. aus L.u.L. :    661981.65
+
+                 - Hw    :         0.00
+                 - Rohst.:    540000.00
+                 - Betr. :     19641.00
+                 - Masch.:         0.00
+                 - MLager:    134436.60
+                            ------------
+                              694077.60
+                 --¯Verb.     694077.60
+
+                 bez.              0.00
+                 -Skonto :         0.00
+                            ------------
+                 -                                 0.00
+                 + alte Forderungen      :   2155353.08
+
+                 + Umsatz    :   2686410.00
+                 + Verschrott:         0.00
+                               -------------
+                 Umsatzerl”se:   2686410.00
+                -Ford.ausfall:     13432.05
+                               ------------
+                  FORDERUNGSAUSFALL :         0.01
+                                 2672977.95
+
+                 SKONTOINANSPRUCHNAHME :         0.20
+                 SKONTOSATZ            :         0.00
+                 davon zahlen :   534595.59
+                 - Skontoaufw :        0.00
+                               ------------
+                 +                            534595.59
+
+                 - Forschung             :     70000.00
+                 - Werbung               :     70000.00
+                 - Vertrieb              :     40000.00
+
+                 - Forschung             :     40000.00
+                 - Werbung               :     40000.00
+                 - Vertrieb              :     30000.00
+
+                 - Forschung             :     25000.00
+                 - Werbung               :     25000.00
+                 - Vertrieb              :     20000.00
+                 - Mafokosten            :         0.00
+                 - P_kost beschaffung    :         0.00
+                 - P_kost entwicklung    :         0.00
+                 - P_kost freisetzung    :         0.00
+                 - P_kost Verwaltung     :    251000.00
+                 - Lohn Produktion       :   1073803.20
+                 - Verschrottungskosten  :         0.00
+                 - Instandhaltungskosten :     23100.00
+                 -  Steuern                       0.00
+                                          ------------
+                  neuer Kassenbestand      -1021126.73
+                                          ============
+  P E R S O N A L L I S T E  
+ 
+ in der vorherigen Periode (Periode 1) :
+ FPXX= Frhpensionierung zu Periode XX           P= Pensionierung 
+ KšXX= Kndigung fr Periode XX                 KA= Kurzarbeit
+ IT= Inhouse Training     QU= Qualifizierung    KR= Krankheit
+                                        ³
+                                        ³
+                                        V
+      Name        ³ Q. ³  LG  ³Stelle³      ³   L”hne/Geh„lter [DM] ³ Kultur-
+                  ³    ³      ³      ³      ³ ohne  Kurzarbeit/šstd.³ index  
+ ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÅÄÄÄÄÄÄÄÄ
+    6 Konrat J.   ³ a0 ³  120 ³ Ma 1 ³      ³     15.50 DM/Std.     ³  100
+    7 Konrath W.  ³ a0 ³  120 ³ Ma 1 ³      ³     15.75 DM/Std.     ³  100
+   14 Neusius V.  ³ a0 ³  110 ³ Ma 3 ³  KR  ³     15.25 DM/Std.     ³  100
+   10 Tille Q.    ³ a0 ³  110 ³ Ma 2 ³      ³     15.25 DM/Std.     ³  100
+    4 Schoenmann  ³ a0 ³  102 ³ Ma 1 ³      ³     15.25 DM/Std.     ³  100
+    9 Fernkron X. ³ a0 ³  102 ³ Ma 2 ³      ³     15.25 DM/Std.     ³  100
+   13 Dupon R.    ³ a0 ³  100 ³ Ma 3 ³      ³     15.25 DM/Std.     ³  100
+   12 Orff I.     ³ a0 ³  100 ³ Ma 2 ³      ³     15.25 DM/Std.     ³  100
+    8 Fernau D.   ³ a0 ³  100 ³ Ma 1 ³      ³     15.25 DM/Std.     ³  100
+    5 Gelb O.     ³ a0 ³  100 ³ Ma 1 ³      ³     15.25 DM/Std.     ³  100
+    2 Wagner B.   ³ a0 ³   98 ³ Ma 1 ³      ³     15.25 DM/Std.     ³  100
+    1 Hoeness S.  ³ a0 ³   95 ³ Ma 1 ³  KR  ³     15.25 DM/Std.     ³  100
+   15 Geier F.    ³ a0 ³   85 ³ Ma 3 ³      ³     15.25 DM/Std.     ³  100
+   11 Mollotov N. ³ a0 ³   80 ³ Ma 2 ³      ³     15.25 DM/Std.     ³  100
+    3 Gille G.    ³ a0 ³   75 ³ Ma 1 ³      ³     15.25 DM/Std.     ³  100
+   16 Berger A.   ³ a0 ³   70 ³ Ma 4 ³      ³     15.25 DM/Std.     ³  100
+   17 Weiss H.    ³ a0 ³   70 ³ Ma 4 ³      ³     15.25 DM/Std.     ³  100
+   32 Raegan J.   ³ a1 ³  120 ³ Ma 4 ³      ³     27.00 DM/Std.     ³  100
+   22 Steffen C.  ³ a1 ³  120 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   24 Yeboa E.    ³ a1 ³  115 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   25 Stern L.    ³ a1 ³  112 ³ Ma 2 ³      ³     25.90 DM/Std.     ³  100
+   29 Marx G.     ³ a1 ³  110 ³ Ma 3 ³      ³     25.90 DM/Std.     ³  100
+   18 Schubert Y. ³ a1 ³  110 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   21 Thilly M.   ³ a1 ³  105 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   19 Smidek U.   ³ a1 ³  105 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   28 Mendelsson  ³ a1 ³  100 ³ Ma 2 ³      ³     25.90 DM/Std.     ³  100
+   20 Mauel P.    ³ a1 ³  100 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   23 Steffen K.  ³ a1 ³   98 ³ Ma 1 ³      ³     25.90 DM/Std.     ³  100
+   26 Konrat T.   ³ a1 ³   96 ³ Ma 2 ³      ³     25.90 DM/Std.     ³  100
+   31 Behringer O ³ a1 ³   95 ³ Ma 3 ³      ³     25.90 DM/Std.     ³  100
+   30 Girtz Z.    ³ a1 ³   90 ³ Ma 3 ³      ³     25.90 DM/Std.     ³  100
+   27 Lafer S.    ³ a1 ³   79 ³ Ma 2 ³      ³     23.85 DM/Std.     ³  100
+   33 Fernkron W. ³ a1 ³   78 ³ Ma 4 ³      ³     27.00 DM/Std.     ³  100
+   50 Mendelsson  ³ a2 ³  105 ³ Ma 4 ³      ³     28.30 DM/Std.     ³  100
+   46 Miller P.   ³ a2 ³  105 ³ Ma 3 ³      ³     28.30 DM/Std.     ³  100
+   39 Bartholdy R ³ a2 ³  105 ³ Ma 2 ³  P   ³     28.30 DM/Std.     ³  100
+   38 Girtz I.    ³ a2 ³  105 ³ Ma 1 ³      ³     28.30 DM/Std.     ³  100
+   34 Sting D.    ³ a2 ³  105 ³ Ma 1 ³      ³     28.30 DM/Std.     ³  100
+   44 Studt Y.    ³ a2 ³  100 ³ Ma 3 ³      ³     28.30 DM/Std.     ³  100
+   37 Mitterand N ³ a2 ³  100 ³ Ma 1 ³      ³     28.30 DM/Std.     ³  100
+   42 Elsbeth A.  ³ a2 ³   99 ³ Ma 2 ³      ³     28.30 DM/Std.     ³  100
+   47 Visconte M. ³ a2 ³   98 ³ Ma 3 ³      ³     28.30 DM/Std.     ³  100
+   43 Rousseau H. ³ a2 ³   97 ³ Ma 3 ³  KR  ³     28.30 DM/Std.     ³  100
+   41 Hofbauer F. ³ a2 ³   97 ³ Ma 2 ³      ³     28.30 DM/Std.     ³  100
+   40 Hegel V.    ³ a2 ³   95 ³ Ma 2 ³      ³     28.30 DM/Std.     ³  100
+   35 Ullrich X.  ³ a2 ³   90 ³ Ma 1 ³      ³     28.30 DM/Std.     ³  100
+   45 Gerber U.   ³ a2 ³   89 ³ Ma 3 ³      ³     28.30 DM/Std.     ³  100
+   36 Reagan Q.   ³ a2 ³   89 ³ Ma 1 ³      ³     28.30 DM/Std.     ³  100
+   49 Gelb K.     ³ a2 ³   80 ³ Ma 4 ³      ³     28.30 DM/Std.     ³  100
+   48 Schmidt C.  ³ a2 ³   80 ³ Ma 3 ³      ³     28.30 DM/Std.     ³  100
+   62 Stein Q.    ³ a3 ³  119 ³ Ma 4 ³      ³     35.45 DM/Std.     ³  100
+   59 Zimmermann  ³ a3 ³  115 ³ Ma 3 ³      ³     35.45 DM/Std.     ³  100
+   52 Reucher T.  ³ a3 ³  109 ³ Ma 1 ³      ³     35.45 DM/Std.     ³  100
+   54 Schubert B. ³ a3 ³  108 ³ Ma 2 ³      ³     35.45 DM/Std.     ³  100
+   56 Osburg Z.   ³ a3 ³  101 ³ Ma 2 ³      ³     35.45 DM/Std.     ³  100
+   61 Kopp X.     ³ a3 ³  100 ³ Ma 3 ³      ³     35.45 DM/Std.     ³  100
+   60 Mendelsson  ³ a3 ³  100 ³ Ma 3 ³      ³     35.45 DM/Std.     ³  100
+   57 Monroe O.   ³ a3 ³  100 ³ Ma 3 ³      ³     35.45 DM/Std.     ³  100
+   51 Lange L.    ³ a3 ³   95 ³ Ma 1 ³      ³     35.45 DM/Std.     ³  100
+   64 Dachs I.    ³ a3 ³   90 ³ Ma 4 ³      ³     35.45 DM/Std.     ³  100
+   58 Konrat J.   ³ a3 ³   90 ³ Ma 3 ³      ³     35.45 DM/Std.     ³  100
+   55 Thilly G.   ³ a3 ³   90 ³ Ma 2 ³      ³     35.45 DM/Std.     ³  100
+   63 Delors N.   ³ a3 ³   77 ³ Ma 4 ³      ³     35.45 DM/Std.     ³  100
+   65 Schlappner  ³ a3 ³   74 ³ Ma 2 ³      ³     35.45 DM/Std.     ³  100
+   53 Konrat S.   ³ a3 ³   70 ³ Ma 2 ³      ³     35.45 DM/Std.     ³  100
+   74 Barth C.    ³ a4 ³  110 ³ Ma 4 ³      ³     45.87 DM/Std.     ³  100
+   72 Stauch P.   ³ a4 ³  110 ³ Ma 3 ³      ³     45.87 DM/Std.     ³  100
+   69 Broehl H.   ³ a4 ³  105 ³ Ma 3 ³      ³     45.87 DM/Std.     ³  100
+   67 Bartholdy F ³ a4 ³  103 ³ Ma 2 ³      ³     45.87 DM/Std.     ³  100
+   70 Ollinger Y. ³ a4 ³  100 ³ Ma 3 ³      ³     45.87 DM/Std.     ³  100
+   66 Schumann V. ³ a4 ³   96 ³ Ma 1 ³      ³     45.12 DM/Std.     ³  100
+   75 Glueckauf K ³ a4 ³   90 ³ Ma 4 ³      ³     45.87 DM/Std.     ³  100
+   71 Monroe U.   ³ a4 ³   90 ³ Ma 3 ³      ³     45.87 DM/Std.     ³  100
+   73 Ulrich M.   ³ a4 ³   89 ³ Ma 3 ³      ³     45.87 DM/Std.     ³  100
+   68 Mozart A.   ³ a4 ³   78 ³ Ma 2 ³      ³     45.87 DM/Std.     ³  100
+   77 Storck L.   ³ a4 ³   75 ³ Ma 4 ³      ³     45.87 DM/Std.     ³  100
+   76 Hoeness E.  ³ a4 ³   67 ³ Ma 4 ³      ³     45.87 DM/Std.     ³  100
+   78 Tille T.    ³ b0 ³  110 ³ Mark ³      ³   4800.00 DM          ³  100
+   80 Dietrich B  ³ b0 ³  100 ³ Fin  ³      ³   4800.00 DM          ³  100
+   79 Rousseau S  ³ b0 ³   90 ³ Fin  ³      ³   4800.00 DM          ³  100
+   81 Jahn G.     ³ b1 ³  115 ³ Vert ³      ³   7000.00 DM          ³  100
+   82 Neusius Z.  ³ b1 ³  100 ³ Fin  ³      ³   6600.00 DM          ³  100
+   83 Brecht O.   ³ b1 ³   95 ³ Mark ³      ³   6600.00 DM          ³  100
+   91 Schwarting  ³ b2 ³  110 ³ F uE ³      ³   9000.00 DM          ³  100
+   87 Becher X.   ³ b2 ³  102 ³ Fin  ³      ³   8400.00 DM          ³  100
+   86 Stern D.    ³ b2 ³  102 ³ F uE ³      ³   8700.00 DM          ³  100
+   84 Braun J.    ³ b2 ³  101 ³ Mark ³      ³   8400.00 DM          ³  100
+   89 Obendorff   ³ b2 ³  100 ³ Mark ³      ³   8400.00 DM          ³  100
+   85 Boll W.     ³ b2 ³  100 ³ F uE ³      ³   8400.00 DM          ³  100
+   88 Klein Q.    ³ b2 ³   98 ³ Vert ³      ³   8400.00 DM          ³  100
+   90 Langham I.  ³ b2 ³   90 ³ Mark ³      ³   8400.00 DM          ³  100
+   95 Miller H.   ³ b3 ³  110 ³ Vert ³      ³  13700.00 DM          ³  100
+   93 Beiser F.   ³ b3 ³  105 ³ Mark ³      ³  13500.00 DM          ³  100
+   94 Schnaeuser  ³ b3 ³  100 ³ Vert ³      ³  13500.00 DM          ³  100
+   96 Krauer Y.   ³ b3 ³   90 ³ Fin  ³      ³  13500.00 DM          ³  100
+   92 Yazdandust  ³ b3 ³   87 ³ Fin  ³      ³  13500.00 DM          ³  100
+   99 Woldrich M  ³ b4 ³  120 ³ Mark ³      ³  16800.00 DM          ³  100
+   98 Reucher P.  ³ b4 ³  120 ³ Fin  ³      ³  17000.00 DM          ³  100
+   97 Konrad U.   ³ b4 ³  109 ³ Vert ³      ³  16800.00 DM          ³  100
+  100 Broehl C.   ³ b5 ³  118 ³ Vert ³      ³  30000.00 DM          ³  100

@@ -1,0 +1,1155 @@
+
+PROC P5_0002  (ret 8, ends ~0031)
+    lodsb al, byte ptr [si]  ; cx=cx es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=256
+    stosb byte ptr es:[di], al  ; cx=cx es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=256
+    rep movsb byte ptr es:[di], byte ptr [si]  ; cx=0 es:di=ss:loc_102 ds:si=arg_6^seg:arg_6^ al/ax=cx
+    ; stack: (bp + 1)
+    return  ; ax=cx dx=dx bx=ds
+
+PROC P5_0042  (ret 0, ends ~04ef)
+    P5_0002(wG_31f0, 3, @'Kreditpositionen')
+    RG_9ed0^[0xbd9] := ((((((RG_9f20^[0xbd9] + RG_9ed0^[0xc0f]) + RG_9ed0^[0xc15]) - RG_3c7e) - RG_3c90) - RG_3cae) - RG_3ddb)
+    wG_9ed0^[0xc1b] := 0
+    wG_9ed0^[0xc1d] := 0
+    wG_9ed0^[0xc1f] := 0
+    RG_9ed0^[0xc09] := ((RG_9f20^[0xc09] + RG_9ed0^[0xc0f]) - RG_3c7e)
+    RG_9ed0^[0xc03] := ((RG_9f20^[0xc03] + RG_9ed0^[0xc15]) - RG_3c90)
+    wG_3c7e := wG_3c84
+    wG_3c80 := wG_3c86
+    wG_3c82 := wG_3c88
+    wG_3c84 := wG_3c8a
+    wG_3c86 := wG_3c8c
+    wG_3c88 := wG_3c8e
+    wG_3c8a := wG_9ed0^[0xc0f]
+    wG_3c8c := wG_9ed0^[0xc11]
+    wG_3c8e := wG_9ed0^[0xc13]
+    wG_3c90 := wG_3c96
+    wG_3c92 := wG_3c98
+    wG_3c94 := wG_3c9a
+    wG_3c96 := wG_3c9c
+    wG_3c98 := wG_3c9e
+    wG_3c9a := wG_3ca0
+    wG_3c9c := wG_3ca2
+    wG_3c9e := wG_3ca4
+    wG_3ca0 := wG_3ca6
+    RG_3ca2 := ((RG_9ed0^[0xc15] * 0.5) + RG_3ca8)
+    RG_3ca8 := (RG_9ed0^[0xc15] * 0.5)
+    wG_9ed0^[0xc81] := wG_3cae
+    wG_9ed0^[0xc83] := wG_3cb0
+    wG_9ed0^[0xc85] := wG_3cb2
+    RG_3cae := ((((RG_9ed0^[0xc0f] * RG_976b) / 4) + RG_3cb4) + ((RG_9ed0^[0xc15] * RG_9771) / 4))
+    RG_3cb4 := ((((RG_9ed0^[0xc0f] * RG_976b) / 4) + RG_3cba) + ((RG_9ed0^[0xc15] * RG_9771) / 4))
+    RG_3cba := ((((RG_9ed0^[0xc0f] * RG_976b) / 4) + RG_3cc0) + ((RG_9ed0^[0xc15] * RG_9771) / 4))
+    RG_3cc0 := (((RG_9ed0^[0xc15] * RG_9771) / 4) + RG_3cc6)
+    RG_3cc6 := (((RG_9ed0^[0xc15] * 0.5) * RG_9771) / 4)
+    ; stack: (bp + 1)
+    return  ; ax=(((RG_9ed0^[0xc15] * 0.5) * RG_9771) / 4).w0 dx=(((RG_9ed0^[0xc15] * 0.5) * RG_9771) / 4).w2 bx=(((RG_9ed0^[0xc15] * 0.5) * RG_9771) / 4).w1
+
+PROC P5_0508  (ret 0, ends ~0ded)
+    P5_0002(wG_31f0, 3, @'Anlagepositionen')
+    if RG_9ed0^[0x860] < 0 goto L_056a
+L_0548:
+    if RG_9ed0^[0x860] <= 100 goto L_0595
+L_056a:
+    RG_9ed0^[0x860] := (RG_9792 * 100)
+L_0595:
+    if RG_9ed0^[0x860] > 0 goto L_05b8
+L_05b5:
+    goto L_06c0
+L_05b8:
+    RG_3d1a := ((((((RG_9ed0^[0xb19] * RG_9780) / 4) + RG_3d1a) + ((RG_9ed0^[0xb1f] * RG_9786) / 4)) + ((RG_9ed0^[0xb25] * RG_978c) / 4)) + ((RG_9ed0^[0xb2b] * RG_9ed0^[0x860]) / 400))
+    goto L_07db
+L_06c0:
+    RG_3d1a := (((((RG_9ed0^[0xb19] * RG_9780) / 4) + RG_3d1a) + ((RG_9ed0^[0xb1f] * RG_9786) / 4)) + ((RG_9ed0^[0xb25] * RG_978c) / 4))
+    RG_3cae := (RG_3cae - ((RG_9ed0^[0xb2b] * RG_9ed0^[0x860]) / 400))
+L_07db:
+    RG_3d20 := ((((RG_9ed0^[0xb1f] * RG_9786) / 4) + RG_3d20) + ((RG_9ed0^[0xb25] * RG_978c) / 4))
+    if RG_979e > 2 goto L_087e
+L_087b:
+    goto L_0925
+L_087e:
+    RG_3d26 := ((((RG_9ed0^[0xb1f] * RG_9786) / 4) + RG_3d26) + ((RG_9ed0^[0xb25] * RG_978c) / 4))
+    wG_3d02 := wG_9ed0^[0xb1f]
+    wG_3d04 := wG_9ed0^[0xb21]
+    wG_3d06 := wG_9ed0^[0xb23]
+    goto L_099f
+L_0925:
+    RG_3d26 := (((RG_9ed0^[0xb25] * RG_978c) / 4) + RG_3d26)
+    RG_3cfc := (RG_3cfc + RG_9ed0^[0xb1f])
+L_099f:
+    RG_3d2c := (((RG_9ed0^[0xb25] * RG_978c) / 4) + RG_3d2c)
+    if RG_97a4 <= 4 goto L_0a5f
+L_0a04:
+    RG_3d32 := ((RG_9ed0^[0xb25] * RG_978c) / 4)
+    wG_3cea := wG_9ed0^[0xb25]
+    wG_3cec := wG_9ed0^[0xb27]
+    wG_3cee := wG_9ed0^[0xb29]
+    goto L_0a8d
+L_0a5f:
+    RG_3ce4 := (RG_3ce4 + RG_9ed0^[0xb25])
+L_0a8d:
+    RG_9ed0^[0xbd9] := (((((((((RG_9ed0^[0xbd9] - RG_9ed0^[0xb19]) - RG_9ed0^[0xb1f]) - RG_9ed0^[0xb25]) - RG_9ed0^[0xb2b]) + RG_3d14) + RG_3d08) + RG_3d0e) + RG_3cf0) + RG_3ccc)
+    RG_9ed0^[0xb07] := ((RG_9f20^[0xb07] + RG_9ed0^[0xb1f]) - RG_3cf0)
+    RG_9ed0^[0xb0d] := ((RG_9f20^[0xb0d] + RG_9ed0^[0xb25]) - RG_3ccc)
+    wG_9ed0^[0xb01] := wG_9ed0^[0xb19]
+    wG_9ed0^[0xb03] := wG_9ed0^[0xb1b]
+    wG_9ed0^[0xb05] := wG_9ed0^[0xb1d]
+    wG_9ed0^[0xb13] := wG_9ed0^[0xb2b]
+    wG_9ed0^[0xb15] := wG_9ed0^[0xb2d]
+    wG_9ed0^[0xb17] := wG_9ed0^[0xb2f]
+    wG_9ed0^[0xc87] := wG_3d14
+    wG_9ed0^[0xc89] := wG_3d16
+    wG_9ed0^[0xc8b] := wG_3d18
+    wG_3d08 := wG_9ed0^[0xb2b]
+    wG_3d0a := wG_9ed0^[0xb2d]
+    wG_3d0c := wG_9ed0^[0xb2f]
+    wG_3d0e := wG_9ed0^[0xb19]
+    wG_3d10 := wG_9ed0^[0xb1b]
+    wG_3d12 := wG_9ed0^[0xb1d]
+    wG_3cf0 := wG_3cf6
+    wG_3cf2 := wG_3cf8
+    wG_3cf4 := wG_3cfa
+    wG_3cf6 := wG_3cfc
+    wG_3cf8 := wG_3cfe
+    wG_3cfa := wG_3d00
+    wG_3cfc := wG_3d02
+    wG_3cfe := wG_3d04
+    wG_3d00 := wG_3d06
+    wG_3d02 := 0
+    wG_3d04 := 0
+    wG_3d06 := 0
+    bloc_3 := 1
+    goto L_0d09
+L_0d06:
+    bloc_3 := (bloc_3 + 1)
+L_0d09:
+    wG_3cc6[bloc_3*6] := wG_3ccc[bloc_3*6]
+    wG_3cc8[bloc_3*6] := wG_3cce[bloc_3*6]
+    wG_3cca[bloc_3*6] := wG_3cd0[bloc_3*6]
+    wG_3d0e[bloc_3*6] := wG_3d14[bloc_3*6]
+    wG_3d10[bloc_3*6] := wG_3d16[bloc_3*6]
+    wG_3d12[bloc_3*6] := wG_3d18[bloc_3*6]
+    if bloc_3 = 5 goto L_0dc4
+L_0dc1:
+    goto L_0d06
+L_0dc4:
+    wG_3cea := 0
+    wG_3cec := 0
+    wG_3cee := 0
+    wG_3d32 := 0
+    wG_3d34 := 0
+    wG_3d36 := 0
+    return  ; ax=wG_3d14[bloc_3*6] dx=wG_3d18[bloc_3*6] bx=wG_3d16[bloc_3*6]
+
+PROC P5_0e06  (ret 0, ends ~1333)
+    P5_0002(wG_31f0, 3, @'   Rohstoffe    ')
+    bloc_21 := 1
+    goto L_0e2f
+L_0e2c:
+    bloc_21 := (bloc_21 + 1)
+L_0e2f:
+    wloc_20[bloc_21*6] := wG_9f20^[bloc_21*26 + 0x5dc]
+    wloc_1e[bloc_21*6] := wG_9f20^[bloc_21*26 + 0x5de]
+    wloc_1c[bloc_21*6] := wG_9f20^[bloc_21*26 + 0x5e0]
+    RG_9ed0^[bloc_21*26 + 0x5dc] := ((LG_9f20^[bloc_21*26 + 0x5e8] - RG_9ed0^[bloc_21*26 + 0x5e2]) + Rloc_20[bloc_21*6])
+    wG_9ed0^[bloc_21*6 + 0xc2d] := 0
+    wG_9ed0^[bloc_21*6 + 0xc2f] := 0
+    wG_9ed0^[bloc_21*6 + 0xc31] := 0
+    wG_9ed0^[bloc_21*6 + 0xb37] := 0
+    wG_9ed0^[bloc_21*6 + 0xb39] := 0
+    wG_9ed0^[bloc_21*6 + 0xb3b] := 0
+    if bloc_21 = 4 goto L_0f9e
+L_0f9b:
+    goto L_0e2c
+L_0f9e:
+    wloc_20 := 0
+    wloc_1e := 0
+    wloc_1c := 0
+    bloc_21 := 1
+    goto L_0fb6
+L_0fb3:
+    bloc_21 := (bloc_21 + 1)
+L_0fb6:
+    if (Rloc_20[bloc_21*6] + LG_9f20^[bloc_21*26 + 0x5e8]) <> 0 goto L_101a
+L_1017:
+    goto L_115c
+L_101a:
+    RG_3c3c[bloc_21*6] := (((RG_3c3c[bloc_21*6] * Rloc_20[bloc_21*6]) + (RG_9f20^[bloc_21*26 + 0x5ec] * LG_9f20^[bloc_21*26 + 0x5e8])) / (Rloc_20[bloc_21*6] + LG_9f20^[bloc_21*26 + 0x5e8]))
+    goto L_1187
+L_115c:
+    wG_3c3c[bloc_21*6] := 0
+    wG_3c3e[bloc_21*6] := 0
+    wG_3c40[bloc_21*6] := 0
+L_1187:
+    RG_9ed0^[bloc_21*6 + 0xb37] := (RG_9ed0^[bloc_21*26 + 0x5dc] * RG_3c3c[bloc_21*6])
+    RG_9ed0^[bloc_21*6 + 0xc2d] := (RG_9ed0^[bloc_21*26 + 0x5e2] * RG_3c3c[bloc_21*6])
+    Rloc_20 := ((LG_9f20^[bloc_21*26 + 0x5e8] * RG_9f20^[bloc_21*26 + 0x5ec]) + Rloc_20)
+    if bloc_21 = 4 goto L_1312
+L_130f:
+    goto L_0fb3
+L_1312:
+    wG_9ed0^[0xc2d] := wloc_20
+    wG_9ed0^[0xc2f] := wloc_1e
+    wG_9ed0^[0xc31] := wloc_1c
+    return  ; ax=wloc_20 dx=wloc_1c bx=wloc_1e
+
+PROC P5_1354  (ret 0, ends ~1a4a)
+    P5_0002(wG_31f0, 3, @' Betriebsstoffe ')
+    bloc_27 := 1
+    goto L_137d
+L_137a:
+    bloc_27 := (bloc_27 + 1)
+L_137d:
+    wloc_12[bloc_27*4] := wG_9f20^[bloc_27*12 + 0x652]
+    wloc_10[bloc_27*4] := wG_9f20^[bloc_27*12 + 0x654]
+    wG_9ed0^[bloc_27*12 + 0x652] := (wloc_12[bloc_27*4] + wG_9ed0^[bloc_27*12 + 0x64e] + wG_9ed0^[bloc_27*12 + 0x656]*-1)
+    wG_9ed0^[bloc_27*12 + 0x654] := (wloc_10[bloc_27*4] +c+ (wG_9ed0^[bloc_27*12 + 0x650] -b- wG_9ed0^[bloc_27*12 + 0x658]))
+    wG_9ed0^[bloc_27*6 + 0xc4b] := 0
+    wG_9ed0^[bloc_27*6 + 0xc4d] := 0
+    wG_9ed0^[bloc_27*6 + 0xc4f] := 0
+    wG_9ed0^[bloc_27*6 + 0xb4f] := 0
+    wG_9ed0^[bloc_27*6 + 0xb51] := 0
+    wG_9ed0^[bloc_27*6 + 0xb53] := 0
+    if bloc_27 = 3 goto L_14c4
+L_14c1:
+    goto L_137a
+L_14c4:
+    bloc_27 := 1
+    goto L_14cd
+L_14ca:
+    bloc_27 := (bloc_27 + 1)
+L_14cd:
+    if wG_9ed0^[bloc_27*12 + 0x650] < 0 goto L_14f8
+L_14ed:
+    if flags(jg) goto L_1545
+L_14ef:
+    if wG_9ed0^[bloc_27*12 + 0x64e] >=u 500 goto L_1545
+L_14f8:
+    wloc_2c[bloc_27*6] := wG_995a[bloc_27*6]
+    wloc_2a[bloc_27*6] := wG_995c[bloc_27*6]
+    wloc_28[bloc_27*6] := wG_995e[bloc_27*6]
+L_1545:
+    if wG_9ed0^[bloc_27*12 + 0x650] > 0 goto L_1570
+L_1565:
+    if flags(jl) goto L_15cb
+L_1567:
+    if wG_9ed0^[bloc_27*12 + 0x64e] <u 500 goto L_15cb
+L_1570:
+    Rloc_2c[bloc_27*6] := (RG_995a[bloc_27*6] * 0.9799999999995634)
+L_15cb:
+    if wG_9ed0^[bloc_27*12 + 0x650] > 0 goto L_15f6
+L_15eb:
+    if flags(jl) goto L_1651
+L_15ed:
+    if wG_9ed0^[bloc_27*12 + 0x64e] <u 1000 goto L_1651
+L_15f6:
+    Rloc_2c[bloc_27*6] := (RG_995a[bloc_27*6] * 0.9650000000001455)
+L_1651:
+    if wG_9ed0^[bloc_27*12 + 0x650] > 0 goto L_167c
+L_1671:
+    if flags(jl) goto L_16d7
+L_1673:
+    if wG_9ed0^[bloc_27*12 + 0x64e] <u 0x5dc goto L_16d7
+L_167c:
+    Rloc_2c[bloc_27*6] := (RG_995a[bloc_27*6] * 0.9499999999998181)
+L_16d7:
+    if bloc_27 = 3 goto L_16e0
+L_16dd:
+    goto L_14ca
+L_16e0:
+    wloc_14 := 0
+    wloc_12 := 0
+    wloc_10 := 0
+    bloc_27 := 1
+    goto L_16f8
+L_16f5:
+    bloc_27 := (bloc_27 + 1)
+L_16f8:
+    if [((wloc_12[bloc_27*4] + wG_9ed0^[bloc_27*12 + 0x64e]) or (wloc_10[bloc_27*4] +c+ wG_9ed0^[bloc_27*12 + 0x650]))] <> 0 goto L_1746
+L_1743:
+    goto L_1878
+L_1746:
+    RG_3c54[bloc_27*6] := (((RG_3c54[bloc_27*6] * Lloc_12[bloc_27*4]) + (LG_9ed0^[bloc_27*12 + 0x64e] * Rloc_2c[bloc_27*6])) / {(wloc_10[bloc_27*4] +c+ wG_9ed0^[bloc_27*12 + 0x650]):(wloc_12[bloc_27*4] + wG_9ed0^[bloc_27*12 + 0x64e])})
+    goto L_18a3
+L_1878:
+    wG_3c54[bloc_27*6] := 0
+    wG_3c56[bloc_27*6] := 0
+    wG_3c58[bloc_27*6] := 0
+L_18a3:
+    RG_9ed0^[bloc_27*6 + 0xc4b] := (LG_9ed0^[bloc_27*12 + 0x656] * RG_3c54[bloc_27*6])
+    Rloc_14 := ((LG_9ed0^[bloc_27*12 + 0x64e] * Rloc_2c[bloc_27*6]) + Rloc_14)
+    RG_9ed0^[bloc_27*6 + 0xb4f] := (LG_9ed0^[bloc_27*12 + 0x652] * RG_3c54[bloc_27*6])
+    if bloc_27 = 3 goto L_1a29
+L_1a26:
+    goto L_16f5
+L_1a29:
+    wG_9ed0^[0xc4b] := wloc_14
+    wG_9ed0^[0xc4d] := wloc_12
+    wG_9ed0^[0xc4f] := wloc_10
+    return  ; ax=wloc_14 dx=wloc_10 bx=wloc_12
+
+PROC P5_1a73  (ret 0, ends ~327e)
+    P5_0002(wG_31f0, 3, @' Herstellkosten ')
+    wloc_34 := 1
+    goto L_1a9e
+L_1a9b:
+    wloc_34 := (wloc_34 + 1)
+L_1a9e:
+    wG_3e3b[wloc_34*6] := 0
+    wG_3e3d[wloc_34*6] := 0
+    wG_3e3f[wloc_34*6] := 0
+    if wloc_34 <> 3 goto L_1a9b
+L_1acc:
+    wloc_34 := 1
+    goto L_1ad6
+L_1ad3:
+    wloc_34 := (wloc_34 + 1)
+L_1ad6:
+    wG_3e5f[wloc_34*6] := 0
+    wG_3e61[wloc_34*6] := 0
+    wG_3e63[wloc_34*6] := 0
+    wG_3e71[wloc_34*6] := 0
+    wG_3e73[wloc_34*6] := 0
+    wG_3e75[wloc_34*6] := 0
+    wG_3e83[wloc_34*6] := 0
+    wG_3e85[wloc_34*6] := 0
+    wG_3e87[wloc_34*6] := 0
+    if wloc_34 = 3 goto L_1b57
+L_1b54:
+    goto L_1ad3
+L_1b57:
+    wG_3e9b := 0
+    wG_3e9d := 0
+    wG_3e9f := 0
+    wG_3ea1 := 0
+    wG_3ea3 := 0
+    wG_3ea5 := 0
+    wG_3ead := 0
+    wG_3eaf := 0
+    wG_3eb1 := 0
+    wG_3ea7 := 0
+    wG_3ea9 := 0
+    wG_3eab := 0
+    wloc_34 := 1
+    goto L_1ba9
+L_1ba6:
+    wloc_34 := (wloc_34 + 1)
+L_1ba9:
+    if [(wG_9ed0^[wloc_34*4 + 0x6e6] or wG_9ed0^[wloc_34*4 + 0x6e8])] <> 0 goto L_1bf5
+L_1bca:
+    wG_3e5f[wloc_34*6] := 0
+    wG_3e61[wloc_34*6] := 0
+    wG_3e63[wloc_34*6] := 0
+    goto L_1d27
+L_1bf5:
+    wloc_36 := 1
+    goto L_1bff
+L_1bfc:
+    wloc_36 := (wloc_36 + 1)
+L_1bff:
+    if RG_9ed0^[wloc_36*26 + 0x5e2] > 0 goto L_1c33
+L_1c30:
+    goto L_1d1e
+L_1c33:
+    RG_3e5f[wloc_34*6] := (RG_3e5f[wloc_34*6] + ((RG_93d2[wloc_34*65 + wloc_36*6] * RG_9ed0^[wloc_36*6 + 0xc2d]) / RG_9ed0^[wloc_36*26 + 0x5e2]))
+L_1d1e:
+    if wloc_36 = 4 goto L_1d27
+L_1d24:
+    goto L_1bfc
+L_1d27:
+    if wloc_34 = 3 goto L_1d30
+L_1d2d:
+    goto L_1ba6
+L_1d30:
+    RG_3e9b := (RG_3e9b + RG_9ed0^[0x71a])
+    Rloc_1a := ((RG_9ed0^[0xc51] + RG_9ed0^[0xc57]) + RG_9ed0^[0xc5d])
+    wloc_34 := 1
+    goto L_1db4
+L_1db1:
+    wloc_34 := (wloc_34 + 1)
+L_1db4:
+    wloc_36 := 1
+    goto L_1dbe
+L_1dbb:
+    wloc_36 := (wloc_36 + 1)
+L_1dbe:
+    Rloc_9e[wloc_34*24 + wloc_36*6] := (RG_93ba[wloc_34*65 + wloc_36*6] * LG_9ed0^[wloc_34*4 + 0x6e6])
+    if wloc_36 = 4 goto L_1e62
+L_1e5f:
+    goto L_1dbb
+L_1e62:
+    if wloc_34 = 3 goto L_1e6b
+L_1e68:
+    goto L_1db1
+L_1e6b:
+    wloc_36 := 1
+    goto L_1e75
+L_1e72:
+    wloc_36 := (wloc_36 + 1)
+L_1e75:
+    wloc_9e[wloc_36*6] := 0
+    wloc_9c[wloc_36*6] := 0
+    wloc_9a[wloc_36*6] := 0
+    wloc_34 := 1
+    goto L_1ea7
+L_1ea4:
+    wloc_34 := (wloc_34 + 1)
+L_1ea7:
+    Rloc_9e[wloc_36*6] := (Rloc_9e[wloc_36*6] + Rloc_9e[wloc_34*24 + wloc_36*6])
+    if wloc_34 = 3 goto L_1f38
+L_1f35:
+    goto L_1ea4
+L_1f38:
+    if wloc_36 = 4 goto L_1f41
+L_1f3e:
+    goto L_1e72
+L_1f41:
+    wloc_34 := 1
+    goto L_1f4b
+L_1f48:
+    wloc_34 := (wloc_34 + 1)
+L_1f4b:
+    wloc_e0[wloc_34*6] := 0
+    wloc_de[wloc_34*6] := 0
+    wloc_dc[wloc_34*6] := 0
+    wloc_36 := 1
+    goto L_1f7d
+L_1f7a:
+    wloc_36 := (wloc_36 + 1)
+L_1f7d:
+    Rloc_e0[wloc_34*6] := (Rloc_e0[wloc_34*6] + (bG_9f20^[wloc_36 + 0x6a1] * bG_94a6[wloc_36*18 + wloc_34]).w0)
+    if wloc_36 = 4 goto L_202a
+L_2027:
+    goto L_1f7a
+L_202a:
+    Rloc_f2[wloc_34*6] := {(wG_9f20^[wloc_34*12 + 0x654] +c+ wG_9ed0^[wloc_34*12 + 0x650]):(wG_9f20^[wloc_34*12 + 0x652] + wG_9ed0^[wloc_34*12 + 0x64e])}
+    if Rloc_e0[wloc_34*6] <> 0 goto L_20fa
+L_20cf:
+    wloc_104[wloc_34*6] := 0
+    wloc_102[wloc_34*6] := 0
+    wloc_100[wloc_34*6] := 0
+    goto L_21c9
+L_20fa:
+    Rloc_104[wloc_34*6] := (Rloc_f2[wloc_34*6] / Rloc_e0[wloc_34*6])
+    if Rloc_104[wloc_34*6] <= 1 goto L_21c9
+L_21a1:
+    wloc_104[wloc_34*6] := 129
+    wloc_102[wloc_34*6] := 0
+    wloc_100[wloc_34*6] := 0
+L_21c9:
+    if wloc_34 = 3 goto L_21d2
+L_21cf:
+    goto L_1f48
+L_21d2:
+    wloc_36 := 1
+    goto L_21dc
+L_21d9:
+    wloc_36 := (wloc_36 + 1)
+L_21dc:
+    wloc_b6[wloc_36*6] := 0
+    wloc_b4[wloc_36*6] := 0
+    wloc_b2[wloc_36*6] := 0
+    wloc_34 := 1
+    goto L_220e
+L_220b:
+    wloc_34 := (wloc_34 + 1)
+L_220e:
+    Rloc_b6[wloc_36*6] := (Rloc_b6[wloc_36*6] + ((RG_3c54[wloc_34*6] * Rloc_104[wloc_34*6]) * (bG_9f20^[wloc_36 + 0x6a1] * bG_94a6[wloc_36*18 + wloc_34]).w0))
+    if wloc_34 = 3 goto L_2315
+L_2312:
+    goto L_220b
+L_2315:
+    if wloc_36 = 4 goto L_231e
+L_231b:
+    goto L_21d9
+L_231e:
+    wloc_34 := 1
+    goto L_2328
+L_2325:
+    wloc_34 := (wloc_34 + 1)
+L_2328:
+    if wG_9ed0^[wloc_34*4 + 0x6e8] > 0 goto L_2355
+L_2345:
+    if flags(jge) goto L_234a
+L_2347:
+    goto L_24ab
+L_234a:
+    if wG_9ed0^[wloc_34*4 + 0x6e6] >u 0 goto L_2355
+L_2352:
+    goto L_24ab
+L_2355:
+    wloc_36 := 1
+    goto L_235f
+L_235c:
+    wloc_36 := (wloc_36 + 1)
+L_235f:
+    if Rloc_9e[wloc_36*6] <> 0 goto L_2391
+L_238e:
+    goto L_24a2
+L_2391:
+    RG_3e71[wloc_34*6] := (RG_3e71[wloc_34*6] + (((Rloc_b6[wloc_36*6] / Rloc_9e[wloc_36*6]) * Rloc_9e[wloc_34*24 + wloc_36*6]) / LG_9ed0^[wloc_34*4 + 0x6e6]))
+L_24a2:
+    if wloc_36 = 4 goto L_24ab
+L_24a8:
+    goto L_235c
+L_24ab:
+    if wloc_34 = 3 goto L_24b4
+L_24b1:
+    goto L_2325
+L_24b4:
+    wloc_36 := 1
+    goto L_24be
+L_24bb:
+    wloc_36 := (wloc_36 + 1)
+L_24be:
+    wloc_ce[wloc_36*6] := 0
+    wloc_cc[wloc_36*6] := 0
+    wloc_ca[wloc_36*6] := 0
+    wloc_38 := 1
+    goto L_24f0
+L_24ed:
+    wloc_38 := (wloc_38 + 1)
+L_24f0:
+    Rloc_ce[wloc_36*6] := (Rloc_ce[wloc_36*6] + (RG_9ed0^[wloc_36*30 + wloc_38*6 + 0x70e] * RG_9ed0^[wloc_38*6 + 0x988]))
+    if wloc_38 = 5 goto L_25be
+L_25bb:
+    goto L_24ed
+L_25be:
+    if wloc_36 = 4 goto L_25c7
+L_25c4:
+    goto L_24bb
+L_25c7:
+    wloc_34 := 1
+    goto L_25d1
+L_25ce:
+    wloc_34 := (wloc_34 + 1)
+L_25d1:
+    if wG_9ed0^[wloc_34*4 + 0x6e8] > 0 goto L_25fe
+L_25ee:
+    if flags(jge) goto L_25f3
+L_25f0:
+    goto L_2754
+L_25f3:
+    if wG_9ed0^[wloc_34*4 + 0x6e6] >u 0 goto L_25fe
+L_25fb:
+    goto L_2754
+L_25fe:
+    wloc_36 := 1
+    goto L_2608
+L_2605:
+    wloc_36 := (wloc_36 + 1)
+L_2608:
+    if Rloc_9e[wloc_36*6] <> 0 goto L_263a
+L_2637:
+    goto L_274b
+L_263a:
+    RG_3e71[wloc_34*6] := (RG_3e71[wloc_34*6] + (((Rloc_ce[wloc_36*6] / Rloc_9e[wloc_36*6]) * Rloc_9e[wloc_34*24 + wloc_36*6]) / LG_9ed0^[wloc_34*4 + 0x6e6]))
+L_274b:
+    if wloc_36 = 4 goto L_2754
+L_2751:
+    goto L_2605
+L_2754:
+    if wloc_34 = 3 goto L_275d
+L_275a:
+    goto L_25ce
+L_275d:
+    RG_3ea1 := (RG_3ea1 + RG_9ed0^[0xc69])
+    RG_3ea1 := (RG_3ea1 + RG_9ed0^[0x6f6])
+    RG_3ea1 := (RG_3ea1 + RG_9ed0^[0x714])
+    wloc_34 := 1
+    goto L_27f1
+L_27ee:
+    wloc_34 := (wloc_34 + 1)
+L_27f1:
+    if [(wG_9ed0^[wloc_34*4 + 0x6ae] or wG_9ed0^[wloc_34*4 + 0x6b0])] <> 0 goto L_2815
+L_2812:
+    goto L_29b1
+L_2815:
+    RG_3e83[wloc_34*6] := (RG_3e83[wloc_34*6] + ((((((RG_9ed0^[wloc_34*6 + 0xa32] + RG_3ee9[wloc_34*6]) + RG_9ed0^[wloc_34*6 + 0xa71]) + RG_3ec5[wloc_34*6]) + RG_9ed0^[wloc_34*6 + 0xaad]) + RG_3ed7[wloc_34*6]) / LG_9ed0^[wloc_34*4 + 0x6ae]))
+L_29b1:
+    if wloc_34 = 3 goto L_29ba
+L_29b7:
+    goto L_27ee
+L_29ba:
+    wG_3f01 := wG_9ed0^[0xa00]
+    wG_3f03 := wG_9ed0^[0xa02]
+    wG_3f05 := wG_9ed0^[0xa04]
+    wloc_34 := 1
+    goto L_29e2
+L_29df:
+    wloc_34 := (wloc_34 + 1)
+L_29e2:
+    RG_3f01 := (((RG_3f01 - RG_3ee9[wloc_34*6]) - RG_3ec5[wloc_34*6]) - RG_3ed7[wloc_34*6])
+    if wloc_34 = 3 goto L_2a88
+L_2a85:
+    goto L_29df
+L_2a88:
+    RG_3ead := ((((RG_9ed0^[0x9dc] + RG_9ed0^[0x9e2]) + RG_9ed0^[0x9e8]) + RG_3f01) + RG_9ed0^[0xc9f])
+    if (((LG_9ed0^[0x6ea] * RG_3e77) + (LG_9ed0^[0x6ee] * RG_3e7d)) + (LG_9ed0^[0x6f2] * RG_3e83)) <> 0 goto L_2b91
+L_2b8e:
+    goto L_2c36
+L_2b91:
+    RG_3eb9 := (RG_3ea1 / (((LG_9ed0^[0x6ea] * RG_3e77) + (LG_9ed0^[0x6ee] * RG_3e7d)) + (LG_9ed0^[0x6f2] * RG_3e83)))
+    goto L_2c48
+L_2c36:
+    wG_3eb9 := 0
+    wG_3ebb := 0
+    wG_3ebd := 0
+L_2c48:
+    if (((LG_9ed0^[0x6ea] * RG_3e65) + (LG_9ed0^[0x6ee] * RG_3e6b)) + (LG_9ed0^[0x6f2] * RG_3e71)) <> 0 goto L_2cda
+L_2cd7:
+    goto L_2d7f
+L_2cda:
+    RG_3eb3 := (RG_3e9b / (((LG_9ed0^[0x6ea] * RG_3e65) + (LG_9ed0^[0x6ee] * RG_3e6b)) + (LG_9ed0^[0x6f2] * RG_3e71)))
+    goto L_2d91
+L_2d7f:
+    wG_3eb3 := 0
+    wG_3eb5 := 0
+    wG_3eb7 := 0
+L_2d91:
+    wloc_34 := 1
+    goto L_2d9b
+L_2d98:
+    wloc_34 := (wloc_34 + 1)
+L_2d9b:
+    RG_3e3b[wloc_34*6] := (RG_3e5f[wloc_34*6] + (RG_3e5f[wloc_34*6] * RG_3eb3))
+    RG_3e3b[wloc_34*6] := ((RG_3e3b[wloc_34*6] + RG_3e71[wloc_34*6]) + (RG_3e71[wloc_34*6] * RG_3eb9))
+    if wloc_34 = 3 goto L_2ee1
+L_2ede:
+    goto L_2d98
+L_2ee1:
+    if (((LG_9ed0^[0x6ea] * RG_3e41) + (LG_9ed0^[0x6ee] * RG_3e47)) + (LG_9ed0^[0x6f2] * RG_3e4d)) <> 0 goto L_2f73
+L_2f70:
+    goto L_3018
+L_2f73:
+    RG_3ebf := (RG_3ead / (((LG_9ed0^[0x6ea] * RG_3e41) + (LG_9ed0^[0x6ee] * RG_3e47)) + (LG_9ed0^[0x6f2] * RG_3e4d)))
+    goto L_302a
+L_3018:
+    wG_3ebf := 0
+    wG_3ec1 := 0
+    wG_3ec3 := 0
+L_302a:
+    if (((LG_9ed0^[0x6b2] * RG_3e89) + (LG_9ed0^[0x6b6] * RG_3e8f)) + (LG_9ed0^[0x6ba] * RG_3e95)) <> 0 goto L_30bc
+L_30b9:
+    goto L_3161
+L_30bc:
+    RG_3ec5 := (RG_3ea7 / (((LG_9ed0^[0x6b2] * RG_3e89) + (LG_9ed0^[0x6b6] * RG_3e8f)) + (LG_9ed0^[0x6ba] * RG_3e95)))
+    goto L_3173
+L_3161:
+    wG_3ec5 := 0
+    wG_3ec7 := 0
+    wG_3ec9 := 0
+L_3173:
+    wloc_34 := 1
+    goto L_317d
+L_317a:
+    wloc_34 := (wloc_34 + 1)
+L_317d:
+    RG_3e4d[wloc_34*6] := (((RG_3e3b[wloc_34*6] + RG_3e83[wloc_34*6]) + (RG_3e83[wloc_34*6] * RG_3ec5)) + (RG_3e3b[wloc_34*6] * RG_3ebf))
+    if wloc_34 = 3 goto L_3279
+L_3276:
+    goto L_317a
+L_3279:
+    return  ; ax=(((RG_3e3b[wloc_34*6] + RG_3e83[wloc_34*6]) + (RG_3e83[wloc_34*6] * RG_3ec5)) + (RG_3e3b[wloc_34*6] * RG_3ebf)).w0 dx=(((RG_3e3b[wloc_34*6] + RG_3e83[wloc_34*6]) + (RG_3e83[wloc_34*6] * RG_3ec5)) + (RG_3e3b[wloc_34*6] * RG_3ebf)).w2 bx=(((RG_3e3b[wloc_34*6] + RG_3e83[wloc_34*6]) + (RG_3e83[wloc_34*6] * RG_3ec5)) + (RG_3e3b[wloc_34*6] * RG_3ebf)).w1
+
+PROC P5_3297  (ret 0, ends ~3a84)
+    P5_0002(wG_31f0, 3, @'   Produkte     ')
+    bloc_1b := 1
+    goto L_32c0
+L_32bd:
+    bloc_1b := (bloc_1b + 1)
+L_32c0:
+    wG_9ed0^[bloc_1b*8 + 0x676] := (wG_9ed0^[bloc_1b*4 + 0x692] + wG_9f20^[bloc_1b*8 + 0x676] + wG_9ed0^[bloc_1b*4 + 0x6e6])
+    wG_9ed0^[bloc_1b*8 + 0x678] := (wG_9ed0^[bloc_1b*4 + 0x694] +c+ (wG_9f20^[bloc_1b*8 + 0x678] +c+ wG_9ed0^[bloc_1b*4 + 0x6e8]))
+    if [(wG_9ed0^[bloc_1b*8 + 0x676] or wG_9ed0^[bloc_1b*8 + 0x678])] <> 0 goto L_33b8
+L_338a:
+    wG_3c2a[bloc_1b*6] := 0
+    wG_3c2c[bloc_1b*6] := 0
+    wG_3c2e[bloc_1b*6] := 0
+    goto L_3530
+L_33b8:
+    RG_3c2a[bloc_1b*6] := ((((RG_3c2a[bloc_1b*6] * LG_9f20^[bloc_1b*8 + 0x676]) + (RG_3e3b[bloc_1b*6] * LG_9ed0^[bloc_1b*4 + 0x6e6])) + (RG_959f[bloc_1b*6] * LG_9ed0^[bloc_1b*4 + 0x692])) / LG_9ed0^[bloc_1b*8 + 0x676])
+L_3530:
+    if wG_9ed0^[bloc_1b*4 + 0x6b0] > wG_9ed0^[bloc_1b*8 + 0x678] goto L_357e
+L_3578:
+    if flags(jl) goto L_35c2
+L_357a:
+    if wG_9ed0^[bloc_1b*4 + 0x6ae] <=u wG_9ed0^[bloc_1b*8 + 0x676] goto L_35c2
+L_357e:
+    wG_9ed0^[bloc_1b*4 + 0x6ae] := wG_9ed0^[bloc_1b*8 + 0x676]
+    wG_9ed0^[bloc_1b*4 + 0x6b0] := wG_9ed0^[bloc_1b*8 + 0x678]
+L_35c2:
+    wG_9ed0^[bloc_1b*4 + 0xb87] := wG_9ed0^[bloc_1b*4 + 0x6ae]
+    wG_9ed0^[bloc_1b*4 + 0xb89] := wG_9ed0^[bloc_1b*4 + 0x6b0]
+    RG_9ed0^[bloc_1b*6 + 0xc69] := (LG_9ed0^[bloc_1b*4 + 0x6ae] * RG_3c2a[bloc_1b*6])
+    RG_9ed0^[bloc_1b*6 + 0xb73] := ((RG_3e3b[bloc_1b*6] * LG_9ed0^[bloc_1b*4 + 0x6e6]) + (RG_959f[bloc_1b*6] * LG_9ed0^[bloc_1b*4 + 0x692]))
+    wG_9ed0^[bloc_1b*8 + 0x676] := (wG_9ed0^[bloc_1b*8 + 0x676] + wG_9ed0^[bloc_1b*4 + 0xb87]*-1)
+    wG_9ed0^[bloc_1b*8 + 0x678] := (wG_9ed0^[bloc_1b*8 + 0x678] -b- wG_9ed0^[bloc_1b*4 + 0xb89])
+    RG_9ed0^[bloc_1b*6 + 0xb61] := (LG_9ed0^[bloc_1b*8 + 0x676] * RG_3c2a[bloc_1b*6])
+    wG_9ed0^[bloc_1b*4 + 0xb9f] := 0
+    wG_9ed0^[bloc_1b*4 + 0xba1] := 0
+    wG_9ed0^[bloc_1b*6 + 0xba9] := 0
+    wG_9ed0^[bloc_1b*6 + 0xbab] := 0
+    wG_9ed0^[bloc_1b*6 + 0xbad] := 0
+    wG_9ed0^[bloc_1b*4 + 0xb93] := 0
+    wG_9ed0^[bloc_1b*4 + 0xb95] := 0
+    wG_9ed0^[bloc_1b*6 + 0xbbb] := 0
+    wG_9ed0^[bloc_1b*6 + 0xbbd] := 0
+    wG_9ed0^[bloc_1b*6 + 0xbbf] := 0
+    RG_9ed0^[bloc_1b*6 + 0xbbb] := (RG_959f[bloc_1b*6] * LG_9ed0^[bloc_1b*4 + 0x692])
+    wG_3c66[bloc_1b*6] := 0
+    wG_3c68[bloc_1b*6] := 0
+    wG_3c6a[bloc_1b*6] := 0
+    if bloc_1b = 3 goto L_39e1
+L_39de:
+    goto L_32bd
+L_39e1:
+    wG_31ea := 0
+    wG_31ec := 0
+    wG_31ee := 0
+    bloc_1b := 1
+    goto L_39fc
+L_39f9:
+    bloc_1b := (bloc_1b + 1)
+L_39fc:
+    RG_31ea := ((LG_9ed0^[bloc_1b*4 + 0x6ae] * RG_9ed0^[bloc_1b*6 + 0xa02]) + RG_31ea)
+    if bloc_1b = 3 goto L_3a7f
+L_3a7c:
+    goto L_39f9
+L_3a7f:
+    return  ; ax=((LG_9ed0^[bloc_1b*4 + 0x6ae] * RG_9ed0^[bloc_1b*6 + 0xa02]) + RG_31ea).w0 dx=((LG_9ed0^[bloc_1b*4 + 0x6ae] * RG_9ed0^[bloc_1b*6 + 0xa02]) + RG_31ea).w2 bx=((LG_9ed0^[bloc_1b*4 + 0x6ae] * RG_9ed0^[bloc_1b*6 + 0xa02]) + RG_31ea).w1
+
+PROC P5_3a9d  (ret 0, ends ~3d19)
+    P5_0002(wG_31f0, 3, @'  Verbindlichk. ')
+    wloc_9 := 0
+    wloc_7 := 0
+    wloc_5 := 0
+    wloc_15 := 0
+    wloc_13 := 0
+    wloc_11 := 0
+    wloc_9 := wG_9ed0^[0x6fc]
+    wloc_7 := wG_9ed0^[0x6fe]
+    wloc_5 := wG_9ed0^[0x700]
+    bloc_3 := 1
+    goto L_3b00
+L_3afd:
+    bloc_3 := (bloc_3 + 1)
+L_3b00:
+    Rloc_15 := ((RG_959f[bloc_3*6] * LG_9ed0^[bloc_3*4 + 0x692]) + Rloc_15)
+    if bloc_3 <> 3 goto L_3afd
+L_3b74:
+    Rloc_f := ((((Rloc_15 + RG_9ed0^[0xc2d]) + RG_9ed0^[0xc4b]) + Rloc_9) + RG_9ed0^[0x71a])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9f20^[0xbfd])
+    RG_9ed0^[0xbfd] := ((1 - RG_9ed0^[0xc99]) * Rloc_f)
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - ((Rloc_f * RG_9ed0^[0xc99]) * (1 - RG_97c8)))
+    RG_9ed0^[0xc93] := ((Rloc_f * RG_9ed0^[0xc99]) * RG_97c8)
+    return  ; ax=((Rloc_f * RG_9ed0^[0xc99]) * RG_97c8).w0 dx=((Rloc_f * RG_9ed0^[0xc99]) * RG_97c8).w2 bx=((Rloc_f * RG_9ed0^[0xc99]) * RG_97c8).w1
+
+PROC P5_3d2a  (ret 0, ends ~40ad)
+    P5_0002(wG_31f0, 3, @'  Forderungen   ')
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] + RG_9f20^[0xbd3])
+    RG_31ea := (RG_31ea + RG_9ed0^[0x70e])
+    if (RG_9ed0^[0x85a] / 100) >= 0 goto L_3de6
+L_3de3:
+    goto L_3eb3
+L_3de6:
+    if (RG_9ed0^[0x85a] / 100) <= 1 goto L_3e17
+L_3e14:
+    goto L_3eb3
+L_3e17:
+    RG_9ed0^[0xbd3] := ((1 - (RG_9ed0^[0x85a] / 100)) * RG_31ea)
+    RG_9ed0^[0xca5] := ((RG_9ed0^[0x85a] / 100) * RG_31ea)
+    goto L_3f1e
+L_3eb3:
+    RG_9ed0^[0xbd3] := ((1 - RG_97c2) * RG_31ea)
+    RG_9ed0^[0xca5] := (RG_31ea * RG_97c2)
+L_3f1e:
+    if RG_97bc = 0 goto L_3f97
+L_3f36:
+    Rloc_8 := ((((RG_97b0 - RG_97b6) / RG_97bc) * RG_9ed0^[0xbe5]) + RG_97b6)
+    goto L_3fa6
+L_3f97:
+    wloc_8 := 0
+    wloc_6 := 0
+    wloc_4 := 0
+L_3fa6:
+    RG_9ed0^[0xc8d] := ((RG_9ed0^[0xbd3] * Rloc_8) * RG_9ed0^[0xbe5])
+    RG_9ed0^[0xbd9] := (((RG_9ed0^[0xbd3] * Rloc_8) * (1 - RG_9ed0^[0xbe5])) + RG_9ed0^[0xbd9])
+    RG_9ed0^[0xbd3] := ((1 - Rloc_8) * RG_9ed0^[0xbd3])
+    ; stack: (bp + 1)
+    return  ; ax=((1 - Rloc_8) * RG_9ed0^[0xbd3]).w0 dx=((1 - Rloc_8) * RG_9ed0^[0xbd3]).w2 bx=((1 - Rloc_8) * RG_9ed0^[0xbd3]).w1
+
+PROC P5_40c6  (ret 0, ends ~4480)
+    P5_0002(wG_31f0, 3, @' Kassenbestand  ')
+    bloc_3 := 1
+    goto L_40ef
+L_40ec:
+    bloc_3 := (bloc_3 + 1)
+L_40ef:
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[bloc_3*6 + 0xaad])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[bloc_3*6 + 0xa32])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[bloc_3*6 + 0xa71])
+    if bloc_3 = 3 goto L_420f
+L_420c:
+    goto L_40ec
+L_420f:
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0xae9])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0xaef])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x9dc])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x9e2])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x9e8])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0xa00])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x9f4])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x6f6])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0x714])
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_9ed0^[0xc9f])
+    return  ; ax=(RG_9ed0^[0xbd9] - RG_9ed0^[0xc9f]).w0 dx=(RG_9ed0^[0xbd9] - RG_9ed0^[0xc9f]).w2 bx=(RG_9ed0^[0xbd9] - RG_9ed0^[0xc9f]).w1
+
+PROC P5_44a1  (ret 0, ends ~4e9b)
+    P5_0002(wG_31f0, 3, @'Erfolgsrechnung ')
+    wloc_e := 0
+    wloc_c := 0
+    wloc_a := 0
+    bloc_f := 1
+    goto L_44d9
+L_44d6:
+    bloc_f := (bloc_f + 1)
+L_44d9:
+    Rloc_e := ((LG_9ed0^[bloc_f*4 + 0x6ae] * RG_9ed0^[bloc_f*6 + 0xa02]) + Rloc_e)
+    if bloc_f <> 3 goto L_44d6
+L_4554:
+    wG_3df3 := wloc_e
+    wG_3df5 := wloc_c
+    wG_3df7 := wloc_a
+    wloc_e := 0
+    wloc_c := 0
+    wloc_a := 0
+    bloc_f := 1
+    goto L_4580
+L_457d:
+    bloc_f := (bloc_f + 1)
+L_4580:
+    Rloc_e := ((RG_9ed0^[bloc_f*6 + 0xb73] + Rloc_e) - RG_9ed0^[bloc_f*6 + 0xc69])
+    if bloc_f = 3 goto L_4603
+L_4600:
+    goto L_457d
+L_4603:
+    wG_3df9 := wloc_e
+    wG_3dfb := wloc_c
+    wG_3dfd := wloc_a
+    wG_3dff := wG_9ed0^[0xc93]
+    wG_3e01 := wG_9ed0^[0xc95]
+    wG_3e03 := wG_9ed0^[0xc97]
+    wloc_e := 0
+    wloc_c := 0
+    wloc_a := 0
+    bloc_f := 1
+    goto L_464d
+L_464a:
+    bloc_f := (bloc_f + 1)
+L_464d:
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xc2d] + Rloc_e)
+    if bloc_f <> 4 goto L_464a
+L_4696:
+    bloc_f := 1
+    goto L_469f
+L_469c:
+    bloc_f := (bloc_f + 1)
+L_469f:
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xc4b] + Rloc_e)
+    if bloc_f <> 3 goto L_469c
+L_46e8:
+    bloc_f := 1
+    goto L_46f1
+L_46ee:
+    bloc_f := (bloc_f + 1)
+L_46f1:
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xbbb] + Rloc_e)
+    if bloc_f <> 3 goto L_46ee
+L_473a:
+    wG_3e05 := wloc_e
+    wG_3e07 := wloc_c
+    wG_3e09 := wloc_a
+    wloc_e := 0
+    wloc_c := 0
+    wloc_a := 0
+    Rloc_e := (Rloc_e + RG_9ed0^[0x9dc])
+    Rloc_e := (Rloc_e + RG_9ed0^[0x9e2])
+    Rloc_e := (Rloc_e + RG_9ed0^[0x9e8])
+    Rloc_e := (Rloc_e + RG_9ed0^[0xa00])
+    Rloc_e := (Rloc_e + RG_9ed0^[0x9f4])
+    wG_3e0b := wloc_e
+    wG_3e0d := wloc_c
+    wG_3e0f := wloc_a
+    wG_3e11 := wG_9ed0^[0xc69]
+    wG_3e13 := wG_9ed0^[0xc6b]
+    wG_3e15 := wG_9ed0^[0xc6d]
+    wloc_e := 0
+    wloc_c := 0
+    wloc_a := 0
+    Rloc_e := (Rloc_e + RG_9ed0^[0x6f6])
+    Rloc_e := (Rloc_e + RG_9ed0^[0xae9])
+    Rloc_e := (Rloc_e + RG_9ed0^[0xc9f])
+    Rloc_e := (Rloc_e + RG_9ed0^[0xaef])
+    Rloc_e := (Rloc_e + RG_9ed0^[0x71a])
+    Rloc_e := (Rloc_e + RG_9ed0^[0x714])
+    bloc_f := 1
+    goto L_4975
+L_4972:
+    bloc_f := (bloc_f + 1)
+L_4975:
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xa32] + Rloc_e)
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xaad] + Rloc_e)
+    Rloc_e := (RG_9ed0^[bloc_f*6 + 0xa71] + Rloc_e)
+    if bloc_f = 3 goto L_4a47
+L_4a44:
+    goto L_4972
+L_4a47:
+    Rloc_e := (Rloc_e + RG_9ed0^[0xc8d])
+    wG_3e17 := wloc_e
+    wG_3e19 := wloc_c
+    wG_3e1b := wloc_a
+    wG_3e1d := wG_9ed0^[0xc87]
+    wG_3e1f := wG_9ed0^[0xc89]
+    wG_3e21 := wG_9ed0^[0xc8b]
+    wG_3e23 := wG_9ed0^[0xc81]
+    wG_3e25 := wG_9ed0^[0xc83]
+    wG_3e27 := wG_9ed0^[0xc85]
+    wG_3e29 := wG_9ed0^[0xca5]
+    wG_3e2b := wG_9ed0^[0xca7]
+    wG_3e2d := wG_9ed0^[0xca9]
+    wG_3e2f := wG_9ed0^[0xbf7]
+    wG_3e31 := wG_9ed0^[0xbf9]
+    wG_3e33 := wG_9ed0^[0xbfb]
+    RG_9ed0^[0xbf7] := (((((((((RG_3df3 + RG_3df9) + RG_3dff) - RG_3e05) - RG_3e0b) - RG_3e11) - RG_3e17) + RG_9ed0^[0xc87]) - RG_9ed0^[0xc81]) - RG_9ed0^[0xca5])
+    wG_3e2f := wG_9ed0^[0xbf7]
+    wG_3e31 := wG_9ed0^[0xbf9]
+    wG_3e33 := wG_9ed0^[0xbfb]
+    wloc_8 := wG_9ed0^[0xbf7]
+    wloc_6 := wG_9ed0^[0xbf9]
+    wloc_4 := wG_9ed0^[0xbfb]
+    Rloc_8 := (Rloc_8 - RG_9f20^[0xbdf])
+    if Rloc_8 > 0 goto L_4c46
+L_4c43:
+    goto L_4d08
+L_4c46:
+    RG_3e35 := (Rloc_8 * RG_9759)
+    RG_9ed0^[0xbd9] := (RG_9ed0^[0xbd9] - RG_3e35)
+    wG_9ed0^[0xbdf] := 0
+    wG_9ed0^[0xbe1] := 0
+    wG_9ed0^[0xbe3] := 0
+    RG_9ed0^[0xcb3] := (Rloc_8 - RG_3e35)
+    wG_3e3b := wG_9ed0^[0xcb3]
+    wG_3e3d := wG_9ed0^[0xcb5]
+    wG_3e3f := wG_9ed0^[0xcb7]
+    goto L_4d83
+L_4d08:
+    wG_9ed0^[0xcb3] := 0
+    wG_9ed0^[0xcb5] := 0
+    wG_9ed0^[0xcb7] := 0
+    wG_3e3b := 0
+    wG_3e3d := 0
+    wG_3e3f := 0
+    wG_3e35 := 0
+    wG_3e37 := 0
+    wG_3e39 := 0
+    RG_9ed0^[0xbdf] := (RG_9f20^[0xbdf] - RG_9ed0^[0xbf7])
+L_4d83:
+    if RG_9f20^[0xcb3] <= 0 goto L_4de1
+L_4da3:
+    RG_9ed0^[0xbf1] := (RG_9f20^[0xbf1] + RG_9f20^[0xcb3])
+L_4de1:
+    if RG_9ed0^[0xbd9] < 0 goto L_4e04
+L_4e01:
+    goto L_4e96
+L_4e04:
+    if lo(wG_9ed0^[0xbd9]) = 0 goto L_4e1e
+L_4e1b:
+L_4e1e:
+    wG_9ed0^[0xc1b] := wG_9ed0^[0xbd9]
+    wG_9ed0^[0xc1d] := wG_9ed0^[0xbdb]
+    wG_9ed0^[0xc1f] := dx?
+    RG_3cae := (((RG_9ed0^[0xc1b] * RG_9777) / 4) + RG_3cae)
+    wG_9ed0^[0xbd9] := 0
+    wG_9ed0^[0xbdb] := 0
+    wG_9ed0^[0xbdd] := 0
+L_4e96:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P5_4ed4  (ret 0, ends ~58ea)
+    goto L_58e5
+L_58e5:
+    ; stack: (bp + 1)
+    return  ; ax=8 dx=dx bx=bx
+
+PROC P5_5903  (ret 0, ends ~5b40)
+    P5_0002(wG_31f0, 3, @'  Kreditlimit   ')
+    RG_9ed0^[0xc21] := (RG_9ed0^[0xc09] + RG_9ed0^[0xc03])
+    RG_9ed0^[0xc27] := (RG_9ed0^[0xc21] + RG_9ed0^[0xc1b])
+    wG_9ed0^[0xb31] := 0
+    wG_9ed0^[0xb33] := 0
+    wG_9ed0^[0xb35] := 0
+    bloc_3 := 1
+    goto L_59c1
+L_59be:
+    bloc_3 := (bloc_3 + 1)
+L_59c1:
+    RG_9ed0^[0xb31] := (RG_9ed0^[bloc_3*6 + 0xafb] + RG_9ed0^[0xb31])
+    if bloc_3 <> 4 goto L_59be
+L_5a1e:
+    RG_9ed0^[0xcab] := ((((RG_9ed0^[0xbeb] + RG_9ed0^[0xbf1]) - RG_9ed0^[0xbdf]) * RG_9765) - RG_9ed0^[0xc27])
+    if ((RG_9ed0^[0xbeb] + RG_9ed0^[0xbf1]) - RG_9ed0^[0xbdf]) >= 0 goto L_5af4
+L_5aed:
+    P5_4ed4()
+    goto L_5b3b
+L_5af4:
+    if RG_9ed0^[0xcab] >= 0 goto L_5b31
+L_5b14:
+    bG_9ed0^[0xcb1] := 1
+    if bG_9f20^[0xcb1] = 0 goto L_5b2f
+L_5b2a:
+    P5_4ed4()
+L_5b2f:
+    goto L_5b3b
+L_5b31:
+    bG_9ed0^[0xcb1] := 0
+L_5b3b:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P5_5b84  (ret 0, ends ~6253)
+    wloc_b := 0
+    wloc_9 := 0
+    wloc_7 := 0
+    wloc_4 := 1
+    goto L_5bae
+L_5bab:
+    wloc_4 := (wloc_4 + 1)
+L_5bae:
+    Rloc_b := (RG_9ed0^[wloc_4*6 + 0xb4f] + Rloc_b)
+    if wloc_4 <> 3 goto L_5bab
+L_5bf4:
+    wG_3d9f := wloc_b
+    wG_3da1 := wloc_9
+    wG_3da3 := wloc_7
+    wloc_b := 0
+    wloc_9 := 0
+    wloc_7 := 0
+    wloc_4 := 1
+    goto L_5c21
+L_5c1e:
+    wloc_4 := (wloc_4 + 1)
+L_5c21:
+    Rloc_b := (RG_9ed0^[wloc_4*6 + 0xb61] + Rloc_b)
+    if wloc_4 <> 3 goto L_5c1e
+L_5c67:
+    wG_3da5 := wloc_b
+    wG_3da7 := wloc_9
+    wG_3da9 := wloc_7
+    wloc_b := 0
+    wloc_9 := 0
+    wloc_7 := 0
+    wloc_4 := 1
+    goto L_5c94
+L_5c91:
+    wloc_4 := (wloc_4 + 1)
+L_5c94:
+    Rloc_b := (RG_9ed0^[wloc_4*6 + 0xb37] + Rloc_b)
+    if wloc_4 <> 4 goto L_5c91
+L_5cda:
+    wG_3d99 := wloc_b
+    wG_3d9b := wloc_9
+    wG_3d9d := wloc_7
+    wloc_b := 0
+    wloc_9 := 0
+    wloc_7 := 0
+    wG_3d8d := wG_9ed0^[0x896]
+    wG_3d8f := wG_9ed0^[0x898]
+    wG_3d91 := wG_9ed0^[0x89a]
+    wG_3dab := wG_9ed0^[0xbd3]
+    wG_3dad := wG_9ed0^[0xbd5]
+    wG_3daf := wG_9ed0^[0xbd7]
+    RG_3d93 := (RG_9ed0^[0xb07] + RG_9ed0^[0xb0d])
+    RG_3db1 := ((RG_9ed0^[0xbd9] + RG_9ed0^[0xb01]) + RG_9ed0^[0xb13])
+    RG_3db7 := ((((((RG_3da5 + RG_3d9f) + RG_3d99) + RG_3d8d) + RG_3dab) + RG_3d93) + RG_3db1)
+    wG_3dbd := wG_9ed0^[0xbeb]
+    wG_3dbf := wG_9ed0^[0xbed]
+    wG_3dc1 := wG_9ed0^[0xbef]
+    wG_3ded := wG_9ed0^[0xbfd]
+    wG_3def := wG_9ed0^[0xbff]
+    wG_3df1 := wG_9ed0^[0xc01]
+    wG_3dd5 := wG_9ed0^[0xc09]
+    wG_3dd7 := wG_9ed0^[0xc0b]
+    wG_3dd9 := wG_9ed0^[0xc0d]
+    wG_3dcf := wG_9ed0^[0xc03]
+    wG_3dd1 := wG_9ed0^[0xc05]
+    wG_3dd3 := wG_9ed0^[0xc07]
+    wG_3ddb := wG_9ed0^[0xc1b]
+    wG_3ddd := wG_9ed0^[0xc1d]
+    wG_3ddf := wG_9ed0^[0xc1f]
+    wG_9ed0^[0xc0f] := 0
+    wG_9ed0^[0xc11] := 0
+    wG_9ed0^[0xc13] := 0
+    wG_9ed0^[0xc15] := 0
+    wG_9ed0^[0xc17] := 0
+    wG_9ed0^[0xc19] := 0
+    wG_9ed0^[0xc1b] := 0
+    wG_9ed0^[0xc1d] := 0
+    wG_9ed0^[0xc1f] := 0
+    wG_9ed0^[0xb19] := 0
+    wG_9ed0^[0xb1b] := 0
+    wG_9ed0^[0xb1d] := 0
+    wG_9ed0^[0xb1f] := 0
+    wG_9ed0^[0xb21] := 0
+    wG_9ed0^[0xb23] := 0
+    wG_9ed0^[0xb25] := 0
+    wG_9ed0^[0xb27] := 0
+    wG_9ed0^[0xb29] := 0
+    wG_9ed0^[0xb2b] := 0
+    wG_9ed0^[0xb2d] := 0
+    wG_9ed0^[0xb2f] := 0
+    RG_3de1 := (((RG_3ded + RG_3dd5) + RG_3dcf) + RG_3ddb)
+    wG_3dc3 := wG_9ed0^[0xbf1]
+    wG_3dc5 := wG_9ed0^[0xbf3]
+    wG_3dc7 := wG_9ed0^[0xbf5]
+    wG_3dc9 := wG_9ed0^[0xbdf]
+    wG_3dcb := wG_9ed0^[0xbe1]
+    wG_3dcd := wG_9ed0^[0xbe3]
+    RG_3de7 := ((((RG_3dbd + RG_3dc3) + RG_9ed0^[0xcb3]) - RG_3dc9) + RG_3de1)
+    Rloc_11 := (RG_3db7 - RG_3de7)
+    wloc_17 := wloc_11
+    wloc_15 := wloc_f
+    wloc_13 := wloc_d
+    if Rloc_11 >= 0 goto L_60d0
+L_60b1:
+    Rloc_11 := (Rloc_11 * -1)
+L_60d0:
+    if Rloc_11 >= 1 goto L_60ea
+L_60e7:
+    goto L_6242
+L_60ea:
+    StrL(sx(wG_9cb3), wG_9cb3, 0, @loc_217, 255)
+    StrLoad(@G_9ccf)
+    StrConcat(@'moje')
+    StrConcat(@loc_217)
+    StrConcat(@'.pas')
+    AssignText(@loc_117, @loc_317)
+    RewriteText(@loc_117)
+    WriteLn(@loc_117)
+    WriteStr(@'Bilanzungleichgewicht Aktiv - Passiv war ', 0)
+    WriteReal(wloc_13, wloc_15, wloc_17, 17, 0xffff)
+    WriteEnd(@loc_117)
+    WriteLn(@loc_117)
+    CloseText(@loc_117)
+    RG_9ed0^[0xc1b] := (RG_9ed0^[0xc1b] + Rloc_17)
+    wG_3ddb := wG_9ed0^[0xc1b]
+    wG_3ddd := wG_9ed0^[0xc1d]
+    wG_3ddf := wG_9ed0^[0xc1f]
+    RG_3de1 := (RG_3de1 + Rloc_17)
+    RG_3de7 := (RG_3de7 + Rloc_17)
+L_6242:
+    bG_3d74 := bG_9ed0^[0xcb2]
+    return  ; ax=bG_9ed0^[0xcb2] dx=dx? bx=bx?
+
+PROC P5_6253  (ret 0, ends ~625f)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx

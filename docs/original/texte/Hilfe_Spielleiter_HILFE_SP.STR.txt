@@ -1,0 +1,241 @@
+*20
+3,2,77,25,3
+
+                           P L U S _ P
+
+                       *** Spielablauf ***
+
+    Lieber Spielleiter,
+    um  Ihnen die  Leitung des  Planspiels zu erleichtern,  hier nun
+    einige Anmerkungen zum Spielablauf.
+
+    Zunächst in Stichworten :
+
+                   ■   -» Modell --» NEUES SPIEL
+                   ■   -» I/O-Optionen --» Passwortverwaltung
+                   ■   evtl. Environment-Daten verändern
+                   ■   -» Modell --» NEUE PERIODE
+                       ( 0. Periode rechnen )
+               ┌─» ■   evtl. Environment-Daten verändern
+               │   ■   -» I/O-Optionen --» working ---» freigeben
+               │   ■   Spielereingaben
+               │   ■   -» Modell --» NEUE PERIODE
+               │
+               └───────────────────┘
+*
+
+    Am Anfang eines neuen Spieles steht der Menüpunkt
+                                          -» Modell --» NEUES SPIEL.
+    Darin werden  einige Grunddaten (z.B. Spieleranzahl)  abgefragt,
+    verschiedene Dateien  angelegt  und  die  Ausgangssituation  der
+    Unternehmen gewählt.
+
+
+    Es sollten zu diesem Zeitpunkt auch mit -»I/O-Optionen --» Pass-
+    wortverwaltung die Passwörter festgelegt werden.
+
+
+    Danach besteht die Möglichkeit, die  Environment-Daten  zu  ver-
+    ändern, bevor die nullte Periode mit  -» Modell --» NEUE PERIODE
+    gerechnet wird.
+
+
+    Hiernach  sind die  Spieler  noch   gesperrt, um  eventuell  die
+    Environment - Daten für die nächste  Spielperiode  verändern  zu
+    können.
+*
+
+ ┌» Jetzt  können  nach   -» I/O-Optionen --» working ---» freigeben
+ │  die Spieler ihre Eingaben machen.
+ │
+ │  Ist dies geschehen,  werden  mit  -» Modell --» NEUE PERIODE zu-
+ │  nächst die Spieler gesperrt und dann die Periode gerechnet.
+ │  Es können nun die Environment - Daten verändert werden.
+ │
+ └── u.s.w.
+*25
+7,6,73,19,1
+    Lieber Spielleiter,
+
+    Wir befinden uns nun in der neuen Periode.  Zu Anfang der
+    Simulationsrechnung wurden alle Unternehmen gesperrt.
+    Sie haben nun die Möglichkeit, die Environment - Daten zu
+    modifizieren.
+    Danach muß mit   -» working  --» entsperren  die  Periode
+    freigegeben werden.
+    Weitere Änderungen  während  des  Spielablaufs  sind zwar
+    möglich, wären jedoch den Spielern gegenüber  nicht  ganz
+    fair.
+*26
+7,6,73,21,1
+    Lieber Spielleiter,
+
+    Sie haben soeben ein neues Spiel installiert.  Es  wurden
+    zunächst alle Unternehmen gesperrt, um  Änderungen in der
+    Vorbesetzung zu ermöglichen.
+    Sie haben nun die Möglichkeit, die Environment - Daten zu
+    modifizieren.
+    ---» eine Periode spielen ????
+    Danach muß mit   -» working  --» entsperren  die  Periode
+    freigegeben werden.
+    Weitere Änderungen  während  des  Spielablaufs  sind zwar
+    möglich, wären jedoch den Spielern gegenüber  nicht  ganz
+    fair.
+
+*181
+1,17,80,23,1
+Anzugeben sind die Weiterbildungskosten von Qualifikation x auf Qualifi-
+kation y in DM.
+Die Ausfallzeiten geben an, wie lange der Weiterbildungslehrgang
+dauert. Für diese Zeit ist der entsprechende Mitarbeiter nicht verfügbar.
+Das Unternehmen muß trotzdem die Löhne und Gehälter zusätzlich bezahlen.
+*182
+1,17,80,23,1
+Hier geben Sie die Fortbildungskosten an. Durch Fortbildung kann der
+Spieler den Leistungsgrad eines Mitarbeiters erhöhen. Die Kosten beziehen
+sich dann auf 1% Leistungsgraderhöhung.
+*183
+1,17,80,23,1
+Bei  'Kündigungsfrist'  wird eine "gesetzliche" Kündigungsfrist für die
+einzelnen Qualifikationsstufen festgesetzt.
+Bei  'max. Kürzungsrate'  wird angegeben, um wieviele Stunden sich die
+Arbeitszeit maximal verringern darf, wenn Kurzarbeit angemeldet wird.
+*184
+1,17,80,23,1
+Die Beschaffungskosten für die einzelnen Qualifikationsstufen und Beschaf-
+fungswege werden festgesetzt. In der Regel sollte die Personalberatung
+(mind. 1000 DM) teurer als die Anzeigenwerbung (mind. 100 DM), diese wie-
+derum teurer als die Kosten des Arbeitsamts (mind. 0 DM) sein. Die Maximal-
+werte liegen bei 20.000 DM pro Erhöhung der Qualifikationsstufe.
+*185
+1,17,80,23,1
+Die Fluktuationsraten betreffen alle Unternehmen, deren Lohniveau für eine
+bestimmte Qualifikationsstufe unter dem durchschnittlichen Lohnniveau des
+gesamten Arbeitsmarkts liegt. Die Raten sollten bei 5% liegen, nicht aber
+über die 15% Marke überschreiten. Höhere Werte können zu externen Schocks
+führen und sollten nur in Ausnahmefällen eingegeben werden.
+*186
+1,17,80,23,1
+Hier wird das Pensionierungsalter angegeben. Unter Frühpensionierungsalter
+wird das Alter verstanden, ab dem ein Unternehmen unter Zahlung von relativ
+hohen Abfindungen einen Mitarbeiter vor Erreichung des eigentlichen Pensio-
+nierungsalters in Frührente gehen lassen kann. (Pensionierungsalter mind.
+60 Jahre).
+*187
+1,17,80,23,2
+Die Konjunkturdaten sind für die Entwicklung des Arbeitsmarktes interessant.
+Liegen die Raten bei 0%, erhöht sich das Arbeits-A n g e b o t  nicht. 50%
+heißt: Das Arbeitsangebot erhöht sich von Periode zu Periode um maximal die
+Hälfte der bereits vorhandenen Arbeiter.
+W i c h t i g:  Dieser Parameter wirkt sich sehr stark auf den Personal-
+*
+bereich aus. Es wird deshalb empfohlen, die Werte auf 0 zu stellen und nur
+dann, wenn die Arbeitslosenquote gering bzw. fast 0 ist, hoch zu stellen.
+Nur in den seltensten Fällen soll ein Wert zwischen 30 und 50% eingestellt
+werden. Wird schon von Anfang an ein hoher Wert eingehalten, so ist rel.
+unwahrscheinlich, daß sich der Arbeitsmarkt restriktiv auswirkt.
+*188
+1,17,80,23,1
+Sie können den Arbeitsmarkt verändern und sich mit Hilfe einer kleinen
+Statistik [F9] schnell einen Überblick über die wichtigsten Daten an-
+zeigen lassen.
+*189
+1,17,80,23,1
+In Periode 0 können Sie die Ausgangslage eines Unternehmens verändern und
+dadurch das Spiel mit Ihrer individuell zu bestimmenden Personalausstat-
+tung starten. Bsp.: "Jedes Unternehmen soll mit 20 Mitarbeiter beginnen!"
+In einer späteren Periode können Sie sich dann einen kurzen Überblick über
+die Lage der Unternehmen ansehen.
+*190
+1,17,80,23,3
+ESC           : Verlassen des SCROLL-WINDOWS
+RETURN        : Auswahl einer Person und Veränderung
+Cursor auf/ab : Bewegt den Balken auf den vorherigen/folgenden Eintrag
+Page auf/ab   : Springt 10 Einträge vor/zurück
+*
+F1     : Hilfeaufruf
+F9     : Statistik zum Unternehmen bzw. zur Situation des Arbeitsmarktes
+INS    : Fügt einen neuen Eintrag ein (automatische Vergabe eines Namens)
+DEL    : Löscht nach Rückfrage einen Eintrag
+*
+END    : Springt auf den letzten Eintrag
+HOME   : Springt auf den ersten Eintrag
+
+('Unternehmen'): Ab Per. 2 ist keine Veränderung der Datei mehr möglich.
+*191
+1,17,80,23,3
+ESC  : Verlassen des Fensters  m i t  Abspeichern der Änderungen
+F2   : (UNDO) Verlassen des Fensters  o h n e  Abspeichern der Änderungen
+F1   : Hilfeaufruf
+F9   : Statistik zum Arbeitsmarkt im rechten Teil des Bildschirms
+*
+Name:  Sie können einen Namen (max. 15) Zeichen eingeben. Editierfunk-
+       tionen: Space, Buchstaben (keine Umlaute/Sonderzeichen), Backspace
+Qualifikation:  Produktion: a0 bis a4
+                Vertrieb: b0 bis b5
+*
+Gehalt:         Produktion: Stundenlohn
+                Vertrieb  : Monatsgehalt
+Leistungsgrad:  Richtwert = 100 %
+Alter        :  15 < x < 65
+*192
+1,17,80,23,1
+Die Statistik des Arbeitsmarktes gibt Durchschnittswerte an. In der Summen-
+zeile sind die Daten für Produktion  u n d  Vertrieb angegeben.
+
++ oder - :     Umschalten zwischen Produktion und Vertrieb
+*193
+1,17,80,23,4
+ESC  : Verlassen des Fensters  m i t  Abspeichern der Änderungen
+F2   : (UNDO) Verlassen des Fensters  o h n e  Abspeichern der Änderungen
+F1   : Hilfeaufruf
+F9   : Kurze Unternehmensstatistik
+*
+Qualifikation:  Produktion: a0 bis a4
+                Vertrieb:   b0 bis b5
+Gehalt:         Produktion: Stundenlohn
+                Vertrieb  : Monatsgehalt
+*
+Leistungsgrad    :  Richtwert = 100 %
+Alter            :  15 < x < 65
+Arbeitsstunden   :  Richtwert = 480 Stunden/Periode
+Abteilung/Stelle :  Einsatzgebiet des Mitarbeiters, Umschalten mit Space
+*
+Überstunden         : Angaben gelten nur bei Mitarbeitern des Personals
+Überstundenlohnquote: (nur a0..a4) Prozentualer Lohnzuwachs bei Überstunden
+
+Umschalten zwischen Ja/Nein bei sonstigen Werten mit der Leertaste (Space)
+*194
+1,17,80,23,1
+Die Statistik zum Unternehmen gibt einen Überblick über die wichtigsten
+Einsatzgebiete der Unternehmensmitarbeiter. Die Summenzeile enthält die
+aggregierten Werte des Produktions-  u n d  Vertriebsbereichs.
++ oder - : Umschalten zwischen Produktion und Vertrieb.
+*195
+1,17,80,23,2
+Sie können die Anzahl der verfügbaren Arbeitskräfte auf dem Arbeitsmarkt
+einstellen. Das System generiert dann automatisch eine entsprechende Muster-
+datei. Die Erfahrung hat gezeigt, daß es immer besser ist, einen kleinen
+Arbeitsmarkt zu wählen, auch wenn man mit 20 großen Unternehmen spielen
+sollte, da eine Ausweitung des Arbeitsmarktes schneller vorgenommen werden
+*
+kann, als eine Verringerung.
+
+Wenn Sie Ihren Schwerpunkt allerdings nicht auf den Personalbereich legen
+möchten, kann ein großer Arbeitsmarkt empfohlen werden, da dann zumindest
+in der Anfangsphase jeder gewünschte Mitarbeiter beschafft werden kann.
+*196
+1,17,80,23,2
+Hier stellen Sie die Entwicklung des Arbeitsmarktes ein. Eine gute Kon-
+junktur heißt, daß in den nächsten Perioden das Arbeitsangebot stark an-
+steigt.
+In den ersten Perioden wirkt sich eine schlechte Konjunktur nur wenig aus.
+Deshalt ist es zu empfehlen, hier eine geringe Konjunktur einzustellen.
+*
+197
+1,17,80,23,2
+Es werden die Tarifvereinbarungen eingegeben. Bezahlt ein Unternehmen
+tiefere Löhne als an Tarifen angegeben wird, so muß es nach der fol-
+genden Periodenfortschreibung die neuen Tarife bezahlen. (Analog bei
+den Arbeitsstunden.) Wichtig: Die Unternehmen sollten bei Änderung der
+Tarife über Mailing eine kurze Information erhalten.

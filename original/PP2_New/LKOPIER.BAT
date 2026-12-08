@@ -1,0 +1,2 @@
+xcopy ..\a\tpus\leiter.*
+

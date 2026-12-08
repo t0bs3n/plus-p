@@ -1,0 +1,6 @@
+I. PRODUKTIONSMENGEN
+
+Geplante Produktionsmengen pro Produktart
+Produkt A:  45000      Produkt B:  18000      Produkt C:   5000
+
+Produktionspr„ferenzordnung:  A  B  C   ( 1  2  3 )

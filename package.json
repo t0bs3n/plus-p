@@ -1,0 +1,20 @@
+{
+  "name": "plus-p",
+  "version": "2026.10.14",
+  "private": true,
+  "description": "PLUS-P, the 1990s business and HR simulation by Christian Scholz and Maria Scholz, reconstructed and playable again",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "build": "sh web/build.sh",
+    "server": "node server/main.ts",
+    "test:engine": "node engine/test/test_game.ts && node engine/test/test_index.ts && node engine/test/test_dismiss_undo.ts && node engine/data/validate_fields.ts",
+    "test:server": "sh server/test/run.sh",
+    "test:php": "sh php/test/run.sh"
+  },
+  "devDependencies": {
+    "esbuild": "0.23.1",
+    "playwright": "1.63.0"
+  }
+}

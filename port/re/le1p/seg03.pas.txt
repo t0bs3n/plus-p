@@ -1,0 +1,1434 @@
+
+PROC P3_1240  (ret ('near', 2), ends ~4ba7)
+    bloc_300 := 0
+    bloc_400 := 0
+    bloc_404 := 1
+    goto L_1264
+L_1260:
+    bloc_404 := (bloc_404 + 1)
+L_1264:
+    StrLoad(@loc_300)
+    StrConcat(@'─')
+    StrStore(@loc_517, @loc_300, 255)
+    StrLoad(@loc_400)
+    StrConcat(@'═')
+    StrStore(@loc_517, @loc_400, 255)
+    if bloc_404 <> 76 goto L_1260
+L_12bd:
+    StrL(sx((wG_a552 + 1)), (wG_a552 + 1), 0, @loc_100, 255)
+    if (wG_a552 + 1) >= 10 goto L_1318
+L_12ef:
+    StrLoad(@'0')
+    StrConcat(@loc_100)
+    StrStore(@loc_517, @loc_100, 255)
+L_1318:
+    StrL(sx(wG_a552), wG_a552, 0, @loc_200, 255)
+    if wG_a552 >= 10 goto L_135e
+L_1335:
+    StrLoad(@'0')
+    StrConcat(@loc_200)
+    StrStore(@loc_517, @loc_200, 255)
+L_135e:
+    StrL(0, bG_2dd7, 0, @loc_403, 2)
+    if bG_2dd7 >=u 10 goto L_13a5
+L_137d:
+    StrLoad(@'0')
+    StrConcat(@loc_403)
+    StrStore(@loc_517, @loc_403, 2)
+L_13a5:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╔════════════════════════════════╗', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ║ Jahresabschluß Spielperiode ', 0)
+    WriteStr(@loc_200, 0)
+    WriteStr(@' ║', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╟────────────────────────────────╢', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ║         Unternehmen ', 0)
+    WriteStr(@loc_403, 0)
+    WriteStr(@'         ║', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╚════════════════════════════════╝', 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_1487
+L_1483:
+    bloc_404 := (bloc_404 + 1)
+L_1487:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 5 goto L_1483
+L_149d:
+    WriteStr(@'ERÖFFNUNGSBILANZ zum Anfang der ', 0)
+    WriteStr(@loc_100, 0)
+    WriteStr(@' . Periode (in DM)', 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_14dc
+L_14d8:
+    bloc_404 := (bloc_404 + 1)
+L_14dc:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 3 goto L_14d8
+L_14f2:
+    WriteStr(@'Aktiva', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                                     1.1.', 0)
+    WriteStr(@loc_100, 0)
+    WriteStr(@'     1.1.', 0)
+    WriteStr(@loc_200, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Maschinenbestand Typ 1      ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_4615, wG_4613, wG_4611, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_48f8, wG_48f6, wG_48f4, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Maschinenbestand Typ 2      ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_461b, wG_4619, wG_4617, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_48fe, wG_48fc, wG_48fa, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Maschinenbestand Typ 3      ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_4621, wG_461f, wG_461d, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_4904, wG_4902, wG_4900, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Maschinenbestand Typ 4      ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_4627, wG_4625, wG_4623, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_490a, wG_4908, wG_4906, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Sachanlagen                  ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                        ', 0)
+    WriteReal(wG_462d, wG_462b, wG_4629, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_4910, wG_490e, wG_490c, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               langfristige FA             ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb11], wG_a768[bG_2dd7*4]^[0xb0f], wG_a768[bG_2dd7*4]^[0xb0d], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb11], wG_a7b8[bG_2dd7*4]^[0xb0f], wG_a7b8[bG_2dd7*4]^[0xb0d], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               mittelfristige FA           ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb0b], wG_a768[bG_2dd7*4]^[0xb09], wG_a768[bG_2dd7*4]^[0xb07], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb0b], wG_a7b8[bG_2dd7*4]^[0xb09], wG_a7b8[bG_2dd7*4]^[0xb07], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Finanzanlagen                  ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                      ', 0)
+    WriteReal(wG_4633, wG_4631, wG_462f, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_4916, wG_4914, wG_4912, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'        ANLAGEVERMÖGEN         ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (RG_4629 + RG_462f)
+    Rloc_417 := (RG_490c + RG_4912)
+    WriteStr(@'                      ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wloc_413, wloc_415, wloc_417, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Rohstoffe Typ 1             ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb41], wG_a768[bG_2dd7*4]^[0xb3f], wG_a768[bG_2dd7*4]^[0xb3d], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb41], wG_a7b8[bG_2dd7*4]^[0xb3f], wG_a7b8[bG_2dd7*4]^[0xb3d], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Rohstoffe Typ 2             ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb47], wG_a768[bG_2dd7*4]^[0xb45], wG_a768[bG_2dd7*4]^[0xb43], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb47], wG_a7b8[bG_2dd7*4]^[0xb45], wG_a7b8[bG_2dd7*4]^[0xb43], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Rohstoffe Typ 3             ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb4d], wG_a768[bG_2dd7*4]^[0xb4b], wG_a768[bG_2dd7*4]^[0xb49], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb4d], wG_a7b8[bG_2dd7*4]^[0xb4b], wG_a7b8[bG_2dd7*4]^[0xb49], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Rohstoffe Typ 4             ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb53], wG_a768[bG_2dd7*4]^[0xb51], wG_a768[bG_2dd7*4]^[0xb4f], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb53], wG_a7b8[bG_2dd7*4]^[0xb51], wG_a7b8[bG_2dd7*4]^[0xb4f], 10, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Betriebsstoffe Typ 1        ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb59], wG_a768[bG_2dd7*4]^[0xb57], wG_a768[bG_2dd7*4]^[0xb55], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb59], wG_a7b8[bG_2dd7*4]^[0xb57], wG_a7b8[bG_2dd7*4]^[0xb55], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Betriebsstoffe Typ 2        ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb5f], wG_a768[bG_2dd7*4]^[0xb5d], wG_a768[bG_2dd7*4]^[0xb5b], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb5f], wG_a7b8[bG_2dd7*4]^[0xb5d], wG_a7b8[bG_2dd7*4]^[0xb5b], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Betriebsstoffe Typ 3        ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb65], wG_a768[bG_2dd7*4]^[0xb63], wG_a768[bG_2dd7*4]^[0xb61], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb65], wG_a7b8[bG_2dd7*4]^[0xb63], wG_a7b8[bG_2dd7*4]^[0xb61], 10, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Fertigerzeugnisse Typ A     ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb6b], wG_a768[bG_2dd7*4]^[0xb69], wG_a768[bG_2dd7*4]^[0xb67], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb6b], wG_a7b8[bG_2dd7*4]^[0xb69], wG_a7b8[bG_2dd7*4]^[0xb67], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Fertigerzeugnisse Typ B     ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb71], wG_a768[bG_2dd7*4]^[0xb6f], wG_a768[bG_2dd7*4]^[0xb6d], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb71], wG_a7b8[bG_2dd7*4]^[0xb6f], wG_a7b8[bG_2dd7*4]^[0xb6d], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Fertigerzeugnisse Typ C     ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb77], wG_a768[bG_2dd7*4]^[0xb75], wG_a768[bG_2dd7*4]^[0xb73], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb77], wG_a7b8[bG_2dd7*4]^[0xb75], wG_a7b8[bG_2dd7*4]^[0xb73], 10, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Handelsware Typ 1           ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbb3], wG_a768[bG_2dd7*4]^[0xbb1], wG_a768[bG_2dd7*4]^[0xbaf], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xbb3], wG_a7b8[bG_2dd7*4]^[0xbb1], wG_a7b8[bG_2dd7*4]^[0xbaf], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Handelsware Typ 2           ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbb9], wG_a768[bG_2dd7*4]^[0xbb7], wG_a768[bG_2dd7*4]^[0xbb5], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xbb9], wG_a7b8[bG_2dd7*4]^[0xbb7], wG_a7b8[bG_2dd7*4]^[0xbb5], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Handelsware Typ 3           ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbbf], wG_a768[bG_2dd7*4]^[0xbbd], wG_a768[bG_2dd7*4]^[0xbbb], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xbbf], wG_a7b8[bG_2dd7*4]^[0xbbd], wG_a7b8[bG_2dd7*4]^[0xbbb], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Vorratsvermögen                ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := ((RG_4635 + RG_463b) + RG_4641)
+    Rloc_417 := ((RG_4918 + RG_491e) + RG_4924)
+    WriteStr(@'                      ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wloc_413, wloc_415, wloc_417, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Forderungen', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'    Ford. aus Lief. u. Leist.             ', 0)
+    WriteReal(wG_464b, wG_4649, wG_4647, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_492e, wG_492c, wG_492a, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Guthaben (ges. Kündigung)   ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb05], wG_a768[bG_2dd7*4]^[0xb03], wG_a768[bG_2dd7*4]^[0xb01], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb05], wG_a7b8[bG_2dd7*4]^[0xb03], wG_a7b8[bG_2dd7*4]^[0xb01], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Wertpapiere (einperiodig)   ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xb17], wG_a768[bG_2dd7*4]^[0xb15], wG_a768[bG_2dd7*4]^[0xb13], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xb17], wG_a7b8[bG_2dd7*4]^[0xb15], wG_a7b8[bG_2dd7*4]^[0xb13], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Kassenbestand               ', 0)
+    WriteEnd(@G_2eee)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbdd], wG_a768[bG_2dd7*4]^[0xbdb], wG_a768[bG_2dd7*4]^[0xbd9], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xbdd], wG_a7b8[bG_2dd7*4]^[0xbdb], wG_a7b8[bG_2dd7*4]^[0xbd9], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Flüssige Mittel                ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                      ', 0)
+    WriteReal(wG_4651, wG_464f, wG_464d, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_4934, wG_4932, wG_4930, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'        UMLAUFVERMÖGEN         ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := ((RG_a768[bG_2dd7*4]^[0xbd3] + Rloc_411) + RG_464d)
+    Rloc_417 := ((RG_a7b8[bG_2dd7*4]^[0xbd3] + Rloc_417) + RG_4930)
+    WriteStr(@'                      ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wloc_413, wloc_415, wloc_417, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'                                                     ', 0)
+    WriteReal(wG_4657, wG_4655, wG_4653, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_493a, wG_4938, wG_4936, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_400, 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_2727
+L_2723:
+    bloc_404 := (bloc_404 + 1)
+L_2727:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 5 goto L_2723
+L_273d:
+    WriteStr(@'Passiva', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                                    1.1.', 0)
+    WriteStr(@loc_100, 0)
+    WriteStr(@'     1.1.', 0)
+    WriteStr(@loc_200, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Gezeichnetes Kapital       ', 0)
+    WriteReal(wG_465d, wG_465b, wG_4659, 11, 2)
+    WriteStr(@'            ', 0)
+    WriteReal(wG_4940, wG_493e, wG_493c, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Gewinnrücklagen             ', 0)
+    WriteReal(wG_4663, wG_4661, wG_465f, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_4946, wG_4944, wG_4942, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Gewinn                      ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xcb7], wG_a768[bG_2dd7*4]^[0xcb5], wG_a768[bG_2dd7*4]^[0xcb3], 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xcb7], wG_a7b8[bG_2dd7*4]^[0xcb5], wG_a7b8[bG_2dd7*4]^[0xcb3], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Verlustvortrag              ', 0)
+    WriteReal(wG_4669, wG_4667, wG_4665, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_494c, wG_494a, wG_4948, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Eigenkapital           ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (((RG_a768[bG_2dd7*4]^[0xbeb] + RG_a768[bG_2dd7*4]^[0xbf1]) + RG_a768[bG_2dd7*4]^[0xcb3]) - RG_4665)
+    Rloc_417 := (((RG_a7b8[bG_2dd7*4]^[0xbeb] + RG_a7b8[bG_2dd7*4]^[0xbf1]) + RG_a768[bG_2dd7*4]^[0xcb3]) - RG_4948)
+    WriteStr(@'                              ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wloc_413, wloc_415, wloc_417, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'               langfristige Kredite        ', 0)
+    WriteReal(wG_466f, wG_466d, wG_466b, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_4952, wG_4950, wG_494e, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               mittelfristige Kredite      ', 0)
+    WriteReal(wG_4675, wG_4673, wG_4671, 10, 2)
+    WriteStr(@'             ', 0)
+    WriteReal(wG_4958, wG_4956, wG_4954, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Überbrückungskred.(einper.)', 0)
+    WriteReal(wG_467b, wG_4679, wG_4677, 11, 2)
+    WriteStr(@'            ', 0)
+    WriteReal(wG_495e, wG_495c, wG_495a, 11, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Verbindl.aus Lief.u.Leist. ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xc01], wG_a768[bG_2dd7*4]^[0xbff], wG_a768[bG_2dd7*4]^[0xbfd], 11, 2)
+    WriteStr(@'            ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[0xc01], wG_a7b8[bG_2dd7*4]^[0xbff], wG_a7b8[bG_2dd7*4]^[0xbfd], 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'Verbindlichkeiten      ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                              ', 0)
+    WriteReal(wG_4681, wG_467f, wG_467d, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_4964, wG_4962, wG_4960, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'                                                     ', 0)
+    WriteReal(wG_4687, wG_4685, wG_4683, 11, 2)
+    WriteChar(32, 0)
+    WriteReal(wG_496a, wG_4968, wG_4966, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_400, 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_2d87
+L_2d83:
+    bloc_404 := (bloc_404 + 1)
+L_2d87:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 5 goto L_2d83
+L_2d9d:
+    WriteStr(@'GEWINN- UND VERLUSTRECHNUNG', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'DER ', 0)
+    WriteLong(sx(wG_a552), wG_a552, 0)
+    WriteStr(@'. SPIELPERIODE (in DM)', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@' - Gesamtkostenverfahren -', 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_2e21
+L_2e1d:
+    bloc_404 := (bloc_404 + 1)
+L_2e21:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 3 goto L_2e1d
+L_2e37:
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'1. Umsatzerlöse           ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (LG_a768[bG_2dd7*4]^[0x6b2] * RG_a768[bG_2dd7*4]^[0xa08])
+    WriteStr(@'Erlös aus Produkt A        ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    Rloc_411 := (LG_a768[bG_2dd7*4]^[0x6b6] * RG_a768[bG_2dd7*4]^[0xa0e])
+    WriteStr(@'                          Erlös aus Produkt B        ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    Rloc_411 := (LG_a768[bG_2dd7*4]^[0x6ba] * RG_a768[bG_2dd7*4]^[0xa14])
+    WriteStr(@'                          Erlös aus Produkt C        ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Summe                                              ', 0)
+    WriteReal(wG_4693, wG_4691, wG_468f, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'2. Lagerbestandsänderung  ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (RG_a768[bG_2dd7*4]^[0xb79] - RG_a768[bG_2dd7*4]^[0xc6f])
+    WriteStr(@'Fertigerzeugnis A          ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'   an Fertigerzeugnissen  ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (RG_a768[bG_2dd7*4]^[0xb7f] - RG_a768[bG_2dd7*4]^[0xc75])
+    WriteStr(@'Fertigerzeugnis B          ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    Rloc_411 := (RG_a768[bG_2dd7*4]^[0xb85] - RG_a768[bG_2dd7*4]^[0xc7b])
+    WriteStr(@'                          Fertigerzeugnis C          ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Summe                                              ', 0)
+    WriteReal(wG_4699, wG_4697, wG_4695, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'3. sonst. betr. Erträge   ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Skontoertrag                            ', 0)
+    WriteReal(wG_469f, wG_469d, wG_469b, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'4. Materialaufwand        ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Rohstoff 1                 ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xc37], wG_a768[bG_2dd7*4]^[0xc35], wG_a768[bG_2dd7*4]^[0xc33], 10, 2)
+    WriteLn(@G_2eee)
+    bloc_404 := 2
+    goto L_3392
+L_338e:
+    bloc_404 := (bloc_404 + 1)
+L_3392:
+    WriteStr(@'                          Rohstoff ', 0)
+    WriteLong(0, bloc_404, 0)
+    WriteStr(@'                 ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc31], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc2f], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc2d], 10, 2)
+    WriteLn(@G_2eee)
+    if bloc_404 = 4 goto L_3420
+L_341d:
+    goto L_338e
+L_3420:
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_343a
+L_3436:
+    bloc_404 := (bloc_404 + 1)
+L_343a:
+    WriteStr(@'                          Betriebsstoff ', 0)
+    WriteLong(0, bloc_404, 0)
+    WriteStr(@'            ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc4f], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc4d], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xc4b], 10, 2)
+    WriteLn(@G_2eee)
+    if bloc_404 = 3 goto L_34c8
+L_34c5:
+    goto L_3436
+L_34c8:
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_34e2
+L_34de:
+    bloc_404 := (bloc_404 + 1)
+L_34e2:
+    WriteStr(@'                          Handelsware ', 0)
+    WriteLong(0, bloc_404, 0)
+    WriteStr(@'              ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xbbf], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xbbd], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xbbb], 10, 2)
+    WriteLn(@G_2eee)
+    if bloc_404 = 3 goto L_3570
+L_356d:
+    goto L_34de
+L_3570:
+    WriteStr(@'               Summe                                              ', 0)
+    WriteReal(wG_46a5, wG_46a3, wG_46a1, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'5. Personalaufwand        ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Beschaffungskosten         ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x9e0], wG_a768[bG_2dd7*4]^[0x9de], wG_a768[bG_2dd7*4]^[0x9dc], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Entwicklungskosten         ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x9e6], wG_a768[bG_2dd7*4]^[0x9e4], wG_a768[bG_2dd7*4]^[0x9e2], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Freisetzungskosten         ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x9ec], wG_a768[bG_2dd7*4]^[0x9ea], wG_a768[bG_2dd7*4]^[0x9e8], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Verwaltungskosten          ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xa04], wG_a768[bG_2dd7*4]^[0xa02], wG_a768[bG_2dd7*4]^[0xa00], 10, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Fert.kosten                ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x9f8], wG_a768[bG_2dd7*4]^[0x9f6], wG_a768[bG_2dd7*4]^[0x9f4], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Summe                                              ', 0)
+    WriteReal(wG_46ab, wG_46a9, wG_46a7, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'6. Abschreibungen         ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'auf Maschinen                           ', 0)
+    WriteReal(wG_46b1, wG_46af, wG_46ad, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'7. sonst. betr. Aufwand   ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Verschrottungskosten       ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x6fa], wG_a768[bG_2dd7*4]^[0x6f8], wG_a768[bG_2dd7*4]^[0x6f6], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Lagerkosten                ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x71e], wG_a768[bG_2dd7*4]^[0x71c], wG_a768[bG_2dd7*4]^[0x71a], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Instandhaltungskosten      ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x718], wG_a768[bG_2dd7*4]^[0x716], wG_a768[bG_2dd7*4]^[0x714], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Marktforschungskosten      ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xaed], wG_a768[bG_2dd7*4]^[0xaeb], wG_a768[bG_2dd7*4]^[0xae9], 10, 2)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_3962
+L_395e:
+    bloc_404 := (bloc_404 + 1)
+L_3962:
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Aufw. f. Komm.pol. Erz. ', 0)
+    WriteChar((bloc_404 + 0x40), 0)
+    WriteStr(@'  ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa36], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa34], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa32], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Aufw. f. Prod.pol. Erz. ', 0)
+    WriteChar((bloc_404 + 0x40), 0)
+    WriteStr(@'  ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xab1], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xaaf], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xaad], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Aufw. f. Distr.pol. Erz.', 0)
+    WriteChar((bloc_404 + 0x40), 0)
+    WriteStr(@'  ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa75], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa73], wG_a768[bG_2dd7*4]^[bloc_404*6 + 0xa71], 10, 2)
+    WriteLn(@G_2eee)
+    if bloc_404 = 3 goto L_3b1c
+L_3b19:
+    goto L_395e
+L_3b1c:
+    WriteLn(@G_2eee)
+    WriteStr(@'                          Skontoaufwand              ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xc91], wG_a768[bG_2dd7*4]^[0xc8f], wG_a768[bG_2dd7*4]^[0xc8d], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'               Summe                                              ', 0)
+    WriteReal(wG_46b7, wG_46b5, wG_46b3, 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'8. Zinserträge                ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                    ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xc8b], wG_a768[bG_2dd7*4]^[0xc89], wG_a768[bG_2dd7*4]^[0xc87], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'9. Zinsaufwendungen           ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                    ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xc85], wG_a768[bG_2dd7*4]^[0xc83], wG_a768[bG_2dd7*4]^[0xc81], 10, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'10. Ergebnis der gewöhnlichen ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Geschäftstätigkeit                 ', 0)
+    WriteReal((RG_a768[bG_2dd7*4]^[0xbf7] + RG_a768[bG_2dd7*4]^[0xca5]), 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'11. Außerord. Aufwand     ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Forderungsausfall                      ', 0)
+    P5_3840(bG_2dd7, wss:0006[warg_4])
+    WriteReal((RG_a768[bG_2dd7*4]^[0xca5] + {hiword(P5_3840()):P5_3840().w1:P5_3840()}), 11, 2)
+    WriteLn(@G_2eee)
+    P5_3840(bG_2dd7, wss:0006[warg_4])
+    if {hiword(P5_3840()):P5_3840().w1:P5_3840()} = 0 goto L_3e76
+L_3e22:
+    WriteStr(@'    Außerord Ertrag       ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'Sonderzahlung                          ', 0)
+    P5_3840(bG_2dd7, wss:0006[warg_4])
+    WriteReal(hiword(P5_3840()), P5_3840().w1, P5_3840(), 11, 2)
+    WriteLn(@G_2eee)
+L_3e76:
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'    Jahresüberschuß           ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                   ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbfb], wG_a768[bG_2dd7*4]^[0xbf9], wG_a768[bG_2dd7*4]^[0xbf7], 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_400, 0)
+    WriteLn(@G_2eee)
+    wG_2dc4 := wG_a768[bG_2dd7*4]^[0xbdf]
+    wG_2dc6 := wG_a768[bG_2dd7*4]^[0xbe1]
+    wG_2dc8 := wG_a768[bG_2dd7*4]^[0xbe3]
+    wG_2dca := wG_a7b8[bG_2dd7*4]^[0xbdf]
+    wG_2dcc := wG_a7b8[bG_2dd7*4]^[0xbe1]
+    wG_2dce := wG_a7b8[bG_2dd7*4]^[0xbe3]
+    if RG_2dca <> RG_2dc4 goto L_4006
+L_3f96:
+    if RG_2dc4 <> 0 goto L_3ff4
+L_3fae:
+    Rloc_40a := (RG_a768[bG_2dd7*4]^[0xbf7] * RG_9ff5)
+    goto L_4006
+L_3ff4:
+    wloc_40a := 0
+    wloc_408 := 0
+    wloc_406 := 0
+L_4006:
+    if RG_2dca > RG_2dc4 goto L_4027
+L_4024:
+    goto L_4120
+L_4027:
+    if RG_2dc4 <= 0 goto L_407b
+L_403f:
+    RG_2dc4 := (RG_2dca - RG_2dc4)
+    wloc_40a := 0
+    wloc_408 := 0
+    wloc_406 := 0
+    goto L_4120
+L_407b:
+    wG_2dc4 := wG_2dca
+    wG_2dc6 := wG_2dcc
+    wG_2dc8 := wG_2dce
+    if RG_a768[bG_2dd7*4]^[0xbf7] <= RG_2dca goto L_4120
+L_40cb:
+    Rloc_40a := ((RG_a768[bG_2dd7*4]^[0xbf7] - RG_2dca) * RG_9ff5)
+L_4120:
+    if RG_2dca >= RG_2dc4 goto L_4162
+L_413e:
+    wG_2dc4 := 0
+    wG_2dc6 := 0
+    wG_2dc8 := 0
+    wloc_40a := 0
+    wloc_408 := 0
+    wloc_406 := 0
+L_4162:
+    WriteStr(@'    Verlustvortrag            ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                   ', 0)
+    WriteReal(wG_2dc8, wG_2dc6, wG_2dc4, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'    zu versteuerndes Einkommen', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := (RG_a768[bG_2dd7*4]^[0xbf7] - RG_2dc4)
+    WriteStr(@'                                   ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'    Steuern                   ', 0)
+    WriteEnd(@G_2eee)
+    WriteStr(@'                                   ', 0)
+    WriteReal(wloc_406, wloc_408, wloc_40a, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_300, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'    Bilanzgewinn              ', 0)
+    WriteEnd(@G_2eee)
+    Rloc_411 := ((RG_a768[bG_2dd7*4]^[0xbf7] - RG_2dc4) - Rloc_40a)
+    WriteStr(@'                                   ', 0)
+    WriteReal(wloc_40d, wloc_40f, wloc_411, 11, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@loc_400, 0)
+    WriteLn(@G_2eee)
+    bloc_404 := 1
+    goto L_43a2
+L_439e:
+    bloc_404 := (bloc_404 + 1)
+L_43a2:
+    WriteLn(@G_2eee)
+    if bloc_404 <> 5 goto L_439e
+L_43b8:
+    if bG_a768[bG_2dd7*4]^[0xcb2] = 0 goto L_43db
+L_43d8:
+    goto L_4ba3
+L_43db:
+    if ((RG_46ef + RG_46f5) + RG_46fb) <> 0 goto L_4430
+L_442d:
+    goto L_4ba3
+L_4430:
+    WriteStr(@'            ¥***  S e l b s t k o s t e n  in der letzten Periode ***¥', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                       Produkt A          Produkt B          Produkt C', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Mat.EK          : ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_44aa
+L_44a6:
+    bloc_404 := (bloc_404 + 1)
+L_44aa:
+    WriteReal(wG_46ff[bloc_404*6], wG_46fd[bloc_404*6], wG_46fb[bloc_404*6], 10, 2)
+    WriteStr(@'         ', 0)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_44a6
+L_44fb:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Mat GK  ', 0)
+    WriteReal(wG_4753, wG_4751, wG_474f, 7, 2)
+    WriteStr(@' : ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_4551
+L_454d:
+    bloc_404 := (bloc_404 + 1)
+L_4551:
+    WriteReal((RG_46fb[bloc_404*6] * RG_474f), 10, 2)
+    WriteStr(@'         ', 0)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_454d
+L_45b6:
+    WriteLn(@G_2eee)
+    WriteStr(@'                   ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_45eb
+L_45e7:
+    bloc_404 := (bloc_404 + 1)
+L_45eb:
+    WriteStr(@'    -------', 0)
+    WriteReal((RG_46fb[bloc_404*6] + (RG_46fb[bloc_404*6] * RG_474f)), 8, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 = 3 goto L_4684
+L_4681:
+    goto L_45e7
+L_4684:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Fert.EK         : ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_46c8
+L_46c4:
+    bloc_404 := (bloc_404 + 1)
+L_46c8:
+    WriteReal(wG_4711[bloc_404*6], wG_470f[bloc_404*6], wG_470d[bloc_404*6], 10, 2)
+    WriteStr(@'         ', 0)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_46c4
+L_4719:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Fert GK ', 0)
+    WriteReal(wG_4759, wG_4757, wG_4755, 5, 2)
+    WriteStr(@'   : ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_476f
+L_476b:
+    bloc_404 := (bloc_404 + 1)
+L_476f:
+    WriteReal((RG_470d[bloc_404*6] * RG_4755), 10, 2)
+    WriteStr(@'         ', 0)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_476b
+L_47d4:
+    WriteLn(@G_2eee)
+    WriteStr(@'                   ', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_4809
+L_4805:
+    bloc_404 := (bloc_404 + 1)
+L_4809:
+    WriteStr(@'    -------', 0)
+    WriteReal((RG_470d[bloc_404*6] + (RG_470d[bloc_404*6] * RG_4755)), 8, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 = 3 goto L_48a2
+L_489f:
+    goto L_4805
+L_48a2:
+    WriteLn(@G_2eee)
+    WriteStr(@'                               -------            -------            -------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Herstellkosten  :', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_48f2
+L_48ee:
+    bloc_404 := (bloc_404 + 1)
+L_48f2:
+    WriteStr(@'         ', 0)
+    WriteReal(wG_46db[bloc_404*6], wG_46d9[bloc_404*6], wG_46d7[bloc_404*6], 10, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_48ee
+L_4943:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Vertrieb', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_4987
+L_4983:
+    bloc_404 := (bloc_404 + 1)
+L_4987:
+    WriteStr(@'         ', 0)
+    WriteReal((RG_471f[bloc_404*6] + (RG_471f[bloc_404*6] * RG_4761)), 10, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 = 3 goto L_4a20
+L_4a1d:
+    goto L_4983
+L_4a20:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Verwaltung ', 0)
+    WriteReal(wG_475f, wG_475d, wG_475b, 5, 2)
+    WriteChar(58, 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_4a73
+L_4a6f:
+    bloc_404 := (bloc_404 + 1)
+L_4a73:
+    WriteStr(@'       ', 0)
+    WriteReal((RG_46d7[bloc_404*6] * RG_475b), 10, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_4a6f
+L_4ad8:
+    WriteLn(@G_2eee)
+    WriteStr(@'                               -------            -------            -------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Selbstkosten   :', 0)
+    WriteEnd(@G_2eee)
+    bloc_404 := 1
+    goto L_4b28
+L_4b24:
+    bloc_404 := (bloc_404 + 1)
+L_4b28:
+    WriteStr(@'         ', 0)
+    WriteReal(wG_46ed[bloc_404*6], wG_46eb[bloc_404*6], wG_46e9[bloc_404*6], 10, 2)
+    WriteEnd(@G_2eee)
+    if bloc_404 <> 3 goto L_4b24
+L_4b79:
+    WriteLn(@G_2eee)
+    WriteStr(@'                               =======            =======            =======', 0)
+    WriteLn(@G_2eee)
+L_4ba3:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P3_53d2  (ret ('near', 2), ends ~6c99)
+    if bG_a768[bG_2dd7*4]^[0xcb2] = 0 goto L_5403
+L_5400:
+    goto L_6c95
+L_5403:
+    wloc_a := G_a768[bG_2dd7*4]^
+    wloc_8 := G_a768[bG_2dd7*4]^seg
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                      Produkt A      Produkt B       Produkt C', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'                    -------------------------------------------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Produktion  (Stck)', 0)
+    WriteEnd(@G_2eee)
+    bG_2dd6 := 1
+    goto L_549b
+L_5497:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_549b:
+    WriteLong(wG_a768[bG_2dd7*4]^[bG_2dd6*4 + 0x6e8], wG_a768[bG_2dd7*4]^[bG_2dd6*4 + 0x6e6], 12)
+    WriteEnd(@G_2eee)
+    if bG_2dd6 <> 3 goto L_5497
+L_54f0:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                      ¥***  L a g e r r a u m   ***¥', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                  m²/ME       ME       Lagerbedarf        Summe', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  ─────────────────────────────────────────────────────────────', 0)
+    WriteLn(@G_2eee)
+    bG_2dd6 := 1
+    goto L_55a6
+L_55a2:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_55a6:
+    WriteLn(@G_2eee)
+    WriteStr(@'   Produkt ', 0)
+    WriteEnd(@G_2eee)
+    if bG_2dd6 <> 1 goto L_55f1
+L_55d7:
+    WriteChar(65, 0)
+    WriteEnd(@G_2eee)
+    goto L_562b
+L_55f1:
+    if bG_2dd6 <> 2 goto L_560f
+L_55f5:
+    WriteChar(66, 0)
+    WriteEnd(@G_2eee)
+    goto L_562b
+L_560f:
+    if bG_2dd6 <> 3 goto L_562b
+L_5613:
+    WriteChar(67, 0)
+    WriteEnd(@G_2eee)
+L_562b:
+    WriteStr(@'      : ', 0)
+    WriteReal(wG_9c90[bG_2dd6*65], wG_9c8e[bG_2dd6*65], wG_9c8c[bG_2dd6*65], 4, 2)
+    WriteStr(@' * ', 0)
+    WriteLong(wloc_a^[bG_2dd6*8 + 0x678], wloc_a^[bG_2dd6*8 + 0x676], 10)
+    WriteStr(@'   ', 0)
+    WriteReal((RG_9c8c[bG_2dd6*65] * Lloc_a^[bG_2dd6*8 + 0x676]), 10, 0)
+    WriteEnd(@G_2eee)
+    if bG_2dd6 = 3 goto L_5712
+L_570f:
+    goto L_55a2
+L_5712:
+    WriteStr(@'      ', 0)
+    WriteReal((((Lloc_a^[0x67e] * RG_9ccd) + (Lloc_a^[0x686] * RG_9d0e)) + (Lloc_a^[0x68e] * RG_9d4f)), 10, 0)
+    WriteLn(@G_2eee)
+    Rloc_6 := {((wloc_a^[0x660] +c+ wloc_a^[0x66c]) +c+ wloc_a^[0x678]):(wloc_a^[0x65e] + wloc_a^[0x66a] + wloc_a^[0x676])}
+    WriteStr(@'   Betriebstoffe  : ', 0)
+    WriteReal(wG_9e2d[bG_2dd6*6], wG_9e2b[bG_2dd6*6], wG_9e29[bG_2dd6*6], 4, 2)
+    WriteStr(@' * ', 0)
+    WriteReal(wloc_2, wloc_4, wloc_6, 10, 0)
+    WriteStr(@'   ', 0)
+    WriteReal((RG_9e29[bG_2dd6*6] * Rloc_6), 10, 0)
+    WriteLn(@G_2eee)
+    bG_2dd6 := 1
+    goto L_58b5
+L_58b1:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_58b5:
+    WriteLn(@G_2eee)
+    WriteStr(@'   Rohstoff ', 0)
+    WriteLong(0, bG_2dd6, 0)
+    WriteStr(@'     : ', 0)
+    WriteReal(wG_9d97[bG_2dd6*32], wG_9d95[bG_2dd6*32], wG_9d93[bG_2dd6*32], 4, 2)
+    WriteStr(@' * ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[bG_2dd6*26 + 0x5e0], wG_a768[bG_2dd7*4]^[bG_2dd6*26 + 0x5de], wG_a768[bG_2dd7*4]^[bG_2dd6*26 + 0x5dc], 10, 0)
+    WriteEnd(@G_2eee)
+    if bG_2dd6 = 4 goto L_5980
+L_597d:
+    goto L_58b1
+L_5980:
+    Rloc_6 := (((RG_a768[bG_2dd7*4]^[0x5f6] * RG_9db3) + (RG_a768[bG_2dd7*4]^[0x610] * RG_9dd3)) + (RG_a768[bG_2dd7*4]^[0x62a] * RG_9df3))
+    WriteStr(@'      ', 0)
+    WriteReal(wloc_2, wloc_4, wloc_6, 10, 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'            Lagerbedarf :             ', 0)
+    WriteReal(wG_47ad, wG_47ab, wG_47a9, 12, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'            Lagergröße  :             ', 0)
+    WriteReal(wG_47a7, wG_47a5, wG_47a3, 12, 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    if RG_a768[bG_2dd7*4]^[0x71a] > 0 goto L_5b29
+L_5b26:
+    goto L_5bde
+L_5b29:
+    WriteStr(@'    Da die Größe der eigenen Lager für die Bestände nicht ausreichte,', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'    mußten ', 0)
+    WriteReal((RG_47a9 - RG_47a3), 12, 0)
+    WriteStr(@' m²Lagerraum angemietet werden.', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'    Mietlagerkosten : ', 0)
+    WriteReal(wG_9e57, wG_9e55, wG_9e53, 4, 2)
+    WriteStr(@' pro qm', 0)
+    WriteLn(@G_2eee)
+L_5bde:
+    WriteLn(@G_2eee)
+    WriteStr(@'    ---» Lagerkosten ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0x71e], wG_a768[bG_2dd7*4]^[0x71c], wG_a768[bG_2dd7*4]^[0x71a], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                          ¥***  Rohstofflager  ***¥', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    bG_2dd6 := 1
+    goto L_5c8b
+L_5c87:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_5c8b:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Rohstoff ', 0)
+    WriteLong(0, bG_2dd6, 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  alter Bestand   ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5e0], wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5de], wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5dc], 8, 0)
+    WriteStr(@' Stck      ', 0)
+    WriteStr(@'                  ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb3b], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb39], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb37], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Liefermenge   + ', 0)
+    WriteLong(wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5ea], wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5e8], 8)
+    WriteStr(@' Stck      ', 0)
+    WriteStr(@'                + ', 0)
+    WriteReal((LG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5e8] * RG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5ec]), 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Verbrauch     - ', 0)
+    WriteReal(wloc_a^[bG_2dd6*26 + 0x5e6], wloc_a^[bG_2dd6*26 + 0x5e4], wloc_a^[bG_2dd6*26 + 0x5e2], 8, 0)
+    WriteStr(@' Stck      ', 0)
+    WriteStr(@'                - ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xc31], wloc_a^[bG_2dd6*6 + 0xc2f], wloc_a^[bG_2dd6*6 + 0xc2d], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  ----------------------------            --------------------------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Bestand       = ', 0)
+    WriteReal(wloc_a^[bG_2dd6*26 + 0x5e0], wloc_a^[bG_2dd6*26 + 0x5de], wloc_a^[bG_2dd6*26 + 0x5dc], 8, 0)
+    WriteStr(@' Stck      ', 0)
+    WriteStr(@'                  ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xb3b], wloc_a^[bG_2dd6*6 + 0xb39], wloc_a^[bG_2dd6*6 + 0xb37], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Das alte Preisangebot = ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5f0], wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5ee], wG_a7b8[bG_2dd7*4]^[bG_2dd6*26 + 0x5ec], 6, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  ist der für die Zugänge bezahlte Preis.', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Bestellung         = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*26 + 0x5da], wloc_a^[bG_2dd6*26 + 0x5d8], 8)
+    WriteStr(@' Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  neues Preisangebot = ', 0)
+    WriteReal(wloc_a^[bG_2dd6*26 + 0x5f0], wloc_a^[bG_2dd6*26 + 0x5ee], wloc_a^[bG_2dd6*26 + 0x5ec], 6, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    if bG_2dd6 = 4 goto L_6146
+L_6143:
+    goto L_5c87
+L_6146:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Wertmäßiger Zugang an Rohstoffen = ', 0)
+    WriteReal(wloc_a^[0xc31], wloc_a^[0xc2f], wloc_a^[0xc2d], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                        ¥***  Betriebsstofflager  ***¥', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    bG_2dd6 := 1
+    goto L_61ed
+L_61e9:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_61ed:
+    WriteStr(@'Betriebsstoff ', 0)
+    WriteLong(0, bG_2dd6, 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  alter Bestand    ', 0)
+    WriteLong(wG_a7b8[bG_2dd7*4]^[bG_2dd6*12 + 0x654], wG_a7b8[bG_2dd7*4]^[bG_2dd6*12 + 0x652], 8)
+    WriteStr(@'                             ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb53], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb51], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb4f], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Bestellmenge   + ', 0)
+    WriteLong(wloc_a^[bG_2dd6*12 + 0x650], wloc_a^[bG_2dd6*12 + 0x64e], 8)
+    WriteStr(@'                           + ', 0)
+    WriteReal((Lloc_a^[bG_2dd6*12 + 0x64e] * RG_9e17[bG_2dd6*6]), 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Verbrauch      - ', 0)
+    WriteLong(wloc_a^[bG_2dd6*12 + 0x658], wloc_a^[bG_2dd6*12 + 0x656], 8)
+    WriteStr(@'                           - ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xc4f], wloc_a^[bG_2dd6*6 + 0xc4d], wloc_a^[bG_2dd6*6 + 0xc4b], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  --------------------------         ----------------------------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Bestand        = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*12 + 0x654], wloc_a^[bG_2dd6*12 + 0x652], 8)
+    WriteStr(@'                           = ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xb53], wloc_a^[bG_2dd6*6 + 0xb51], wloc_a^[bG_2dd6*6 + 0xb4f], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Preis  = ', 0)
+    WriteReal(wG_9e1b[bG_2dd6*6], wG_9e19[bG_2dd6*6], wG_9e17[bG_2dd6*6], 3, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Preismittel = ', 0)
+    WriteReal(wG_44f4[bG_2dd6*6], wG_44f2[bG_2dd6*6], wG_44f0[bG_2dd6*6], 3, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    if bG_2dd6 = 3 goto L_6570
+L_656d:
+    goto L_61e9
+L_6570:
+    WriteLn(@G_2eee)
+    WriteStr(@'  Wertmäßiger Zugang an Betriebsstoffen = ', 0)
+    WriteReal(wloc_a^[0xc4f], wloc_a^[0xc4d], wloc_a^[0xc4b], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                        ¥***  Fertigprodukt - Lager  ***¥', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    bG_2dd6 := 1
+    goto L_6608
+L_6604:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_6608:
+    WriteStr(@'  Produkt ', 0)
+    WriteChar((bG_2dd6 + 0x40), 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  alter Bestand            ', 0)
+    WriteLong(wG_a7b8[bG_2dd7*4]^[bG_2dd6*8 + 0x678], wG_a7b8[bG_2dd7*4]^[bG_2dd6*8 + 0x676], 8)
+    WriteStr(@' Stck     ', 0)
+    WriteStr(@'    =  ', 0)
+    WriteReal(wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb65], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb63], wG_a7b8[bG_2dd7*4]^[bG_2dd6*6 + 0xb61], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Produktion             + ', 0)
+    WriteLong(wloc_a^[bG_2dd6*4 + 0x6e8], wloc_a^[bG_2dd6*4 + 0x6e6], 8)
+    WriteStr(@' Stck     ', 0)
+    WriteStr(@'    =  ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xb77], wloc_a^[bG_2dd6*6 + 0xb75], wloc_a^[bG_2dd6*6 + 0xb73], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Hw.-Bestellmenge       + ', 0)
+    WriteLong(wloc_a^[bG_2dd6*4 + 0x694], wloc_a^[bG_2dd6*4 + 0x692], 8)
+    WriteStr(@' Stck     ', 0)
+    WriteStr(@'       ', 0)
+    WriteReal((RG_9e3b[bG_2dd6*6] * Lloc_a^[bG_2dd6*4 + 0x692]), 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Abgänge                - ', 0)
+    WriteLong(wloc_a^[bG_2dd6*4 + 0xb89], wloc_a^[bG_2dd6*4 + 0xb87], 8)
+    WriteStr(@' Stck     ', 0)
+    WriteStr(@'    =  ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xc6d], wloc_a^[bG_2dd6*6 + 0xc6b], wloc_a^[bG_2dd6*6 + 0xc69], 12, 2)
+    WriteLn(@G_2eee)
+    WriteStr(@'  --------------------------------------------------------------', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Bestand            = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*8 + 0x678], wloc_a^[bG_2dd6*8 + 0x676], 8)
+    WriteStr(@' Stck  ', 0)
+    WriteStr(@'           =  ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xb65], wloc_a^[bG_2dd6*6 + 0xb63], wloc_a^[bG_2dd6*6 + 0xb61], 12, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  geplante Produktion  = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*8 + 0x67c], wloc_a^[bG_2dd6*8 + 0x67a], 0)
+    WriteStr(@' Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Durchschnittspreis        = ', 0)
+    WriteReal(wG_44ca[bG_2dd6*6], wG_44c8[bG_2dd6*6], wG_44c6[bG_2dd6*6], 10, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Herstellkosten            = ', 0)
+    WriteReal(wG_46db[bG_2dd6*6], wG_46d9[bG_2dd6*6], wG_46d7[bG_2dd6*6], 10, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Preis für die Handelsware = ', 0)
+    WriteReal(wG_9e3f[bG_2dd6*6], wG_9e3d[bG_2dd6*6], wG_9e3b[bG_2dd6*6], 10, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  realisierter Preis        = ', 0)
+    WriteReal(wloc_a^[bG_2dd6*6 + 0xa06], wloc_a^[bG_2dd6*6 + 0xa04], wloc_a^[bG_2dd6*6 + 0xa02], 10, 2)
+    WriteStr(@' DM/Stck', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Gewünschte Absatzmenge = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*4 + 0xa18], wloc_a^[bG_2dd6*4 + 0xa16], 8)
+    WriteLn(@G_2eee)
+    WriteStr(@'  Umsatz                 = ', 0)
+    WriteLong(wloc_a^[bG_2dd6*4 + 0x6b0], wloc_a^[bG_2dd6*4 + 0x6ae], 8)
+    WriteLn(@G_2eee)
+    WriteStr(@'  ---» Menge * Verkaufspreis  = ', 0)
+    WriteReal((Rloc_a^[bG_2dd6*6 + 0xa02] * Lloc_a^[bG_2dd6*4 + 0xb87]), 10, 2)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    if bG_2dd6 = 3 goto L_6c74
+L_6c71:
+    goto L_6604
+L_6c74:
+    bG_2dd6 := 1
+    goto L_6c7f
+L_6c7b:
+    bG_2dd6 := (bG_2dd6 + 1)
+L_6c7f:
+    WriteLn(@G_2eee)
+    if bG_2dd6 <> 5 goto L_6c7b
+L_6c95:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P3_74ae  (ret ('near', 2), ends ~7b23)
+    StrL(sx((wG_a552 + 1)), (wG_a552 + 1), 0, @loc_100, 255)
+    if (wG_a552 + 1) >= 10 goto L_7518
+L_74ef:
+    StrLoad(@'0')
+    StrConcat(@loc_100)
+    StrStore(@loc_401, @loc_100, 255)
+L_7518:
+    StrL(sx(wG_a552), wG_a552, 0, @loc_200, 255)
+    if wG_a552 >= 10 goto L_755e
+L_7535:
+    StrLoad(@'0')
+    StrConcat(@loc_200)
+    StrStore(@loc_401, @loc_200, 255)
+L_755e:
+    StrL(0, bG_2dd7, 0, @loc_300, 255)
+    if bG_2dd7 >=u 10 goto L_75a7
+L_757e:
+    StrLoad(@'0')
+    StrConcat(@loc_300)
+    StrStore(@loc_401, @loc_300, 255)
+L_75a7:
+    if bG_a768[bG_2dd7*4]^[0xcb2] <> 0 goto L_75ca
+L_75c7:
+    goto L_7648
+L_75ca:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'                 █ ▄▀  ▄▀▀▄  █▄  █  █ ▄▀  █  █  █▀▀█  █▀▀▀', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'                 █▀▄   █  █  █ ▀▄█  █▀▄   █  █  █▀█▀  ▀▀▀█', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'                 ▀  ▀   ▀▀   ▀   ▀  ▀  ▀   ▀▀   ▀  ▀  ▀▀▀▀', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+L_7648:
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╔════════════════════════════════╗', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ║ Konkursbericht Spielperiode ', 0)
+    WriteStr(@loc_200, 0)
+    WriteStr(@' ║', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╟────────────────────────────────╢', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ║         Unternehmen ', 0)
+    WriteStr(@loc_300, 0)
+    WriteStr(@'         ║', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'   ╚════════════════════════════════╝', 0)
+    WriteLn(@G_2eee)
+    bloc_301 := 1
+    goto L_772a
+L_7726:
+    bloc_301 := (bloc_301 + 1)
+L_772a:
+    WriteLn(@G_2eee)
+    if bloc_301 <> 5 goto L_7726
+L_7740:
+    if bG_a7b8[bG_2dd7*4]^[0xcb1] = 0 goto L_77d3
+L_7760:
+    if bG_a768[bG_2dd7*4]^[0xcb1] = 0 goto L_77d3
+L_7780:
+    WriteStr(@'Da die Summe der aufgenommenen Kredite in zwei Perioden hintereinander', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'die absolute Kreditlinie überschritten hat, war das Unternehmen aufgrund', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'von Illiquidität gezwungen, den Konkurs zu beantragen.', 0)
+    WriteLn(@G_2eee)
+    goto L_7824
+L_77d3:
+    WriteStr(@'Das Unternehmen ist in eine so ernste wirtschaftliche Lage geraten, so', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'daß das Eigenkapital von den Verlusten aufgezehrt wurde. Ein Konkurs-   ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'verfahren war leider unumgänglich.', 0)
+    WriteLn(@G_2eee)
+L_7824:
+    WriteLn(@G_2eee)
+    WriteStr(@'Der Maschinenbestand des Unternehmens konnte mit 70% des bilanzierten', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Restbuchwertes liquidiert werden. Roh- und Betriebsstoffe sowie der ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Lagerbestand an Fertigerzeugnissen und bezogener Handelsware wurden auf', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'dem Markt mit ebenfalls 30% bilanziellem Verlust verkauft.             ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Der Bestand an Forderungen konnte nur mit einer Gewährung von 5% Skonto', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'von den Schuldnern eingezogen werden.                                  ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Sämtliche Finanzanlagen wurden von unserer Hausbank übernommen. Die    ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Rückzahlungsbeträge der kommenden Perioden wurden mit je 10% pro Periode', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'diskontiert.                                                            ', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    WriteStr(@'Die Verbindlichkeiten unseren Lieferanten gegenüber wurden erfüllt.     ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Die noch ausstehenden Tilgungszahlungen auf laufende Kredite wurden     ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'bereits jetzt getätigt.                                                 ', 0)
+    WriteLn(@G_2eee)
+    WriteLn(@G_2eee)
+    if RG_a768[bG_2dd7*4]^[0xbd9] < 0 goto L_79cc
+L_79c9:
+    goto L_7a77
+L_79cc:
+    WriteStr(@'Trotz Liquidierung aller Aktiva entstand durch die Bereinigung der aus-', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'stehenden Verbindlichkeiten ein finanzielles Minus von ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbdd], wG_a768[bG_2dd7*4]^[0xbdb], wG_a768[bG_2dd7*4]^[0xbd9], 4, 2)
+    WriteStr(@' DM. ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Unsere ehemalige Hausbank hat bereits Antrag auf Pfändung des ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'unserer Gesellschafter gestellt. ', 0)
+    WriteLn(@G_2eee)
+    goto L_7b1f
+L_7a77:
+    WriteStr(@'Der Liquidationserlös unseres Unternehmens war ausreichend, so daß wir ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'unsere fälligen finanziellen Verplichtungen noch erfüllen konnten. Der ', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'Restbetrag von ', 0)
+    WriteReal(wG_a768[bG_2dd7*4]^[0xbdd], wG_a768[bG_2dd7*4]^[0xbdb], wG_a768[bG_2dd7*4]^[0xbd9], 4, 2)
+    WriteStr(@' DM wird zu gleichen Teilen auf die Gesellschafter', 0)
+    WriteLn(@G_2eee)
+    WriteStr(@'verteilt.', 0)
+    WriteLn(@G_2eee)
+L_7b1f:
+    return  ; ax=WriteLn() dx=0 bx=wG_a768[bG_2dd7*4]^[0xbdb]
+
+PROC P3_7b2b  (ret ('near', 2), ends ~7b70)
+    if bG_a768[bG_2dd7*4]^[0xcb2] = 0 goto L_7b5e
+L_7b55:
+    near_74ae(warg_4)
+    goto L_7b6c
+L_7b5e:
+    near_1240(warg_4)
+    near_53d2(warg_4)
+L_7b6c:
+    ; stack: bp
+    return  ; ax=ax? dx=dx? bx=bx
+
+PROC P3_7b94  (ret 2, ends ~7d8c)
+    StrLoad(@G_a56b)
+    StrConcat(@'fin.dat')
+    Assign(@G_4a92, @loc_302)
+    bloc_203 := bG_a551
+    if 1 <=u bloc_203 goto L_7bdb
+L_7bd8:
+    goto L_7d85
+L_7bdb:
+    bG_2dd7 := 1
+    goto L_7be4
+L_7be0:
+    bG_2dd7 := (bG_2dd7 + 1)
+L_7be4:
+    StrL(0, bG_2dd7, 0, @G_2dee, 255)
+    StrLoad(@G_a56b)
+    StrConcat(@'ber_')
+    StrConcat(@G_2dee)
+    StrConcat(@'.txt')
+    StrStore(@loc_303, @G_2fee, 255)
+    AssignText(@G_2eee, @G_2fee)
+    if bG_a768[bG_2dd7*4]^[0xcb2] = 0 goto L_7c77
+L_7c66:
+    RewriteText(@G_2eee)
+    goto L_7c86
+L_7c77:
+    AppendText(@G_2eee)
+L_7c86:
+    P2_3abd(warg_6, bG_2dd7)
+    near_7b2b(bp)
+    if bG_a768[bG_2dd7*4]^[0xcb2] = 0 goto L_7cbb
+L_7cb8:
+    goto L_7d6a
+L_7cbb:
+    StrLoad(@G_a56b)
+    StrConcat(@G_2dee)
+    StrConcat(@'kasse.pas')
+    AssignText(@loc_102, @loc_303)
+    ResetText(@loc_102)
+L_7cfa:
+    EofText(@loc_102)
+    if lo(EofText(@loc_102)) <> 0 goto L_7d4a
+L_7d0e:
+    ReadStr(@loc_202, 255)
+    ReadLn(@loc_102)
+    WriteStr(@loc_202, 0)
+    WriteLn(@G_2eee)
+    goto L_7cfa
+L_7d4a:
+    CloseText(@loc_102)
+    Erase(@loc_102)
+L_7d6a:
+    CloseText(@G_2eee)
+    if bG_2dd7 = bloc_203 goto L_7d85
+L_7d82:
+    goto L_7be0
+L_7d85:
+    return  ; ax=ax? dx=dx? bx=bx?
+
+PROC P3_7d8c  (ret 0, ends ~7d98)
+    ; stack: bp
+    return  ; ax=0 dx=dx bx=bx

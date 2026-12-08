@@ -1,0 +1,138 @@
+
+            *** KONTROLLAUSGABE FšR DEN PRODUKTIONSBEREICH ***
+
+                             UNTERNEHMEN:   1
+
+I. PRODUKTIONSMENGEN
+
+Geplante Produktionsmengen pro Produktart
+Produkt A:  45000      Produkt B:  18000      Produkt C:   5000
+
+Produktionspr„ferenzordnung:  A  B  C   ( 1  2  3 )
+
+
+                           PRODUKT A
+                          ÄÄÄÄÄÄÄÄÄÄÄ 
+
+Produktionsrestriktionen durch die Rohstoffe
+RO_GR_1:   37700    RO_GR_2:   26500    RO_GR_3:   23800    RO_GR_4:   19100
+
+Produktionsrestriktionen durch die Maschinen
+M_GES_1:   17160    M_GES_2:   10368    M_GES_3:    7611    M_GES_4:    7576
+
+Variablen fr Zwischenrechnungen
+ZS_1: 125666.67    ZS_2: 132500.00    ZS_3: 238000.00    ZS_4:  45000.00
+ZS_5:  57200.00    ZS_6:  51840.00    ZS_7:  76110.00    ZS_8:  45000.00
+
+Restriktion:     45000
+
+
+
+                           PRODUKT B
+                          ÄÄÄÄÄÄÄÄÄÄÄ 
+
+Produktionsrestriktionen durch die Rohstoffe
+RO_GR_1:   24200    RO_GR_2:   17500    RO_GR_3:   19300    RO_GR_4:   19100
+
+Produktionsrestriktionen durch die Maschinen
+M_GES_1:    3660    M_GES_2:    1368    M_GES_3:    3111    M_GES_4:    7576
+
+Variablen fr Zwischenrechnungen
+ZS_1: 242000.00    ZS_2:  18000.00    ZS_3:  64333.33    ZS_4:  63666.67
+ZS_5:  12200.00    ZS_6:  18000.00    ZS_7:  10370.00    ZS_8:  37880.00
+
+Restriktion:     10370
+
+
+
+                           PRODUKT C
+                          ÄÄÄÄÄÄÄÄÄÄÄ 
+
+Produktionsrestriktionen durch die Rohstoffe
+RO_GR_1:   23163    RO_GR_2:   17500    RO_GR_3:   16189    RO_GR_4:   15989
+
+Produktionsrestriktionen durch die Maschinen
+M_GES_1:     549    M_GES_2:    1368    M_GES_3:      -0    M_GES_4:    5502
+
+Variablen fr Zwischenrechnungen
+ZS_1:   5000.00    ZS_2:  35000.00    ZS_3:  80945.00    ZS_4:  39972.50
+ZS_5:   5000.00    ZS_6:   6840.00    ZS_7:     -0.00    ZS_8:  13755.00
+
+Restriktion:         0
+
+
+
+
+KONTROLLAUSGABE ROHSTOFFMARKT 1
+
+Marktvolumen:    40000   Gesamtbestellmenge:    32000
+
+U 1    PA: 10.50   BM:  16000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  16000
+U 2    PA: 10.50   BM:  16000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  16000
+
+Gesamtausgaben     :    336000
+Gesamtliefermenge  :     32000
+Durchschnittspreis :     10.50
+Mindestpreis       :      7.00
+Faktor fr neues MV:      1.50
+Neues Marktvolumen :     40000
+
+U 1   Abweichung DP:     0.00   Marktanteil:    50.00
+U 2   Abweichung DP:     0.00   Marktanteil:    50.00
+
+
+
+KONTROLLAUSGABE ROHSTOFFMARKT 2
+
+Marktvolumen:    32000   Gesamtbestellmenge:    24000
+
+U 1    PA:  9.00   BM:  12000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  12000
+U 2    PA:  9.00   BM:  12000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  12000
+
+Gesamtausgaben     :    216000
+Gesamtliefermenge  :     24000
+Durchschnittspreis :      9.00
+Mindestpreis       :      6.00
+Faktor fr neues MV:      1.50
+Neues Marktvolumen :     32000
+
+U 1   Abweichung DP:     0.00   Marktanteil:    50.00
+U 2   Abweichung DP:     0.00   Marktanteil:    50.00
+
+
+
+KONTROLLAUSGABE ROHSTOFFMARKT 3
+
+Marktvolumen:    28000   Gesamtbestellmenge:    22000
+
+U 1    PA: 12.00   BM:  11000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  11000
+U 2    PA: 12.00   BM:  11000   RF:  0   PrS: 0.00   BMS: 0.00   LM:  11000
+
+Gesamtausgaben     :    264000
+Gesamtliefermenge  :     22000
+Durchschnittspreis :     12.00
+Mindestpreis       :      8.00
+Faktor fr neues MV:      1.50
+Neues Marktvolumen :     28000
+
+U 1   Abweichung DP:     0.00   Marktanteil:    50.00
+U 2   Abweichung DP:     0.00   Marktanteil:    50.00
+
+
+
+KONTROLLAUSGABE ROHSTOFFMARKT 4
+
+Marktvolumen:    20000   Gesamtbestellmenge:    16000
+
+U 1    PA: 16.50   BM:   8000   RF:  0   PrS: 0.00   BMS: 0.00   LM:   8000
+U 2    PA: 16.50   BM:   8000   RF:  0   PrS: 0.00   BMS: 0.00   LM:   8000
+
+Gesamtausgaben     :    264000
+Gesamtliefermenge  :     16000
+Durchschnittspreis :     16.50
+Mindestpreis       :     11.00
+Faktor fr neues MV:      1.50
+Neues Marktvolumen :     20000
+
+U 1   Abweichung DP:     0.00   Marktanteil:    50.00
+U 2   Abweichung DP:     0.00   Marktanteil:    50.00
